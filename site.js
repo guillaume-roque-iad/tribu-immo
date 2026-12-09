@@ -24,11 +24,17 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
       } catch (e) {}
     }
 
-    function tribuErreur(btn, donnees) {
+    function tribuErreur(btn, donnees, envoiNonConfirme) {
       btn.disabled = false;
       btn.textContent = (window.TribuUI||{}).submit||'Être recontacté par Guillaume ↗';
       var err = document.getElementById('f-erreur');
       if (!err) { return; }
+      var message = err.querySelector('[data-message-envoi]');
+      if (message) {
+        message.textContent = envoiNonConfirme
+          ? 'Nous n’avons pas pu confirmer la réception de votre demande. Si vous réessayez, utilisez les mêmes coordonnées.'
+          : "L'envoi automatique n'a pas abouti.";
+      }
       var corps = encodeURIComponent(
         'Nom : ' + (donnees.get('nom') || '') + '\n' +
         'E-mail : ' + (donnees.get('email') || '') + '\n' +
@@ -59,53 +65,73 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
         + '\nUTM : ' + ((s && s.getItem('tribu_utm')) || '(aucun)');
     }
 
-    function envoyerFormulaire(e) {
+    async function envoyerFormulaire(e) {
       e.preventDefault();
       var f = document.getElementById('fm');
       var btn = f.querySelector('.fsub');
+      if (btn.disabled) { return; }
+
+      var confirmationEnregistrement = f.hasAttribute('data-confirmation-enregistrement');
       var err = document.getElementById('f-erreur');
       if (err) { err.style.display = 'none'; }
 
       var donnees = new FormData(f);
-      /* Piege a robots : un humain ne remplit jamais ce champ masque. */
-      if (donnees.get('societe')) { tribuAfficherSucces(); return; }
-      donnees.set('message', (donnees.get('message') || '') + tribuOrigine());
-
-      if(!donnees.get('action')){
-        donnees.set('action','lead_capture');
-        donnees.set('source_site','Tribu Immo');
-        donnees.set('page',location.href.split('#')[0]);
-        donnees.set('referent',document.referrer);
-        donnees.set('submission_id',f.dataset.submissionId||(f.dataset.submissionId=crypto.randomUUID()));
-        var simFrame=document.getElementById('simulator-frame');
-        if(simFrame&&simFrame.contentWindow.tribuSimulation)donnees.set('simulation',JSON.stringify(simFrame.contentWindow.tribuSimulation));
+      if (donnees.get('societe')) {
+        if (!confirmationEnregistrement) { tribuAfficherSucces(); }
+        return;
       }
+
       btn.disabled = true;
-      btn.textContent = (window.TribuUI||{}).sending||'Envoi en cours\u2026';
+      btn.textContent = (window.TribuUI || {}).sending || 'Envoi en cours…';
       var patience = setTimeout(function () {
-        btn.textContent = (window.TribuUI||{}).patience||'Envoi en cours\u2026 encore quelques secondes';
+        btn.textContent = (window.TribuUI || {}).patience || 'Envoi en cours… encore quelques secondes';
       }, 3500);
 
-      /* Envoi POST : les coordonnees ne transitent jamais dans l'URL.
-         Le succes n'est affiche qu'apres confirmation explicite du serveur. */
-      fetch(TRIBU_EXEC, { method: 'POST', body: donnees, signal: AbortSignal.timeout(25000) })
-        .then(function (r) {
-          if (!r.ok) { throw new Error('HTTP ' + r.status); }
-          return r.text();
-        })
-        .then(function (t) {
-          clearTimeout(patience);
-          if (!t || JSON.parse(t).ok !== true) {
-            throw new Error('reponse serveur non confirmee');
+      var reponse;
+      try {
+        donnees.set('message', (donnees.get('message') || '') + tribuOrigine());
+
+        if (!donnees.get('action')) {
+          donnees.set('action', 'lead_capture');
+          donnees.set('source_site', 'Tribu Immo');
+          donnees.set('page', location.href.split('#')[0]);
+          donnees.set('referent', document.referrer);
+          donnees.set('submission_id', f.dataset.submissionId || (f.dataset.submissionId = crypto.randomUUID()));
+          var simFrame = document.getElementById('simulator-frame');
+          if (simFrame && simFrame.contentWindow.tribuSimulation) {
+            donnees.set('simulation', JSON.stringify(simFrame.contentWindow.tribuSimulation));
           }
-          tribuAfficherSucces();
-        })
-        .catch(function () {
-          clearTimeout(patience);
-          tribuErreur(btn, donnees);
+        }
+
+        var resultat = await fetch(TRIBU_EXEC, {
+          method: 'POST',
+          body: donnees,
+          signal: AbortSignal.timeout(25000)
         });
+        if (resultat.ok) { reponse = await resultat.json(); }
+      } catch (e) {
+        // Une réponse absente ou illisible ne permet pas de déduire le résultat côté serveur.
+      } finally {
+        clearTimeout(patience);
+      }
+
+      if (reponse && reponse.ok === true && (!confirmationEnregistrement || reponse.saved === true)) {
+        tribuAfficherSucces();
+        return;
+      }
+
+      // Ces refus de lead_capture sont renvoyés avant toute écriture dans la feuille.
+      var refusAvantEnregistrement = reponse && reponse.ok === false && [
+        'Demande invalide.',
+        'Coordonnées ou consentement manquants.',
+        'Origine invalide.',
+        'Identifiant absent.',
+        'Simulation trop volumineuse.'
+      ].includes(reponse.message);
+
+      tribuErreur(btn, donnees, confirmationEnregistrement && !refusAvantEnregistrement);
     }
-    
+
 // Un menu commun à toutes les pages françaises, sans dupliquer les liens ajoutés par le passé.
 (() => {
  const menu=document.getElementById('main-menu');
