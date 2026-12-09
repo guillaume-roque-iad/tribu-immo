@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const managerLink = "<a href=\"https://espace.tribu-immo.com\" rel=\"nofollow\" style=\"font-family:Montserrat,Helvetica,Arial,sans-serif;color:#3c4a5f\">Espace manager</a>";
+const managerLink = "<a href=\"https://espace.tribu-immo.com\" rel=\"nofollow\" style=\"font-family:Montserrat,Helvetica,Arial,sans-serif;color:#3c4a5f\">Espace équipe</a>";
 const groupStyle = "display:inline-flex;flex-wrap:wrap;align-items:baseline;column-gap:.75rem";
 const fontStyle = "<style>@font-face{font-family:Montserrat;src:url(\"/assets/fonts/montserrat-latin-v31.woff2\") format(\"woff2\");font-weight:100 900;font-display:swap}</style>";
 // Google verification files and the simulator embedded in the public page.
