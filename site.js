@@ -13,6 +13,8 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
     function tribuAfficherSucces() {
       var fs = document.getElementById('fs'), fm = document.getElementById('fm');
       if (fs && fm) { fs.style.display = 'block'; fm.style.display = 'none'; }
+      var preDiagnostic = document.getElementById('pre-diagnostic');
+      if (preDiagnostic) { preDiagnostic.hidden = true; }
       /* Marqueur de conversion : cree une page vue distincte dans Cloudflare
          Web Analytics, sans cookie ni identifiant. */
       try {
@@ -89,7 +91,19 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
 
       var reponse;
       try {
-        donnees.set('message', (donnees.get('message') || '') + tribuOrigine());
+        var messageCandidat = donnees.get('message') || '';
+        var reponsesPreDiagnostic = [];
+        for (var champ of f.elements) {
+          var question = champ.dataset.questionPrediagnostic;
+          if (!question) { continue; }
+          var reponseCandidat = donnees.get(champ.name);
+          if (reponseCandidat) { reponsesPreDiagnostic.push(question + ' : ' + reponseCandidat); }
+          donnees.delete(champ.name);
+        }
+        if (reponsesPreDiagnostic.length) {
+          messageCandidat += '\n\n--- Pré-diagnostic candidat ---\n' + reponsesPreDiagnostic.join('\n');
+        }
+        donnees.set('message', messageCandidat + tribuOrigine());
 
         if (!donnees.get('action')) {
           donnees.set('action', 'lead_capture');
