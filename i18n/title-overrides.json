@@ -11,5 +11,92 @@
   "es/article-saint-pons.html": "Precios en Saint-Pons-de-Thomières: DVF 2023–2025",
   "it/article-saint-pons.html": "Prezzi a Saint-Pons-de-Thomières: DVF 2023–2025",
   "de/article-saint-pons.html": "Immobilienpreise Saint-Pons-de-Thomières: DVF 2023–2025",
-  "pt/article-saint-pons.html": "Preços em Saint-Pons-de-Thomières: DVF 2023–2025"
+  "pt/article-saint-pons.html": "Preços em Saint-Pons-de-Thomières: DVF 2023–2025",
+  "en/dispositifs.html": {
+    "title": "iad programmes for independent property advisers | Tribu Immo",
+    "description": "Explore Starter+, Production+, Booster+, Croissance+ and TIP: how they affect your costs and commission, and which conditions to check."
+  },
+  "en/article-idees-recues.html": {
+    "title": "Independent property advisers: 5 common myths | Tribu Immo",
+    "description": "Do you need a qualification? Will you work alone? We examine five assumptions about becoming an independent property adviser."
+  },
+  "en/article-quitter-salariat.html": {
+    "title": "Leaving salaried work for a career in property | Tribu Immo",
+    "description": "Plan your move into independent real estate. Review your budget, the steps involved and the support available before you resign."
+  },
+  "en/guillaume-roque.html": {
+    "title": "Guillaume Roque, iad property adviser and team manager | Tribu Immo",
+    "description": "Meet Guillaume Roque, an independent iad property adviser and sales agent who has managed an iad team in France since 2013."
+  },
+  "es/dispositifs.html": {
+    "title": "Programas iad para asesores inmobiliarios independientes | Tribu Immo",
+    "description": "Conoce Starter+, Production+, Booster+, Croissance+ y TIP. Descubre cómo influyen en tus gastos y comisiones y qué requisitos debes comprobar."
+  },
+  "es/article-idees-recues.html": {
+    "title": "Asesor inmobiliario independiente: 5 mitos | Tribu Immo",
+    "description": "Titulación, credibilidad, trabajo en solitario, ingresos y competencia. Analizamos cinco ideas habituales sobre la profesión."
+  },
+  "es/article-quitter-salariat.html": {
+    "title": "Dejar el empleo para trabajar en el sector inmobiliario | Tribu Immo",
+    "description": "Prepara el paso del empleo asalariado a la actividad inmobiliaria por cuenta propia. Revisa los pasos, el presupuesto y el apoyo disponible."
+  },
+  "es/guillaume-roque.html": {
+    "title": "Guillaume Roque, asesor inmobiliario y responsable de equipo iad | Tribu Immo",
+    "description": "Conoce a Guillaume Roque, asesor inmobiliario independiente y agente comercial de iad en Francia, donde dirige su equipo desde 2013."
+  },
+  "it/dispositifs.html": {
+    "title": "Programmi iad per consulenti immobiliari indipendenti | Tribu Immo",
+    "description": "Scopri Starter+, Production+, Booster+, Croissance+ e TIP. Verifica come incidono su costi e provvigioni e quali condizioni si applicano."
+  },
+  "it/article-idees-recues.html": {
+    "title": "Consulente immobiliare indipendente: 5 falsi miti | Tribu Immo",
+    "description": "Diploma, credibilità, lavoro in solitudine, reddito e concorrenza. Esaminiamo cinque luoghi comuni sulla professione."
+  },
+  "it/article-quitter-salariat.html": {
+    "title": "Dal lavoro dipendente all’attività immobiliare | Tribu Immo",
+    "description": "Come prepararsi a lavorare in proprio nel settore immobiliare: i passaggi da seguire, il budget e il supporto disponibile."
+  },
+  "it/guillaume-roque.html": {
+    "title": "Guillaume Roque, consulente immobiliare e responsabile iad | Tribu Immo",
+    "description": "Scopri il percorso di Guillaume Roque, consulente immobiliare indipendente e agente commerciale che guida un team iad in Francia dal 2013."
+  },
+  "de/dispositifs.html": {
+    "title": "iad-Programme für selbstständige Immobilienberater | Tribu Immo",
+    "description": "Was bedeuten Starter+, Production+, Booster+, Croissance+ und TIP für Kosten und Provisionen? Hier erfahren Sie, welche Bedingungen gelten."
+  },
+  "de/article-idees-recues.html": {
+    "title": "Selbstständige Immobilienberater: 5 verbreitete Irrtümer | Tribu Immo",
+    "description": "Abschluss, Glaubwürdigkeit, Einzelarbeit, Einkommen und Wettbewerb: fünf verbreitete Annahmen über den Beruf im Faktencheck."
+  },
+  "de/article-quitter-salariat.html": {
+    "title": "Vom Angestellten zum selbstständigen Immobilienberater | Tribu Immo",
+    "description": "Planen Sie den Einstieg in die selbstständige Immobilienberatung. Prüfen Sie vor der Kündigung die nächsten Schritte, Ihr Budget und Hilfsangebote."
+  },
+  "de/guillaume-roque.html": {
+    "title": "Guillaume Roque, iad-Immobilienberater und Teamleiter | Tribu Immo",
+    "description": "Guillaume Roque ist selbstständiger Immobilienberater und Handelsvertreter. Seit 2013 leitet er ein iad-Team in Frankreich."
+  },
+  "pt/dispositifs.html": {
+    "title": "Programas iad para consultores imobiliários independentes | Tribu Immo",
+    "description": "Conheça o Starter+, o Production+, o Booster+, o Croissance+ e o TIP. Saiba como afetam os custos e as comissões e que condições deve confirmar."
+  },
+  "pt/article-idees-recues.html": {
+    "title": "Consultor imobiliário independente: 5 mitos | Tribu Immo",
+    "description": "Formação, credibilidade, trabalho a solo, rendimento e concorrência. Analisamos cinco ideias frequentes sobre a profissão."
+  },
+  "pt/article-quitter-salariat.html": {
+    "title": "Deixar o emprego para trabalhar no setor imobiliário | Tribu Immo",
+    "description": "Prepare a passagem do trabalho por conta de outrem à atividade imobiliária independente. Avalie as etapas, o orçamento e o apoio disponível."
+  },
+  "pt/guillaume-roque.html": {
+    "title": "Guillaume Roque, consultor imobiliário e líder de equipa iad | Tribu Immo",
+    "description": "Conheça Guillaume Roque, consultor imobiliário independente e agente comercial que lidera uma equipa iad em França desde 2013."
+  },
+  "de/article-reconversion-2026.html": {
+    "title": "Berufswechsel zur iad-Immobilienberatung | Tribu Immo",
+    "description": "So gelingt die Vorbereitung auf die Selbstständigkeit als iad-Immobilienberater: Ausbildung, beruflicher Status und Zeit bis zu den ersten Einnahmen."
+  },
+  "index.html": {
+    "title": "Rejoindre l’équipe iad de Guillaume Roque | Tribu Immo"
+  }
 }

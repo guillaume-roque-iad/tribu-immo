@@ -4,3 +4,4 @@ wrangler.toml
 README.md
 .gitignore
 integrations/**
+scripts/indexing-worker.mjs

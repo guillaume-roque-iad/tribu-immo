@@ -28,7 +28,7 @@ function fingerprint(url) {
   const [, source, fragment = ''] = match;
   const isScriptOrStyle = /^\/[\w-]+\.(?:css|js)$/.test(source);
   const isOwnVisual = /^\/assets\/(?:tribu-immo-couts-revenus(?:-mobile)?\.svg|videos\/[\w/-]+\.mp4)$/.test(source);
-  if (!isScriptOrStyle && !isOwnVisual) return url;
+  if (!isScriptOrStyle && !isOwnVisual && source !== '/photo-guillaume-800.webp') return url;
 
   if (!assetUrl.has(source)) {
     const bytes = readFileSync(join(root, source));
@@ -53,12 +53,21 @@ for (const language of languages) {
         (_, open, content, close) => open + content.replace(/(\S)(<br\s*\/?>)/gi, '$1 $2') + close)
       .replaceAll('src="/assets/iad-implantations-monde-2026-10.png"', mapImage);
     if (name === 'index.html') {
+      const portrait = html.match(/<img\b[^>]*src="\/photo-guillaume-800\.webp"[^>]*>/i)?.[0];
+      if (portrait) {
+        const srcset = portrait.match(/\bsrcset="([^"]+)"/)?.[1];
+        const sizes = portrait.match(/\bsizes="([^"]+)"/)?.[1];
+        if (srcset && sizes) {
+          const preload = '<link rel="preload" as="image" fetchpriority="high" imagesrcset="' + srcset + '" imagesizes="' + sizes + '">';
+          html = html.replace('</head>', preload + '</head>');
+        }
+      }
       html = html.replace(/<style data-inline-css="redesign">[\s\S]*?<\/style>/,
         '<link rel="stylesheet" href="/redesign.css">');
     }
     html = html.replace(/<(?:script|link|source|img|video)\b[^>]*>/gi, tag => {
-      return tag.replace(/(\b(?:src|href|srcset)=)(["'])([^"']+)\2/gi, (whole, attr, quote, value) => {
-        const rewritten = attr.toLowerCase() === 'srcset='
+      return tag.replace(/(\b(?:src|href|srcset|imagesrcset)=)(["'])([^"']+)\2/gi, (whole, attr, quote, value) => {
+        const rewritten = attr.toLowerCase().endsWith('srcset=')
           ? value.split(',').map(candidate => candidate.replace(/^(\s*)(\/\S+)/, (_, spaces, url) => spaces + fingerprint(url))).join(',')
           : fingerprint(value);
         return attr + quote + rewritten + quote;

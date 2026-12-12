@@ -17,7 +17,7 @@ def trans(k,l):
  m=json.loads((R/f'i18n/{l}.json').read_text());m.update(json.loads((R/f'i18n/{l}-overrides.json').read_text()));return protect_translation(k,m.get(k,k))
 def route(l,slug=''):return ('/' if l=='fr' else '/'+l+'/')+slug
 # Translation review tracking is editorial; public indexing is managed by update-indexing.mjs.
-titles=json.loads((R/'i18n/title-overrides.json').read_text())
+metadata_overrides=json.loads((R/'i18n/title-overrides.json').read_text())
 for l in LANGS:
  for p in (R if l=='fr' else R/l).glob('*.html'):
   d=H.fromstring(p.read_text());head=d.find('head')
@@ -34,12 +34,15 @@ for l in LANGS:
      if e.get(a) in replacements:e.set(a,replacements[e.get(a)])
   for e in d.xpath('//*[@data-poa-start]'):
    if datetime.datetime.fromisoformat(e.get('data-poa-start'))<=NOW:e.getparent().remove(e)
+  override=metadata_overrides.get(p.relative_to(R).as_posix(), {})
+  if isinstance(override,str):override={'title':override}
   title=d.find('.//title')
   if title is not None and title.text:
-   title.text=titles.get(str(p.relative_to(R)),title.text)
+   title.text=override.get('title',title.text)
    title.text=title.text.replace('\\','').replace('IAD的','iad |')
-   if len(title.text)>65:
+   if 'title' not in override and len(title.text)>65:
     title.text=re.sub(r'\s*[|—–]\s*(La )?Tribu Immo.*$','',title.text)
+  if override.get('description'):meta(d,'description',override['description'])
   description=d.xpath('//meta[@name="description"]/@content')
   if not description or not description[0].strip():
    # A short page-specific description instead of an empty tag.
@@ -50,6 +53,9 @@ for l in LANGS:
    meta(d,'og:title',title.text,'property')
    desc=d.xpath('//meta[@name="description"]/@content')
    if desc:meta(d,'og:description',desc[0],'property')
+   for field, value in [('twitter:title', title.text), ('twitter:description', desc[0] if desc else None)]:
+    if value:
+     for node in d.xpath('//meta[@name=$field or @property=$field]',field=field):node.set('content',value)
    meta(d,'og:image',BASE+'/tribu-immo-logo.png','property')
    canonical=d.xpath('//link[@rel="canonical"]/@href')
    if canonical:meta(d,'og:url',canonical[0],'property')
@@ -111,7 +117,7 @@ for l in LANGS:
   lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Tribu Immo//Presentations//FR','BEGIN:VEVENT','UID:'+day+'@tribu-immo.com','DTSTAMP:20260914T000000Z','DTSTART:'+utc(start),'DTEND:'+utc(end),'SUMMARY:'+esc(title),'LOCATION:'+esc(location),'DESCRIPTION:'+esc(desc),'URL:'+BASE+route(l,'presentation-opportunites-affaires'),'END:VEVENT','END:VCALENDAR']
   (icsdir/(day+'.ics')).write_bytes(('\n'.join(lines)+'\n').encode())
   cal=E.SubElement(card,'a',href='/agenda/'+l+'/'+day+'.ics',download='',**{'class':'textlink'});cal.text=trans('Ajouter à mon agenda ↗',l)
-  graph.append({'@type':'Event','@id':BASE+'/presentation-opportunites-affaires#'+day,'name':title,'description':desc,'startDate':start,'endDate':end,'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OnlineEventAttendanceMode' if online else 'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'VirtualLocation','url':BASE+route(l,'presentation-opportunites-affaires')} if online else {'@type':'Place','name':'Espace Soleil, bâtiment C, 1er étage','address':{'@type':'PostalAddress','streetAddress':'2 Espace Soleil','postalCode':'11100','addressLocality':'Narbonne','addressCountry':'FR'}},'organizer':{'@type':'Person','name':'Guillaume Roque','url':BASE+'/guillaume-roque'},'isAccessibleForFree':True,'url':BASE+route(l,'presentation-opportunites-affaires')+'?session='+day})
+  graph.append({'@type':'Event','@id':BASE+route(l,'presentation-opportunites-affaires')+'#'+day,'name':title,'description':desc,'startDate':start,'endDate':end,'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OnlineEventAttendanceMode' if online else 'https://schema.org/OfflineEventAttendanceMode','location':{'@type':'VirtualLocation','url':BASE+route(l,'presentation-opportunites-affaires')} if online else {'@type':'Place','name':'Espace Soleil, bâtiment C, 1er étage','address':{'@type':'PostalAddress','streetAddress':'2 Espace Soleil','postalCode':'11100','addressLocality':'Narbonne','addressCountry':'FR'}},'organizer':{'@type':'Person','name':'Guillaume Roque','url':BASE+'/guillaume-roque'},'isAccessibleForFree':True,'url':BASE+route(l,'presentation-opportunites-affaires')+'?session='+day})
  form.insert(0,field)
  if not graph:
   form.set('hidden','hidden')

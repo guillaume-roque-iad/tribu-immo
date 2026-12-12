@@ -1,7 +1,11 @@
 name = "tribu-immo-guillaume-roque"
 compatibility_date = "2025-06-01"
 
+main = "scripts/indexing-worker.mjs"
+
 [assets]
+binding = "ASSETS"
+run_worker_first = ["/presentation-opportunites-affaires*","/simulateur*","/en/presentation-opportunites-affaires*","/es/presentation-opportunites-affaires*","/it/presentation-opportunites-affaires*","/de/presentation-opportunites-affaires*","/pt/presentation-opportunites-affaires*"]
 directory = "."
 
 [build]
