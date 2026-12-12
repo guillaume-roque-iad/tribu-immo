@@ -40,9 +40,20 @@
   #   formulaire de newsletter: envoi vers Brevo
   Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://static.cloudflareinsights.com https://www.google-analytics.com https://region1.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action 'self' https://c3c1ab51.sibforms.com; base-uri 'self'; object-src 'none'; frame-ancestors 'self'
 
-# Versioned performance assets: change the filename when replacing a file.
+# Content-addressed build assets and versioned images. Change the name when replacing a versioned source.
 /assets/optimized/*
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Unversioned editorial media and icons can be refreshed after a short cache.
+# Versioned scripts, styles and videos use /assets/optimized/ above.
+/assets/iad-icons/*
+  Cache-Control: public, max-age=86400
+
+/assets/videos/*
+  Cache-Control: public, max-age=86400
+
+/assets/iad-implantations-monde-2026-10.png
+  Cache-Control: public, max-age=86400

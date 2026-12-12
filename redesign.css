@@ -614,3 +614,16 @@ body.editorial{background:white}.editorial .navbar{display:none}.editorial .qnav
 @media(max-width:1000px){.intl-heading{flex-direction:column;align-items:flex-start}.intl-country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intl-detail-actions{flex-direction:column;align-items:flex-start}.intl-three-paths{gap:12px}.intl-path{padding:22px}}
 @media(max-width:760px){.intl-three-paths{grid-template-columns:1fr}.intl-spotlight,.intl-detail{padding-block:50px}.intl-heading-actions{width:100%}.intl-heading-actions .btn{width:100%}.intl-country{border-radius:18px}.intl-detail-actions .btn{width:100%}}
 @media(max-width:420px){.intl-country-grid{grid-template-columns:1fr}.intl-countries{padding:20px 17px}.intl-path{padding:22px}.intl-country{min-height:54px;border-radius:999px}.intl-heading h2{font-size:2.1rem}}
+
+/* Editorial sections and FAQs on project pages. */
+.seo-detail{max-width:940px;padding-block:clamp(28px,5vw,56px)}
+.seo-detail-article{padding:0}
+.seo-detail h2,.seo-device-title{font-size:clamp(1.45rem,3vw,2.1rem);margin:1.55em 0 .55em}
+.seo-detail h2:first-child{margin-top:0}
+.seo-detail p{margin:0 0 1em}
+.seo-detail a{text-underline-offset:.18em}
+.seo-faq{margin-top:2rem}
+.seo-faq details{border-top:1px solid var(--line);padding:.8rem 0}
+.seo-faq details:last-child{border-bottom:1px solid var(--line)}
+.seo-faq summary{font-weight:700;cursor:pointer}
+.seo-faq details p{margin:.5rem 0 0}
