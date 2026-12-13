@@ -6,10 +6,8 @@ Les commissions et simulations sont données en euros hors taxes avant charges e
 
 ## Parcours et accompagnement
 
-- [Rejoindre iad à Narbonne et dans l’Aude](https://tribu-immo.com/iad-narbonne-aude) – Secteur, accompagnement local, réunions et visioconférences.
-- [Comparer iad, SAFTI, Capifrance et Liberkeys](https://tribu-immo.com/iad-vs-autres-reseaux-mandataires) – Calcul des commissions et critères de choix avec les sources des réseaux.
-- [Avis et limites](https://tribu-immo.com/decouvrir-iad#avis) – Questions à poser aux conseillers avant de s’engager.
-- [Parrainage et marketing de réseau](https://tribu-immo.com/article-parrainage#mlm) – Origine des commissions et points de vigilance.
+- [Rejoindre iad à Narbonne et dans l’Aude](https://tribu-immo.com/iad-narbonne-aude): Secteur, accompagnement local, réunions et visioconférences.
+- [Comparer iad, SAFTI, Capifrance et Liberkeys](https://tribu-immo.com/iad-vs-autres-reseaux-mandataires): Calcul des commissions et critères de choix avec les sources des réseaux.
 
 - [Tribu Immo](https://tribu-immo.com/): Équipe de conseillers immobiliers iad de Guillaume Roque et parcours proposés aux candidats.
 - [Découvrir iad](https://tribu-immo.com/decouvrir-iad): Modèle, statut, outils, formation et accompagnement dans le réseau.
@@ -37,3 +35,10 @@ Les commissions et simulations sont données en euros hors taxes avant charges e
 - [Guillaume Roque](https://tribu-immo.com/guillaume-roque): Parcours dans le réseau iad, rôle de manager et coordonnées du responsable éditorial.
 - [Fiche professionnelle iad France](https://www.iadfrance.fr/conseiller-immobilier/guillaume.roque): Profil de Guillaume Roque et avis publiés sur le site d’iad France.
 - [Mentions légales](https://tribu-immo.com/mentions-legales): Identification de l’éditeur, protection des données et médiation.
+
+## Guides pratiques
+
+- [iad ou SAFTI, commissions et frais](https://tribu-immo.com/article-iad-safti): Comparez iad et SAFTI sur une vente identique, les dépenses des mois sans signature et l’aide disponible pour préparer un rendez-vous vendeur.
+- [Changer de réseau, RC pro et non-concurrence](https://tribu-immo.com/article-changer-reseau-rc-pro): Vérifiez votre RC professionnelle, la clause de non-concurrence et le suivi des mandats avant de changer de réseau immobilier en France.
+- [iad et MLM, origine des commissions](https://tribu-immo.com/article-iad-mlm): Comment fonctionne le marketing de réseau chez iad France ? Distinguez honoraires de transaction, parrainage et signaux d’alerte décrits par la DGCCRF.
+- [Rejoindre iad depuis l’étranger](https://tribu-immo.com/article-rejoindre-iad-etranger): Vous habitez hors de France et envisagez de rejoindre iad ? Préparez votre statut, vos questions fiscales et l’organisation des visites à distance.

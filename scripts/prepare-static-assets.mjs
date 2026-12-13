@@ -1,3 +1,4 @@
+import { discovery } from './discovery.mjs';
 import { performance } from './performance.mjs';
 import { edit } from './editorial.mjs';
 import { onPage } from './on-page.mjs';
@@ -198,6 +199,7 @@ for (const language of languages) {
         return attr + quote + rewritten + quote;
       });
     });
+    html=discovery(html,language||'fr',name);
     html=performance(html,root,name,language||'fr');
     if (html !== source) writeFileSync(file, html);
   }

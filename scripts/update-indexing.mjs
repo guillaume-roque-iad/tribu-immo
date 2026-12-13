@@ -1,3 +1,4 @@
+import { exportGuides } from './markdown.mjs';
 // French public pages are indexable; translations require explicit approval.
 // Run after translation generation and on every production build.
 import { releaseDate } from './editorial.mjs';
@@ -174,3 +175,5 @@ const routes=new Set(pages.filter(p=>!p.excluded && p.name!=='index.html' && !/^
  .map(p=>p.route.replace(/\/article-[^/]+$/,'/article-*')));
 const staticHeaders=[...routes].map(route=>route+'\n  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400').join('\n');
 fs.writeFileSync(headerPath,fs.readFileSync(headerPath,'utf8').split(cacheMarker)[0].trimEnd()+'\n\n'+cacheMarker+'\n'+staticHeaders+'\n');
+
+exportGuides(root,pages);
