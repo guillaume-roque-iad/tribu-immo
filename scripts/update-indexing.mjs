@@ -1,5 +1,6 @@
 // French public pages are indexable; translations require explicit approval.
 // Run after translation generation and on every production build.
+import { parseNodes, linkGraph } from './structured-data.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,9 +8,10 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const base = 'https://tribu-immo.com';
 const languages = ['fr', 'en', 'es', 'it', 'de', 'pt'];
-// Option A: keep this empty. Option B will allow exact, reviewed routes only,
-// e.g. '/es/' or '/en/guillaume-roque'. Technical/migrated pages stay excluded.
-const indexableTranslatedRoutes = new Set([]);
+// Only complete translations on the review list may be indexed. No fallback by language.
+const reviewed = JSON.parse(fs.readFileSync(path.join(root, 'i18n/reviewed-pages.json'), 'utf8'));
+const indexableTranslatedRoutes = new Set(languages.slice(1).flatMap(lang =>
+  (reviewed[lang] || []).map(file => '/' + lang + '/' + (file === 'index.html' ? '' : file.replace(/\.html$/, '')))));
 const technical = new Set(['404.html', 'candidature-envoyee.html', 'estimation-demandee.html', 'simulateur-outil.html']);
 const redirects = new Map(fs.readFileSync(path.join(root, '_redirects'), 'utf8').split('\n')
   .filter(line => line.trim() && !line.trim().startsWith('#')).map(line => line.trim().split(/\s+/)));
@@ -78,6 +80,23 @@ for (const lang of languages) {
     const canonical = destination ? new URL(destination, base).href : base + route;
     if (name !== '404.html') html = html.replace('</head>', `<link rel="canonical" href="${xml(canonical)}"></head>`);
     pages.push({ file, name, lang, route, html, excluded, canonical });
+  }
+}
+
+// Generate a permanent slash rule only for existing, extensionless page URLs.
+const rulesFile = path.join(root, '_redirects');
+const marker = '# Canonical HTML routes (generated)';
+const manual = fs.readFileSync(rulesFile,'utf8').split(marker)[0].trimEnd();
+const sources = new Set(manual.split('\n').map(line => line.split(/\s+/)[0]));
+const rules = pages.filter(p => !p.route.endsWith('/') && p.name !== '404.html' &&
+  p.canonical === base + p.route && !sources.has(p.route+'/')).map(p=>p.route+'/ '+p.route+' 301');
+fs.writeFileSync(rulesFile, manual+'\n\n'+marker+'\n'+rules.join('\n')+'\n');
+
+const profile = parseNodes(pages.find(p => p.route==='/guillaume-roque').html).find(n=>n['@type']==='Person');
+const organization = parseNodes(pages.find(p => p.route==='/').html).find(n=>n['@type']==='Organization');
+for (const p of pages) {
+  if (!technical.has(p.name) && p.canonical === base + p.route) {
+    p.html = linkGraph(p, profile, organization);
   }
 }
 

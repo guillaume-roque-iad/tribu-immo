@@ -11,14 +11,16 @@ const excluded = new Set(["google497db1ae50672d38.html","google5eec14221a4304c1.
 const confirmations = new Set(["candidature-envoyee.html","estimation-demandee.html"]);
 
 function addManagerLink(html, name) {
+  const teamLabel = { en:'Team area', it:'Area del team', es:'Área del equipo', de:'Teambereich', pt:'Área da equipa' };
+  const entry = managerLink.replace('Espace équipe', teamLabel[name.split('/')[0]] || 'Espace équipe');
   const footer = /<footer\b[^>]*>[\s\S]*?<\/footer>/i;
   const legalLink = /<a\b[^>]*\bhref="(?:\/[a-z]{2})?\/mentions-legales"[^>]*>[^<]+<\/a>/i;
   const currentFooter = html.match(footer)?.[0];
   if (!currentFooter) throw new Error(`Pied de page introuvable dans ${name}`);
-  if (currentFooter.includes(managerLink)) return html;
+  if (currentFooter.includes(entry)) return html;
 
   if (confirmations.has(name)) {
-    const links = `<div style="margin-top:.75rem"><span style="${groupStyle};background:#fff;border-radius:.25rem;padding:.25rem .5rem;font-size:.75rem;color:#3c4a5f"><a href="/mentions-legales" style="color:inherit">Mentions légales</a>${managerLink}</span></div>`;
+    const links = `<div style="margin-top:.75rem"><span style="${groupStyle};background:#fff;border-radius:.25rem;padding:.25rem .5rem;font-size:.75rem;color:#3c4a5f"><a href="/mentions-legales" style="color:inherit">Mentions légales</a>${entry}</span></div>`;
     return html.replace(footer, currentFooter.replace('</footer>', `${links}</footer>`))
       .replace('</head>', `${fontStyle}</head>`);
   }
@@ -26,7 +28,7 @@ function addManagerLink(html, name) {
   if (!legalLink.test(currentFooter)) throw new Error(`Mentions légales introuvables dans ${name}`);
   const updatedFooter = currentFooter.replace(
     legalLink,
-    link => `<span style="${groupStyle}">${link}${managerLink}</span>`,
+    link => `<span style="${groupStyle}">${link}${entry}</span>`,
   );
   return html.replace(footer, () => updatedFooter);
 }

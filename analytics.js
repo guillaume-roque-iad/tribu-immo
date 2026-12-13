@@ -89,6 +89,9 @@
     window.tribuEvt('guide_telecharge', { page: location.pathname }); }); }
 
   (function () {
+    var section = document.getElementById('propertips');
+    if (section && !section.querySelector('.pt-card,.propertips-card')) return;
+    if (!section && !document.getElementById('remuneration')) return;
     var s = document.createElement('script');
     s.src = '/propertips.js?v=20260916i';
     s.defer = true;
