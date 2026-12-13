@@ -726,12 +726,25 @@ body.editorial{background:white}.editorial .navbar{display:none}.editorial .qnav
 .topbar a[href^="tel:"],.site-footer a:not(.footer-brand),.direct a[href^="tel:"],.site-footer .lien-consentement {min-height:28px;display:inline-flex;align-items:center}
 body input[type="checkbox"][name="consentement"],body .frgpd input[type="checkbox"] {width:24px;min-width:24px;height:24px;flex:0 0 24px;cursor:pointer;accent-color:#006390}
 @media (max-width:760px) {
- .comparison-scroll th,.comparison-scroll td {padding:.625rem;overflow-wrap:anywhere}
- .comparison-scroll table {font-size:.875rem;hyphens:auto}
- .comparison-scroll th:first-child {width:26%}
  .site-footer a:not(.footer-brand),.site-footer .lien-consentement,.direct a[href^="tel:"] {min-height:44px}
  .bandeau-cookies {padding:8px 12px;gap:6px;max-height:40dvh}
  .bandeau-cookies .bc-btn {gap:8px}
  .bandeau-cookies .bc-txt p {font-size:.875rem;line-height:1.25}
- .hero-copy h1,.article-hero h1,.cover h1,#poa-title {overflow-wrap:anywhere;hyphens:auto}
+ .hero-copy h1,.article-hero h1,.cover h1,#poa-title {overflow-wrap:anywhere;hyphens:manual;text-wrap:balance}
+ :lang(de) .hero-copy h1,:lang(de) .article-hero h1 {hyphens:auto}
+}
+
+/* One row per network. Keep the table headings available to assistive technology. */
+.comparison-prompt{display:none}
+@media (max-width:640px) {
+ .article-body .comparison-scroll{overflow:visible}
+ .comparison-scroll table,.comparison-scroll tbody,.comparison-scroll tr,
+ .comparison-scroll caption,.comparison-scroll th,.comparison-scroll td {display:block;width:100%;text-align:left}
+ .comparison-scroll thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .comparison-scroll caption {border-radius:11px 11px 0 0}
+ .comparison-scroll tbody th,.comparison-scroll tbody td {border:0;padding:.5rem 1rem}
+ .comparison-scroll tbody th {font-size:1.125rem;padding-top:1rem}
+ .comparison-scroll tbody td:last-child {padding-bottom:1rem}
+ .comparison-scroll tbody tr+tr {border-top:1px solid #c9dfe9}
+ .comparison-prompt {display:block;font-size:.875rem;font-weight:700;color:#00567a;margin-bottom:.25rem}
 }
