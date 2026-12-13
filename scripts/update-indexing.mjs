@@ -62,6 +62,10 @@ for (const lang of languages) {
     const file = path.join(dir, name);
     let html = fs.readFileSync(file, 'utf8');
     if (!/<head\b/i.test(html)) continue; // Search Console verification files.
+
+    // Clean up the legacy Organization service-area placeholder in JSON-LD only.
+    html = html.replace(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, block =>
+      block.replace(/("areaServed"\s*:\s*\[\s*\{\s*"@type"\s*:\s*"Country"\s*,\s*"name"\s*:\s*"(?:France|Francia|Frankreich|França)"\s*\})\s*,\s*"Pays où iad est implanté"\s*\]/g, '$1]'));
     const route = (lang === 'fr' ? '/' : `/${lang}/`) + (name === 'index.html' ? '' : name.slice(0, -5));
     const destination = redirects.get(route) || migrated[name.slice(0, -5)];
     const translationExcluded = lang !== 'fr' && !indexableTranslatedRoutes.has(route);

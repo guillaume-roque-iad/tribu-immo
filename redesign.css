@@ -627,3 +627,41 @@ body.editorial{background:white}.editorial .navbar{display:none}.editorial .qnav
 .seo-faq details:last-child{border-bottom:1px solid var(--line)}
 .seo-faq summary{font-weight:700;cursor:pointer}
 .seo-faq details p{margin:.5rem 0 0}
+
+/* Keep the presentation link visible high on the recruiting page. */
+.recruitment-hero-cta {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  margin:12px 0;
+  padding:8px 18px;
+  border-radius:999px;
+  background:#EA584A;
+  color:#18272e;
+  font-weight:750;
+  text-decoration:none;
+}
+.recruitment-hero-cta:hover { background:#f2786c; }
+.recruitment-hero-cta:focus-visible { outline:2px solid #006390; outline-offset:3px; }
+
+@media (max-width:760px) {
+  .bandeau-cookies {
+    gap:6px;
+    padding:8px 10px;
+    font-size:12px;
+    line-height:1.35;
+  }
+  .bandeau-cookies strong { font-size:13px; margin-bottom:2px; }
+  .bandeau-cookies .bc-btn { gap:6px; }
+  .bandeau-cookies .bc-btn button {
+    min-height:44px;
+    padding:4px 8px;
+    font-size:12px;
+    white-space:normal;
+  }
+}
+
+.earnings-table-wrap { overflow-x:auto; }
+.earnings-example table { width:100%; min-width:520px; border-collapse:collapse; }
+.earnings-example th,.earnings-example td { padding:.65rem; border:1px solid #d6e3e8; text-align:left; }
+.earnings-example tbody th,.earnings-example td { white-space:nowrap; }
