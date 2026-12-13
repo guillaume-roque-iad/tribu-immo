@@ -162,7 +162,8 @@ test('share cards, metadata and organization references match the page',()=>{
       if(node['@id']===url+'#page')assert.deepEqual(node.publisher,{'@id':base+'/#organisation'});
     }
     const first=html.split('</header>').at(-1).match(/<img\b[^>]*>/i)?.[0];
-    if(first && !first.includes('footer-')) assert.doesNotMatch(first,/loading="lazy"/,url);
+    if(first?.includes('class="local-plan"'))assert.match(first,/loading="lazy"/,url);
+    else if(first && !first.includes('footer-')) assert.doesNotMatch(first,/loading="lazy"/,url);
   }
   assert.equal(covers.size,pages.size,'unique page covers');
 });
