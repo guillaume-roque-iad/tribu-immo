@@ -1,5 +1,6 @@
 // French public pages are indexable; translations require explicit approval.
 // Run after translation generation and on every production build.
+import { releaseDate } from './editorial.mjs';
 import { makeCover } from './share-cards.mjs';
 import { parseNodes, linkGraph } from './structured-data.mjs';
 import fs from 'node:fs';
@@ -80,7 +81,7 @@ for (const lang of languages) {
     html = html.replace(tag, t => ['robots', 'googlebot'].includes(attr(t, 'name')?.toLowerCase()) ? '' : t);
     html = html.replace(links, t => ['canonical', 'alternate'].includes(attr(t, 'rel')) && (attr(t, 'rel') === 'canonical' || attr(t, 'hreflang')) ? '' : t);
     html = html.replace('</head>', `<meta name="robots" content="${excluded ? 'noindex, follow' : 'index, follow, max-image-preview:large'}"></head>`);
-    const canonical = destination ? new URL(destination, base).href : base + route;
+    const canonical = name==='simulateur-outil.html'?base+'/simulateur':destination ? new URL(destination, base).href : base + route;
     if (name !== '404.html') html = html.replace('</head>', `<link rel="canonical" href="${xml(canonical)}"></head>`);
     pages.push({ file, name, lang, route, html, excluded, canonical });
   }
@@ -102,7 +103,20 @@ for (const p of pages) {
   if (!technical.has(p.name) && p.canonical === base + p.route) {
     const label = p.html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
     if (label) p.cover = renderCover(label.replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"'),parseNodes(p.html).some(n=>n['@type']==='Article')||p.name==='article-choisir-accompagnement-immobilier.html');
-    p.modified=editorialDate(p.html) || (p.name==='article-choisir-accompagnement-immobilier.html'?'2026-12-13':undefined);
+    p.modified=releaseDate(p.name.slice(0,-5),p.lang,editorialDate(p.html));
+    p.html=p.html.replace(/<meta property="article:modified_time"[^>]*>/gi,'')
+      .replace(/<span>\s*Mise à jour\s*:?\s*13 décembre 2026\s*<\/span>/gi,'')
+      .replace(/(?:Updated|Actualizado(?: el)?|Aggiornato(?: il)?|Atualizado(?: em)?|Aktualisiert(?: am)?)\s*<time itemprop="dateModified"[^>]*>[^<]*<\/time>/gi,'')
+      .replace(/[·•]\s*<\/div>/g,'</div>');
+    if(p.modified){
+      const label=new Intl.DateTimeFormat(p.lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(p.modified));
+      const text={fr:'Mis à jour le',en:'Updated',es:'Actualizado el',it:'Aggiornato il',de:'Aktualisiert am',pt:'Atualizado em'}[p.lang];
+      const time='<time itemprop="dateModified" datetime="'+p.modified+'">'+label+'</time>';
+      p.html=p.html.replace('</head>','<meta property="article:modified_time" content="'+p.modified+'"></head>');
+      if(!p.html.includes('itemprop="dateModified"') && !p.html.includes(label+'</time>') && !p.html.includes(text+' '+label)){
+        p.html=p.html.replace('</main>','<p class="wrap source-note" style="padding-block:1rem">'+text+' '+time+'</p></main>');
+      }
+    }
     p.html = linkGraph(p, profile, organization);
   }
 }

@@ -20,4 +20,97 @@ export function publishGuide(lang,slug,row,day,sources='',type='Article'){
  fs.writeFileSync(new URL(dir+slug+'.html',root),html);
 }
 const courses=JSON.parse(fs.readFileSync(new URL('i18n/reconversion.json',root)));
+
+
+export const info={
+  "fr": [
+    "Sources consultées le 13 décembre 2026",
+    "Guillaume Roque est manager iad et peut percevoir une commission liée aux ventes des conseillers qu’il parraine. Aucun revenu n’est garanti.",
+    "Guides pratiques"
+  ],
+  "en": [
+    "Sources checked on 13 December 2026",
+    "Guillaume Roque is an iad manager and may receive commission on sales by agents he sponsors. No income is guaranteed.",
+    "Practical guides"
+  ],
+  "es": [
+    "Fuentes consultadas el 13 de diciembre de 2026",
+    "Guillaume Roque dirige un equipo en iad y puede cobrar comisiones por las ventas de los asesores que patrocina. No se garantizan ingresos.",
+    "Guías prácticas"
+  ],
+  "it": [
+    "Fonti consultate il 13 dicembre 2026",
+    "Guillaume Roque è manager iad e può ricevere provvigioni sulle vendite dei consulenti che affianca come sponsor. Nessun reddito è garantito.",
+    "Guide pratiche"
+  ],
+  "de": [
+    "Quellen geprüft am 13. Dezember 2026",
+    "Guillaume Roque ist Teamleiter bei iad und kann Provisionen aus Verkäufen der von ihm geworbenen Berater erhalten. Es gibt keine Einkommensgarantie.",
+    "Praxisratgeber"
+  ],
+  "pt": [
+    "Fontes consultadas em 13 de dezembro de 2026",
+    "Guillaume Roque é gestor de equipa na iad e pode receber comissões pelas vendas dos consultores que apadrinha. Não há garantia de rendimentos.",
+    "Guias práticos"
+  ]
+};
+const refs={
+  "iad": [
+    "iad France",
+    "https://www.join-iad.fr/remuneration/"
+  ],
+  "safti": [
+    "SAFTI",
+    "https://www.join-safti.com/fr/remuneration-safti"
+  ],
+  "starter": [
+    "Starter+",
+    "https://form.iadfrance.fr/mentions-legales-starter-pack/"
+  ],
+  "hoguet": [
+    "Légifrance · 70-9",
+    "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512228/"
+  ],
+  "rc": [
+    "Légifrance · L. 134-14",
+    "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006220510"
+  ],
+  "service": [
+    "Service Public · RSAC",
+    "https://entreprendre.service-public.gouv.fr/vosdroits/F23257"
+  ],
+  "habil": [
+    "Service Public · CCI",
+    "https://entreprendre.service-public.gouv.fr/vosdroits/R41106"
+  ],
+  "dgccrf": [
+    "DGCCRF · MLM",
+    "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/marketing-de-reseau-mlm-mefiez-vous-des-promesses-denrichissement-facile"
+  ],
+  "tax": [
+    "impots.gouv.fr",
+    "https://www.impots.gouv.fr/les-conventions-internationales"
+  ],
+  "social": [
+    "CLEISS",
+    "https://www.cleiss.fr/faq/pluriactivite.html"
+  ]
+};
+export const articles=JSON.parse(fs.readFileSync(new URL('i18n/guides-2026-12.json',root)));
+const citations={
+ 'article-iad-safti':['iad','starter','safti'],
+ 'article-changer-reseau-rc-pro':['hoguet','rc','habil','service'],
+ 'article-iad-mlm':['dgccrf','iad'],
+ 'article-rejoindre-iad-etranger':['tax','social','hoguet','service']
+};
+export function evidence(lang,keys){
+ return '<p class="source-note">'+info[lang][0]+' · '+keys.map(k=>'<a href="'+refs[k][1]+'">'+refs[k][0]+'</a>').join(' · ')+'</p><p class="source-note">'+info[lang][1]+'</p>';
+}
+export function generateGuides(){
 for(const [lang,row] of Object.entries(courses))publishGuide(lang,'parcours-reconversion',row,'2026-12-13','','WebPage');
+for(const [slug,translations] of Object.entries(articles)){
+ for(const [lang,row] of Object.entries(translations)){
+   publishGuide(lang,slug,row,'2026-12-13',evidence(lang,citations[slug]));
+ }
+}
+}

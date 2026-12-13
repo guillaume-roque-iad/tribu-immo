@@ -12,13 +12,15 @@ const pages = new Map(), index = read('sitemap.xml');
 const files = [...index.matchAll(/<loc>https:\/\/tribu-immo\.com\/(sitemap-[a-z]+\.xml)<\/loc>/g)];
 for (const [,file] of files) {
   const xml = read(file);
-  const items = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([\d-]+)<\/lastmod>((?:<xhtml:link [^>]+\/>)*)<\/url>/g)];
+  const items = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([\d-]+)<\/lastmod>)?((?:<xhtml:link [^>]+\/>)*)<\/url>/g)];
   assert.ok(items.length>0);
   assert.equal(items.length,xml.match(/<url>/g).length,file);
   for (const [,url,day,links] of items) {
-    assert.equal(new Date(day).toISOString().slice(0,10),day,url);
+    if(day)assert.equal(new Date(day).toISOString().slice(0,10),day,url);
     const path = new URL(url).pathname;
     const html = read(path.slice(1)+(path.endsWith('/')?'index.html':'.html'));
+    const pageNode=parseNodes(html).find(n=>n['@id']===url+'#page');
+    assert.equal(day,pageNode.dateModified,url);
     const alternatives = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)];
     const xmlLangs = [...links.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)];
     assert.deepEqual(xmlLangs.map(m=>m.slice(1)),alternatives.map(m=>m.slice(1)),url);

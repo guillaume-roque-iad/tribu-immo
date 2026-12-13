@@ -14,7 +14,11 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html"
+    "parcours-reconversion.html",
+    "article-iad-safti.html",
+    "article-changer-reseau-rc-pro.html",
+    "article-iad-mlm.html",
+    "article-rejoindre-iad-etranger.html"
   ],
   "es": [
     "article-changer-reseau-mandats-commissions.html",
@@ -31,7 +35,11 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html"
+    "parcours-reconversion.html",
+    "article-iad-safti.html",
+    "article-changer-reseau-rc-pro.html",
+    "article-iad-mlm.html",
+    "article-rejoindre-iad-etranger.html"
   ],
   "de": [
     "article-changer-reseau-mandats-commissions.html",
@@ -48,7 +56,11 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html"
+    "parcours-reconversion.html",
+    "article-iad-safti.html",
+    "article-changer-reseau-rc-pro.html",
+    "article-iad-mlm.html",
+    "article-rejoindre-iad-etranger.html"
   ],
   "it": [
     "article-changer-reseau-mandats-commissions.html",
@@ -65,7 +77,11 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html"
+    "parcours-reconversion.html",
+    "article-iad-safti.html",
+    "article-changer-reseau-rc-pro.html",
+    "article-iad-mlm.html",
+    "article-rejoindre-iad-etranger.html"
   ],
   "pt": [
     "article-changer-reseau-mandats-commissions.html",
@@ -82,6 +98,10 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html"
+    "parcours-reconversion.html",
+    "article-iad-safti.html",
+    "article-changer-reseau-rc-pro.html",
+    "article-iad-mlm.html",
+    "article-rejoindre-iad-etranger.html"
   ]
 }

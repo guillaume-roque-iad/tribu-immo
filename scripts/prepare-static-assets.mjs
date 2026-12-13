@@ -1,7 +1,9 @@
+import { edit } from './editorial.mjs';
 import { onPage } from './on-page.mjs';
 // Run at build time. Keep stable source URLs in the repository and give each
 // deployed CSS, script and selected visual an immutable, content-addressed URL.
-import './guides.mjs';
+import {generateGuides} from './guides.mjs';
+generateGuides();
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { basename, extname, join } from 'node:path';
@@ -162,7 +164,7 @@ for (const language of languages) {
   for (const name of readdirSync(directory).filter(name => name.endsWith('.html'))) {
     const file = join(directory, name);
     const source = readFileSync(file, 'utf8');
-    let html = onPage(prepareNavigation(source,language,name),language||'fr',name)
+    let html = edit(onPage(prepareNavigation(source,language,name),language||'fr',name),language||'fr',name)
       .replace(articleUrl, (_, prefix, slug) => prefix + renamedArticles[slug])
       .replace(journeyUrl, '$1')
       .replace(/(<h1\b[^>]*>)([\s\S]*?)(<\/h1>)/gi,

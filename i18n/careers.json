@@ -1,0 +1,117 @@
+{
+  "en": {
+    "bio": [
+      "Preparing for a conversation with me",
+      "Start with a decision you need to make. You might be thinking of leaving salaried work, finding a different network or working across a border. Tell me the area you can cover, your weekly availability and the part of the role you have yet to try. If a meeting has to fit around school hours or another job, we can use that constraint when planning the week.",
+      "Comparing two ways to start",
+      "For a career change, try turning a public listing into a short seller presentation. Which homes are genuinely comparable? What would you ask about the roof, heating or recent work? Explain what further information you would need before suggesting a price. The exercise gives you a concrete way to assess the help on offer.",
+      "If you already work in property, choose an anonymised case in which two colleagues shared a sale. Write down who introduced the seller, who found the buyer and which firm received the fee. Check how a move would affect the handover and the payment date. Keep client details and copies of contracts out of the first conversation.",
+      "Questions worth putting in writing",
+      "Ask who will review your first valuation, who will be available when an offer arrives and what to do if a viewing goes badly. Request the current schedule of charges, including the cost after any introductory discount. Compare what you hear with the published rules and your own budget. A team headcount tells you nothing about what an individual earns or how quickly a sale will close.",
+      "Before deciding, agree on one next step. It could be attending a presentation, clarifying a contractual point with the network or preparing a cash-flow estimate. If the timing does not work, decide which expense or weekly commitment would need to change before you revisit the idea."
+    ],
+    "delay": [
+      "How to build a cash-flow forecast",
+      "Start with money that is actually available. Keep your emergency savings separate and subtract set-up costs once. Estimate essential household spending and business costs, including travel to valuations, insurance and the full subscription after any discount expires. Deduct only reliable income from other sources. Repeat this calculation for each month because annual bills and contract renewals can change the result.",
+      "Here is an illustration in euros. Assume a starting balance of €6,000 after set-up, a monthly shortfall of €1,500 and one commission of €2,760 before contributions and income tax. The table shows what happens if payment arrives at the end of the third month, slips to the fifth month or does not arrive. It does not predict a typical time to sell.",
+      "Month|No payment|Paid in month three|Paid in month five",
+      "What happens before the transfer?",
+      "The balance shown is the amount left at month end. If bills fall due on the first day and the commission reaches you on the last day, you may need extra cash even when the final balance looks positive. Check the lowest point on the account, then set aside the amounts due for contributions and tax. A negative figure indicates an unfunded expense. Decide in advance which costs you could postpone.",
+      "At your weekly review, choose one file and record the next event that can be verified. It might be a finance decision, an appointment with the notary or confirmation of payment. Keep the date of the last contact and the person who will follow up. If the event has no reliable date, keep it out of the cautious scenario.",
+      "Review one actual case with a colleague. Compare the dates you expected with the dates of the viewing, offer and payment. If a buyer pulled out, record why and what could have been checked earlier. Use the result to adjust one step in the following week.",
+      "Before accessing a new database, check the permissions assigned to you. Practise writing a file note on a fictional property and ask a colleague to retrieve it. If they cannot tell who is due to contact the seller and when, agree on a clearer format before opening live files."
+    ]
+  },
+  "es": {
+    "bio": [
+      "Cómo preparar una conversación conmigo",
+      "Empieza por la decisión que necesitas tomar. Quizá quieras dejar un empleo, cambiar de red o ejercer en otro país. Cuéntame qué zona puedes cubrir, de cuánto tiempo dispones y qué parte del trabajo todavía no has probado. Si tienes que recoger a tus hijos o mantener otra actividad, conviene incluir esas obligaciones en el calendario desde el principio.",
+      "Dos formas de preparar el encuentro",
+      "Si cambias de profesión, elige un anuncio público y prepara una breve presentación para el propietario. ¿Qué viviendas son comparables de verdad? ¿Qué preguntarías sobre el tejado, la calefacción o las últimas obras? Explica qué datos faltan antes de proponer un precio. Así podrás valorar la utilidad del apoyo que se te ofrece.",
+      "Si ya trabajas en el sector, piensa en una venta compartida sin identificar a los clientes. Anota quién captó la vivienda, quién encontró al comprador y qué empresa cobró los honorarios. Comprueba cómo afectaría el cambio al relevo y a la fecha de pago. Evita enviar contratos o información personal para una primera conversación.",
+      "Preguntas que conviene dejar por escrito",
+      "Pregunta quién revisará tu primera valoración, a quién acudir cuando llegue una oferta y cómo analizar una visita que no haya ido bien. Pide la tarifa vigente y el precio tras cualquier promoción inicial. Contrasta las respuestas con la documentación publicada y tu presupuesto. El tamaño de un equipo no permite deducir cuánto gana un asesor ni cuándo cerrará una venta.",
+      "Antes de decidirte, concreta el siguiente paso. Puede ser asistir a una presentación, aclarar una cláusula con la red o preparar una previsión de tesorería. Si no es el momento, identifica qué gasto o compromiso semanal tendrías que cambiar para volver a planteártelo."
+    ],
+    "delay": [
+      "Cómo preparar una previsión de tesorería",
+      "Empieza con el dinero disponible. Separa el fondo para emergencias y descuenta una sola vez los gastos de alta. Calcula los gastos esenciales del hogar y del negocio, incluidos desplazamientos, seguro y cuota completa una vez finalizada la promoción. Resta únicamente los ingresos regulares que tengas asegurados. Repite el cálculo cada mes porque los recibos anuales pueden cambiar el resultado.",
+      "Este ejemplo en euros parte de un saldo de 6.000 € después del alta, un déficit mensual de 1.500 € y una comisión de 2.760 € antes de cotizaciones e impuestos. Compara el cobro al final del tercer mes, el retraso hasta el quinto y la ausencia de cobro. No se trata de un plazo medio de venta.",
+      "Mes|Sin cobro|Cobro en el tercer mes|Cobro en el quinto mes",
+      "¿Qué ocurre antes de la transferencia?",
+      "El saldo corresponde al cierre del mes. Si los recibos llegan el primer día y la comisión el último, puedes necesitar dinero adicional aunque el saldo final sea positivo. Localiza el momento de menor liquidez y reserva las cotizaciones y los impuestos. Una cifra negativa indica un gasto sin cubrir. Decide con antelación qué pagos podrías aplazar.",
+      "En la revisión semanal elige un expediente y anota el próximo hecho verificable. Puede ser la aprobación de la hipoteca, la cita ante notario o la confirmación del pago. Registra el último contacto y quién hará el seguimiento. Si no hay una fecha fiable, excluye el cobro del escenario prudente.",
+      "Revisa un caso real con otro asesor. Compara las fechas previstas con las de la visita, la oferta y el cobro. Si el comprador se retiró, anota el motivo y qué podrías haber comprobado antes. Elige un cambio concreto para la semana siguiente.",
+      "Antes de entrar en una base de datos nueva, comprueba los permisos asignados. Redacta una nota sobre una vivienda ficticia y pide a un compañero que la localice. Si no sabe quién debe llamar al propietario ni cuándo, acordad un formato más claro antes de trabajar con expedientes reales."
+    ]
+  },
+  "it": {
+    "bio": [
+      "Come preparare il nostro colloquio",
+      "Parti dalla decisione che devi prendere. Forse vuoi lasciare il lavoro dipendente, cambiare rete o lavorare oltre confine. Indicami la zona che puoi seguire, il tempo che hai a disposizione e la parte del mestiere che non hai ancora sperimentato. Se devi conciliare gli appuntamenti con gli orari dei figli o con un’altra attività, inserisci questi vincoli in agenda fin dall’inizio.",
+      "Due modi per prepararsi",
+      "Se cambi professione, scegli un annuncio pubblico e prepara una breve presentazione per il proprietario. Quali case sono davvero comparabili? Che domande faresti sul tetto, sul riscaldamento o sugli ultimi lavori? Spiega quali informazioni ti servono prima di proporre un prezzo. Potrai così valutare quanto ti sia utile l’affiancamento proposto.",
+      "Se lavori già nel settore, pensa a una vendita condivisa senza identificare i clienti. Annota chi ha acquisito l’immobile, chi ha trovato l’acquirente e chi ha incassato gli onorari. Verifica gli effetti del passaggio sulle pratiche e sulle date di pagamento. Per il primo incontro evita di inviare contratti o dati personali.",
+      "Domande da mettere per iscritto",
+      "Chiedi chi controllerà la tua prima valutazione, a chi rivolgerti quando riceverai una proposta e come analizzare una visita andata male. Fatti dare le tariffe aggiornate e il prezzo previsto dopo gli sconti iniziali. Confronta le risposte con i documenti pubblicati e con i tuoi conti. Il numero di persone in una squadra non indica quanto guadagni il singolo consulente né quando sarà conclusa una vendita.",
+      "Prima di decidere, concorda un passo concreto. Puoi partecipare a una presentazione, chiarire una clausola con la rete o preparare una previsione di cassa. Se il momento non è adatto, individua le spese o gli impegni settimanali che dovrebbero cambiare prima di riprendere il progetto."
+    ],
+    "delay": [
+      "Come preparare una previsione di cassa",
+      "Parti dal denaro disponibile. Separa la riserva per le emergenze e sottrai una sola volta le spese di avvio. Stima i costi essenziali della famiglia e dell’attività, comprese le trasferte, l’assicurazione e il prezzo pieno del pacchetto al termine dello sconto. Sottrai solo le altre entrate certe. Ripeti il calcolo ogni mese per tenere conto delle scadenze annuali.",
+      "L’esempio in euro parte da 6.000 € disponibili dopo l’avvio, un disavanzo mensile di 1.500 € e una provvigione di 2.760 € prima di contributi e imposte. Confronta l’incasso a fine terzo mese, lo slittamento al quinto e l’assenza di entrate. Non si tratta di una previsione dei tempi medi di vendita.",
+      "Mese|Nessun incasso|Incasso al terzo mese|Incasso al quinto mese",
+      "Cosa succede prima del bonifico?",
+      "La tabella indica il saldo a fine mese. Se le bollette scadono il primo giorno e la provvigione arriva l’ultimo, può servirti altra liquidità anche con un saldo finale positivo. Controlla il punto più basso del conto e accantona contributi e imposte. Un valore negativo indica una spesa scoperta. Decidi in anticipo quali pagamenti potresti rinviare.",
+      "Nel bilancio settimanale scegli una pratica e indica il prossimo evento verificabile. Potrebbe essere la delibera del mutuo, l’appuntamento dal notaio o la conferma del pagamento. Segna l’ultimo contatto e la persona che darà seguito alla pratica. Se manca una data affidabile, escludi l’incasso dallo scenario prudente.",
+      "Esamina un caso concreto con un collega. Confronta le date previste con quelle della visita, della proposta e dell’incasso. Se l’acquirente si è ritirato, annota il motivo e cosa avresti potuto verificare prima. Scegli un solo cambiamento per la settimana successiva.",
+      "Prima di usare una nuova banca dati, controlla i permessi ricevuti. Scrivi una nota su un immobile fittizio e chiedi a un collega di recuperarla. Se non capisce chi deve contattare il proprietario e quando, concordate un formato più chiaro prima di lavorare sui fascicoli reali."
+    ]
+  },
+  "pt": {
+    "bio": [
+      "Como preparar uma conversa comigo",
+      "Comece pela decisão que precisa de tomar. Talvez queira deixar o emprego, mudar de rede ou exercer atividade noutro país. Diga-me que zona consegue acompanhar, de quanto tempo dispõe e que parte do trabalho ainda não experimentou. Se precisa de conciliar reuniões com o horário escolar dos filhos ou com outra atividade, inclua logo esses compromissos no calendário.",
+      "Duas maneiras de preparar o encontro",
+      "Se vai mudar de profissão, escolha um anúncio público e prepare uma apresentação curta para o proprietário. Que casas são realmente comparáveis? Que perguntas faria sobre o telhado, o aquecimento ou as obras recentes? Explique que informações faltam para propor um preço. O exercício ajuda a perceber se o acompanhamento oferecido responde às suas dúvidas.",
+      "Se já trabalha no setor, pense numa venda partilhada sem identificar os clientes. Registe quem angariou o imóvel, quem encontrou o comprador e que empresa recebeu os honorários. Verifique como a mudança afetaria a passagem do processo e a data de pagamento. Evite enviar contratos ou dados pessoais para a primeira conversa.",
+      "Perguntas que vale a pena deixar por escrito",
+      "Pergunte quem vai rever a primeira avaliação, a quem pode recorrer quando chegar uma proposta e como analisar uma visita que correu mal. Peça a tabela em vigor e o preço depois de terminar a promoção inicial. Compare as respostas com os documentos publicados e com o seu orçamento. A dimensão de uma equipa não permite saber quanto ganha cada consultor nem quando se concretizará uma venda.",
+      "Antes de decidir, combine um passo concreto. Pode assistir a uma apresentação, esclarecer uma cláusula com a rede ou preparar uma previsão de tesouraria. Se a altura não for adequada, identifique a despesa ou o compromisso semanal que teria de alterar para voltar a avaliar o projeto."
+    ],
+    "delay": [
+      "Como preparar uma previsão de tesouraria",
+      "Comece pelo dinheiro disponível. Separe a reserva de emergência e desconte apenas uma vez os custos iniciais. Estime as despesas essenciais da família e da atividade, incluindo deslocações, seguro e valor integral do pacote no fim do desconto. Desconte apenas outros rendimentos certos. Repita a conta todos os meses porque as despesas anuais podem alterar o resultado.",
+      "O exemplo em euros parte de 6 000 € disponíveis depois do arranque, um défice mensal de 1 500 € e uma comissão de 2 760 € antes de contribuições e impostos. Compare o recebimento no fim do terceiro mês, o adiamento para o quinto e a ausência de pagamento. Não se trata de uma previsão do prazo médio de venda.",
+      "Mês|Sem recebimento|Recebimento no terceiro mês|Recebimento no quinto mês",
+      "O que acontece antes da transferência?",
+      "A tabela mostra o saldo no fim de cada mês. Se as contas vencerem no primeiro dia e a comissão chegar no último, pode faltar dinheiro apesar de o saldo final ser positivo. Verifique o ponto mais baixo da conta e reserve os valores para contribuições e impostos. Um número negativo indica uma despesa sem cobertura. Decida com antecedência que pagamentos pode adiar.",
+      "Na revisão semanal escolha um processo e anote o próximo acontecimento verificável. Pode ser a aprovação do crédito, a data da escritura ou a confirmação do pagamento. Registe o último contacto e a pessoa responsável pelo seguimento. Se não existir uma data segura, não inclua o valor no cenário prudente.",
+      "Analise um caso concreto com um colega. Compare as datas previstas com as datas da visita, da proposta e do recebimento. Se o comprador desistiu, registe o motivo e o que poderia ter verificado antes. Escolha um único passo a alterar na semana seguinte.",
+      "Antes de utilizar uma nova base de dados, confirme as suas permissões. Escreva uma nota sobre um imóvel fictício e peça a um colega que a encontre. Se não perceber quem deve contactar o proprietário e quando, combinem um formato mais claro antes de trabalhar com processos reais."
+    ]
+  },
+  "de": {
+    "bio": [
+      "So bereiten Sie unser Gespräch vor",
+      "Beginnen Sie mit der Entscheidung, die bei Ihnen ansteht. Vielleicht möchten Sie eine Festanstellung verlassen, das Netzwerk wechseln oder in mehreren Ländern arbeiten. Beschreiben Sie die Orte, die Sie regelmäßig erreichen können, Ihre verfügbare Zeit und die Aufgaben, die Sie noch nicht ausprobiert haben. Wenn Sie Termine mit Schulzeiten oder einer anderen Tätigkeit vereinbaren müssen, tragen Sie diese Zeiten zuerst in den Kalender ein.",
+      "Zwei Beispiele für den Einstieg",
+      "Bei einem Berufswechsel wählen Sie ein öffentliches Inserat und bereiten ein kurzes Gespräch mit dem Eigentümer vor. Welche Objekte sind wirklich vergleichbar? Was würden Sie über das Dach, die Heizung und kürzlich ausgeführte Arbeiten wissen wollen? Erklären Sie, welche Informationen Ihnen für einen Preisvorschlag noch fehlen. Anhand der Antworten können Sie einschätzen, ob die angebotene Begleitung zu Ihnen passt.",
+      "Wenn Sie bereits in der Branche arbeiten, denken Sie an einen gemeinsam abgewickelten Verkauf. Wer hat den Auftrag erhalten, wer hat den Käufer gefunden und welches Unternehmen hat das Honorar vereinnahmt? Klären Sie, welche Auswirkungen ein Wechsel auf die Übergabe und den Zahlungstermin hätte. Verwenden Sie beim ersten Gespräch anonymisierte Beispiele und geben Sie keine Kundendaten weiter.",
+      "Welche Fragen sollten Sie schriftlich stellen?",
+      "Fragen Sie, wer Ihre erste Bewertung prüft, wer Sie bei einem Angebot unterstützt und wie eine erfolglose Besichtigung nachbesprochen wird. Lassen Sie sich die aktuelle Preisliste und den Preis nach Ablauf der Einstiegsaktion geben. Vergleichen Sie die Antworten mit den veröffentlichten Unterlagen und Ihrem Budget. Die Größe des Teams lässt keine Rückschlüsse auf das Einkommen einer einzelnen Person oder auf den Zeitpunkt des ersten Verkaufs zu.",
+      "Legen Sie zum Schluss den nächsten Schritt fest. Vielleicht besuchen Sie eine Präsentation, klären einen Vertragsabschnitt oder stellen einen Liquiditätsplan auf. Passt der Zeitpunkt nicht, halten Sie fest, welche Kosten oder wöchentlichen Verpflichtungen sich ändern müssten, bevor Sie den Plan erneut prüfen."
+    ],
+    "delay": [
+      "Wie stellen Sie einen Liquiditätsplan auf?",
+      "Gehen Sie von dem Geld aus, das Ihnen tatsächlich zur Verfügung steht. Lassen Sie Ihre Notfallreserve unangetastet und ziehen Sie die Kosten für den Start nur einmal ab. Schätzen Sie die notwendigen Ausgaben für Haushalt und Betrieb. Denken Sie an Fahrten zu Bewertungen, an Versicherungen und an den regulären Paketpreis nach Ablauf einer Ermäßigung. Ziehen Sie nur sichere Einnahmen aus anderen Quellen ab. Wiederholen Sie die Rechnung für jeden Monat, da Jahresbeiträge und Vertragsverlängerungen den Bedarf verändern können.",
+      "Das Beispiel rechnet mit einem verfügbaren Guthaben von 6.000 € nach den Startkosten, einer monatlichen Lücke von 1.500 € und einer Provision von 2.760 € vor Sozialabgaben und Steuern. Die Tabelle zeigt drei Fälle. Das Geld kommt am Ende des dritten Monats, erst im fünften Monat oder gar nicht. Aus dem Beispiel lässt sich keine durchschnittliche Verkaufsdauer ableiten.",
+      "Monat|Ohne Zahlung|Zahlung im dritten Monat|Zahlung im fünften Monat",
+      "Was geschieht vor dem Eingang der Überweisung?",
+      "Die Tabelle zeigt den Kontostand am Monatsende. Werden Rechnungen schon am ersten Tag fällig und kommt die Provision erst am letzten Tag an, kann es trotz eines positiven Endbetrags zwischendurch an Geld fehlen. Prüfen Sie den niedrigsten Kontostand und bilden Sie Rücklagen für Abgaben und Steuern. Ein negativer Betrag zeigt eine Finanzierungslücke. Entscheiden Sie vorab, welche Ausgaben sich verschieben lassen.",
+      "Wählen Sie bei der wöchentlichen Durchsicht einen Vorgang aus und notieren Sie den nächsten überprüfbaren Schritt. Das kann die Entscheidung der Bank, der Termin beim Notar oder eine Zahlungsbestätigung sein. Halten Sie das letzte Gespräch und die für die Rückfrage zuständige Person fest. Ohne belastbaren Termin bleibt der Betrag in der vorsichtigen Planung unberücksichtigt.",
+      "Gehen Sie mit einem Kollegen einen konkreten Vorgang durch. Vergleichen Sie geplante und tatsächliche Termine für Besichtigung, Angebot und Zahlung. Ist ein Käufer abgesprungen, halten Sie den Grund fest. Was hätten Sie früher prüfen können? Ändern Sie zunächst einen Ablauf in der nächsten Woche.",
+      "Prüfen Sie vor der ersten Nutzung der neuen Datenbank Ihre Zugriffsrechte. Schreiben Sie zu einem fiktiven Objekt eine Gesprächsnotiz und bitten Sie einen Kollegen, sie wiederzufinden. Ist unklar, wer den Eigentümer wann anrufen soll, einigen Sie sich auf ein verständlicheres Format. Prüfen Sie anschließend gemeinsam, ob der Termin auch bei einer Vertretung im Kalender sichtbar ist."
+    ]
+  }
+}
