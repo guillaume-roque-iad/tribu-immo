@@ -32,7 +32,9 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     document.head.appendChild(s);
     gtag('js', new Date());
-    gtag('config', ID, { anonymize_ip: true, send_page_view: true });
+    // The cookie notice caps the lifetime at 13 months from the first visit.
+    gtag('config', ID, { anonymize_ip: true, send_page_view: true,
+      cookie_expires: 390 * 24 * 60 * 60, cookie_update: false });
   }
 
   function lire() { try { return localStorage.getItem(CLE); } catch (e) { return null; } }

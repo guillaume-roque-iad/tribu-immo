@@ -114,15 +114,15 @@ function prepareNavigation(html, language, name) {
     html = html.slice(0,endHeader)+body;
   }
   const cookie = {
-    fr:['Avec votre accord, Google Analytics utilise des cookies et transmet vos données de visite à Google. Le refus ne limite pas le site.', 'Détails'],
-    en:['With your consent, Google Analytics sets cookies and sends visit data to Google. Declining does not limit access.', 'Details'],
-    es:['Si aceptas, Google Analytics usa cookies y envía datos de tu visita a Google. Puedes rechazar sin perder funciones.', 'Detalles'],
-    de:['Mit Ihrer Zustimmung setzt Google Analytics Cookies und sendet Besuchsdaten an Google. Ablehnen schränkt die Nutzung nicht ein.', 'Details'],
-    it:['Con il tuo consenso Google Analytics usa cookie e invia a Google i dati di visita. Puoi rifiutare senza limitazioni.', 'Dettagli'],
-    pt:['Se aceitar, o Google Analytics utiliza cookies e envia dados da visita à Google. Pode recusar sem perder funcionalidades.', 'Detalhes']
+    fr:['Avec votre accord, Google Analytics utilise des cookies et transmet vos données de visite à Google. Le refus ne limite pas le site.', 'Utilisation des cookies'],
+    en:['With your consent, Google Analytics sets cookies and sends visit data to Google. Declining does not limit access.', 'Cookie policy'],
+    es:['Si aceptas, Google Analytics usa cookies y envía datos de tu visita a Google. Puedes rechazar sin perder funciones.', 'Política de cookies'],
+    de:['Mit Ihrer Zustimmung setzt Google Analytics Cookies und sendet Besuchsdaten an Google. Ablehnen schränkt die Nutzung nicht ein.', 'Cookie-Hinweise'],
+    it:['Con il tuo consenso Google Analytics usa cookie e invia a Google i dati di visita. Puoi rifiutare senza limitazioni.', 'Informativa sui cookie'],
+    pt:['Se aceitar, o Google Analytics utiliza cookies e envia dados da visita à Google. Pode recusar sem perder funcionalidades.', 'Política de cookies']
   }[lang];
   html = html.replace(/(<div class="bc-txt">\s*<strong>[^<]+<\/strong>\s*)<p>[\s\S]*?<\/p>/, (_,prefix)=>
-    prefix+'<p>'+cookie[0]+' <a href="'+(language?'/'+language:'')+'/mentions-legales">'+cookie[1]+'</a></p>');
+    prefix+'<p>'+cookie[0]+' <a href="'+(language?'/'+language:'')+'/mentions-legales#cookies">'+cookie[1]+'</a></p>');
   html = html.replace(/<span>[^<>]*Platinum[^<>]*<\/span>/gi, '<span>'+teamRoles[lang]+'</span>');
   html = html.replace(/<nav class="language-bar"[^>]*>[\s\S]*?<\/nav>/g, bar =>
     bar.replace(/<a ([^>]*\blang="([a-z]{2})"[^>]*)>([^<]+)<\/a>/g,

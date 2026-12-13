@@ -59,6 +59,7 @@ test('one heading, unique snippets and one JSON-LD graph per indexable page',()=
     for(const [regex,max] of [[/<title>(.*?)<\/title>/,60],[/<meta name="description" content="([^"]+)"/,160]]){
       const value=html.match(regex)?.[1];
       assert.ok(value && value.length<=max && !snippets.has(value),url+' '+value);
+      if(max===60) assert.ok(value.endsWith(' | Tribu Immo'),url+' '+value);
       snippets.add(value);
     }
     assert.equal(html.match(/application\/ld\+json/g)?.length,1,url);
@@ -222,7 +223,21 @@ test('Google Analytics stays off without consent, waits for idle and respects ca
     if(choice==='optIn')clicks['bc-accepter']();
     assert.equal(loaded.length,0);
     queue.forEach(fn=>fn());
+    if (loaded.length) {
+      const config=context.dataLayer.find(call=>call[0]==='config')[2];
+      assert.equal(config.cookie_update,false);
+      assert.equal(config.cookie_expires,390*86400);
+    }
     assert.equal(loaded.length,['accepte','optIn'].includes(choice)?1:0);
   }
 });
 
+test('the cookie notice opens the correct section in each language',()=>{
+  for (const lang of ['fr','de','en','es','it','pt']) {
+    const prefix=lang==='fr'?'':lang+'/';
+    const target=prefix+'mentions-legales';
+    assert.equal(read(target+'.html').match(/id="cookies"/g)?.length,1,lang);
+    const home=read(prefix+'index.html');
+    assert.ok(home.includes('href="/'+target+'#cookies"'),lang);
+  }
+});
