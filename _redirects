@@ -1,5 +1,8 @@
 # Anciennes URL des guides et URL explicite de la page d’accueil.
 /index.html / 301
+/article-reconversion-2026 /parcours-reconversion 301
+/article-reconversion-2026/ /parcours-reconversion 301
+/article-reconversion-2026.html /parcours-reconversion 301
 /article-1 /statut-demarches-mandataire-immobilier 301
 /article-1.html /statut-demarches-mandataire-immobilier 301
 /article-2 /mandataire-iad-ou-agent-immobilier 301

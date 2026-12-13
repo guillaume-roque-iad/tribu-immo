@@ -226,6 +226,7 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
   caption.textContent=labels[0];
   toggle.replaceChildren(glyph,caption);
   function setOpen(open){
+    if(open)addMenuIcons();
     menu.classList.toggle('open',open);
     toggle.setAttribute('aria-expanded',String(open));
     toggle.setAttribute('aria-label',open?labels[1]:labels[0]);
@@ -238,6 +239,7 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
     if(!element || element.querySelector('.nav-iad-icon'))return;
     const img=document.createElement('img');
     img.className='nav-iad-icon';
+    img.loading='lazy';
     img.src='/assets/iad-icons/'+filename+'.svg';
     img.alt='';
     img.setAttribute('aria-hidden','true');
@@ -263,13 +265,15 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
     [/#newsletter/, 'mail'],
     [/#rejoindre/, 'mail']
   ];
-  menu.querySelectorAll('a').forEach(link=>{
-    const href=link.getAttribute('href')||'';
-    const pair=icons.find(([regex])=>regex.test(href));
-    if(pair)mark(link,pair[1]);
-  });
-  const project=menu.querySelector('.nav-project summary');
-  if(project)mark(project,'document');
+  function addMenuIcons(){
+    menu.querySelectorAll('a').forEach(link=>{
+      const href=link.getAttribute('href')||'';
+      const pair=icons.find(([regex])=>regex.test(href));
+      if(pair)mark(link,pair[1]);
+    });
+    const project=menu.querySelector('.nav-project summary');
+    if(project)mark(project,'document');
+  }
   setOpen(false);
   toggle.addEventListener('click',()=>setOpen(!menu.classList.contains('open')));
   menu.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});

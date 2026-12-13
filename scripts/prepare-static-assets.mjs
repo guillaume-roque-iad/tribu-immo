@@ -59,6 +59,17 @@ const teamRoles = {
 };
 function prepareNavigation(html, language, name) {
   const lang = language || 'fr';
+  if (!language) html=html.replace(/href="(?:https:\/\/tribu-immo\.com)?\/article-reconversion-2026(?:\.html)?(?=[?#"])/g,'href="/parcours-reconversion');
+  if (lang==='es') html=html.replace(/\b([Cc])onsejer(o|a)(s?)\b/g,(_,c,g,s)=>(c==='C'?'A':'a')+'sesor'+(g==='a'?'a'+s:s?'es':''));
+  if (lang==='pt') html=html.replace(/\b([Cc])onselheir(o|a)(s?)\b/g,(_,c,g,s)=>c+'onsultor'+(g==='a'?'a'+s:s?'es':''));
+  html=html.replace(/\b[Ll]a Tribu Immo\b/g,'Tribu Immo')
+    .replace(/<img\b[^>]*src="\/photo-guillaume-portrait-800\.webp"[^>]*>/gi,img=>img.includes('srcset=')?img:
+      img.replace('<img ','<img srcset="/photo-guillaume-portrait-480.webp 480w, /photo-guillaume-portrait-800.webp 800w" sizes="(max-width: 380px) 85vw, 330px" '))
+    .replace(/<a\b[^>]*href="[^"]*(?:[?&](?:session|profil)=|\/agenda\/[^"]+\.ics)[^"]*"[^>]*>/gi,a=>
+      a.includes('nofollow') ? a : a.includes('rel="') ? a.replace('rel="','rel="nofollow ') : a.slice(0,-1)+' rel="nofollow">');
+  // One common team mark, kept separate from the iad logo.
+  if (!html.includes('class="team-mark"')) html=html.replace('<div class="footer-bottom">',
+    '<div class="footer-bottom"><img class="team-mark" src="/assets/optimized/IAD_ICONS-09-v1.png" width="56" height="56" alt="" aria-hidden="true" loading="lazy">');
   // Three older page templates still embed an old copy of the stylesheet.
   // Use the same versioned CSS as the rest of the site on every route.
   html = html.replace(/<style data-inline-css="redesign">[\s\S]*?<\/style>/,
@@ -114,12 +125,12 @@ function prepareNavigation(html, language, name) {
     html = html.slice(0,endHeader)+body;
   }
   const cookie = {
-    fr:['Avec votre accord, Google Analytics utilise des cookies et transmet vos données de visite à Google. Le refus ne limite pas le site.', 'Utilisation des cookies'],
-    en:['With your consent, Google Analytics sets cookies and sends visit data to Google. Declining does not limit access.', 'Cookie policy'],
-    es:['Si aceptas, Google Analytics usa cookies y envía datos de tu visita a Google. Puedes rechazar sin perder funciones.', 'Política de cookies'],
-    de:['Mit Ihrer Zustimmung setzt Google Analytics Cookies und sendet Besuchsdaten an Google. Ablehnen schränkt die Nutzung nicht ein.', 'Cookie-Hinweise'],
-    it:['Con il tuo consenso Google Analytics usa cookie e invia a Google i dati di visita. Puoi rifiutare senza limitazioni.', 'Informativa sui cookie'],
-    pt:['Se aceitar, o Google Analytics utiliza cookies e envia dados da visita à Google. Pode recusar sem perder funcionalidades.', 'Política de cookies']
+    fr:['Acceptez-vous les cookies de Google Analytics pour mesurer les visites du site ?', 'Détails et confidentialité'],
+    en:['Allow Google Analytics cookies to measure visits to this site?', 'Cookie policy'],
+    es:['¿Aceptas las cookies de Google Analytics para medir las visitas?', 'Política de cookies'],
+    de:['Darf Google Analytics mit Cookies die Besuche dieser Website messen?', 'Cookie-Hinweise'],
+    it:['Accetti i cookie di Google Analytics per misurare le visite al sito?', 'Informativa sui cookie'],
+    pt:['Aceita os cookies do Google Analytics para medir as visitas ao site?', 'Política de cookies']
   }[lang];
   html = html.replace(/(<div class="bc-txt">\s*<strong>[^<]+<\/strong>\s*)<p>[\s\S]*?<\/p>/, (_,prefix)=>
     prefix+'<p>'+cookie[0]+' <a href="'+(language?'/'+language:'')+'/mentions-legales#cookies">'+cookie[1]+'</a></p>');
@@ -130,7 +141,7 @@ function prepareNavigation(html, language, name) {
   if (name==='presentation-opportunites-affaires.html' && !html.includes('class="btn poa-choose"')) {
     html = html.replace(/(<h1 id="poa-title">[\s\S]*?<\/h1>)/, '$1<a class="btn poa-choose" href="#poa-dates">'+labels[lang]+'</a>');
   }
-  return html.replace(/<a\b[^>]*href="\/agenda\/[^"]+\.ics"[^>]*>/gi, a=>a.includes('rel=') ? a : a.slice(0,-1)+' rel="nofollow">')
+  return html
     .replace(/<img\b[^>]*src="\/assets\/iad-icons\/[^"]+"[^>]*alt=""[^>]*>/gi, img=>img.includes('aria-hidden') ? img : img.slice(0,-1)+' aria-hidden="true">');
 }
 

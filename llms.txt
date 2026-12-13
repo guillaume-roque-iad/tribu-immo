@@ -1,4 +1,4 @@
-# La Tribu Immo
+# Tribu Immo
 
 > Site de recrutement indépendant de Guillaume Roque, conseiller immobilier indépendant, manager et formateur au sein du réseau iad France. Il présente le métier de mandataire immobilier, les parcours d’intégration, les coûts et les modalités d’accompagnement.
 
@@ -6,11 +6,16 @@ Les commissions et simulations sont données en euros hors taxes avant charges e
 
 ## Parcours et accompagnement
 
-- [La Tribu Immo](https://tribu-immo.com/): Équipe de conseillers immobiliers iad de Guillaume Roque et parcours proposés aux candidats.
+- [Rejoindre iad à Narbonne et dans l’Aude](https://tribu-immo.com/iad-narbonne-aude) – Secteur, accompagnement local, réunions et visioconférences.
+- [Comparer iad, SAFTI, Capifrance et Liberkeys](https://tribu-immo.com/iad-vs-autres-reseaux-mandataires) – Calcul des commissions et critères de choix avec les sources des réseaux.
+- [Avis et limites](https://tribu-immo.com/decouvrir-iad#avis) – Questions à poser aux conseillers avant de s’engager.
+- [Parrainage et marketing de réseau](https://tribu-immo.com/article-parrainage#mlm) – Origine des commissions et points de vigilance.
+
+- [Tribu Immo](https://tribu-immo.com/): Équipe de conseillers immobiliers iad de Guillaume Roque et parcours proposés aux candidats.
 - [Découvrir iad](https://tribu-immo.com/decouvrir-iad): Modèle, statut, outils, formation et accompagnement dans le réseau.
 - [Devenir conseiller immobilier iad](https://tribu-immo.com/devenir-conseiller-immobilier-iad): Étapes pour préparer un projet de conseiller immobilier indépendant avec l’équipe.
 - [Statut et démarches du mandataire immobilier](https://tribu-immo.com/statut-demarches-mandataire-immobilier): Statut d’agent commercial mandataire et démarches de démarrage en France.
-- [Reconversion dans l’immobilier](https://tribu-immo.com/article-reconversion-2026): Préparer son passage vers une activité immobilière indépendante.
+- [Reconversion dans l’immobilier](https://tribu-immo.com/parcours-reconversion): Préparer son passage vers une activité immobilière indépendante.
 - [Choisir son accompagnement](https://tribu-immo.com/article-choisir-accompagnement-immobilier): Critères pour comparer la formation, le suivi et la disponibilité d’un accompagnement.
 - [Les 90 premiers jours](https://tribu-immo.com/guide-1-mandataire-iad): Repères pour construire les premières semaines d’activité.
 - [Changer de réseau immobilier](https://tribu-immo.com/changer-reseau-immobilier): Points à examiner et étapes pour préparer la transition.
