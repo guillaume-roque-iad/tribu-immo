@@ -710,3 +710,5 @@ body.editorial{background:white}.editorial .navbar{display:none}.editorial .qnav
  .hero-new .hero-inner{padding-top:1rem}
  .hero-new .hero-copy h1{font-size:1.7rem}
 }
+
+#cookies{scroll-margin-top:calc(var(--header-height,150px) + 1rem)}
