@@ -1,12 +1,34 @@
-// Archive expired presentations as text, without keeping registration links.
+// Revalidate on open tabs, back/forward navigation and immediately before submission.
 (() => {
- const cards=[...document.querySelectorAll('[data-poa-start]')];
- const expired=cards.filter(c=>Date.parse(c.dataset.poaStart)<=Date.now());
- if(!expired.length)return;
- const section=expired[0].closest('section');if(!section)return;
- let archive=section.querySelector('[data-presentation-archive]');
- if(!archive){archive=document.createElement('details');archive.className='project-archive';archive.dataset.presentationArchive='';const title=document.createElement('summary');title.textContent=({fr:'Présentations passées',es:'Presentaciones anteriores',en:'Past presentations',de:'Vergangene Präsentationen',pt:'Apresentações anteriores',it:'Presentazioni passate',ca:'Presentacions anteriors'})[document.documentElement.lang.slice(0,2)]||'Past presentations';archive.append(title,document.createElement('ul'));section.append(archive);}
- expired.forEach(c=>{const item=document.createElement('li');item.textContent=(c.querySelector('time')||c.querySelector('h3')||c).textContent.trim();archive.querySelector('ul').append(item);c.remove();});
+ const cards = [...document.querySelectorAll('article[data-poa-start]')];
+ if(!cards.length)return;
+ let timer;
+ function refresh(event){
+   clearTimeout(timer);
+   const now=Date.now();
+   let delay=Infinity,changed=false;
+   for(const card of cards){
+     const start=card.dataset.poaStart;
+     const wait=Date.parse(start)-3600000-now;
+     if(!card.isConnected || !Number.isFinite(wait))continue;
+     if(wait>0){delay=Math.min(delay,wait);continue;}
+     for(const option of document.querySelectorAll('option[data-poa-option],#presentation-session option')){
+       if(option.dataset.poaOption!==start && option.value!==start.slice(0,10))continue;
+       if(option.selected){
+         option.closest('select').value='';
+         if(event?.type==='submit'){event.preventDefault();event.stopImmediatePropagation();option.closest('select').reportValidity();}
+       }
+       option.remove();
+     }
+     card.remove();changed=true;
+   }
+   if(changed)document.dispatchEvent(new Event('poa:closed'));
+   if(Number.isFinite(delay))timer=setTimeout(refresh,Math.min(delay+5,2147483647));
+ }
+ refresh();
+ addEventListener('pageshow',refresh);
+ document.addEventListener('visibilitychange',refresh);
+ document.addEventListener('submit',refresh,true);
 })();
 var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl5aIjmCr2oCBlfJFzq8EiVZVpsG4gTRREGtLxAWQFbn8360Q/exec';
 
@@ -331,7 +353,7 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
   presentiel:select.querySelector('optgroup[data-meeting-format="presentiel"]')
  };
  const cards=[...document.querySelectorAll('article[data-poa-start]')]
-  .filter(card=>Number.isFinite(Date.parse(card.dataset.poaStart))&&Date.parse(card.dataset.poaStart)>Date.now())
+  .filter(card=>Number.isFinite(Date.parse(card.dataset.poaStart))&&Date.parse(card.dataset.poaStart)>Date.now()+3600000)
   .sort((a,b)=>Date.parse(a.dataset.poaStart)-Date.parse(b.dataset.poaStart));
  for(const card of cards){
   const badge=card.querySelector('.num, .eyebrow')?.textContent||'';

@@ -104,7 +104,7 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
     }
     if (type(n)==='Event') {
       const day = n.startDate.slice(0,10);
-      const eventUrl = url+'?session='+day;
+      const eventUrl = url+'#session-'+day;
       const date = new Intl.DateTimeFormat(inLanguage, {dateStyle:'long', timeStyle:'short', timeZone:'Europe/Paris'}).format(new Date(n.startDate));
       Object.assign(n,id(url+'#'+day),{url:eventUrl, image, organizer:person, description:names[lang]+' · '+date+' · '+(n.location?.name || 'Google Meet')});
       if (n.location?.['@type']==='Place' && n.location.address?.addressLocality==='Narbonne'

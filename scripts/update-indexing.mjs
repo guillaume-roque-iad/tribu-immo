@@ -109,11 +109,11 @@ for (const p of pages) {
 const indexableCanonicalUrls = new Set(pages.filter(p => !p.excluded).map(p => p.canonical));
 
 // Only advertise multilingual groups containing real, indexable alternatives.
-// A French-only page needs neither a self-alternate nor an x-default.
+// French-only pages use fr and x-default.
 for (const page of pages) {
   if (!page.excluded) {
     const alternatives = pages.filter(p => p.name === page.name && !p.excluded);
-    if (alternatives.length > 1) {
+    if (alternatives.length > 0) {
       let annotations = alternatives.map(p => `<link rel="alternate" hreflang="${p.lang}" href="${xml(p.canonical)}">`).join('');
       const french = alternatives.find(p => p.lang === 'fr');
       if (french) annotations += `<link rel="alternate" hreflang="x-default" href="${xml(french.canonical)}">`;

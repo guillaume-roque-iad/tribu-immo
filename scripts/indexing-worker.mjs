@@ -5,7 +5,7 @@ const jsonLd = /(<script\b[^>]*type=["']application\/ld\+json["'][^>]*>)([\s\S]*
 export function filterExpiredEvents(html, now) {
   const closed = new Set();
   html = html.replace(/<article\b[^>]*\bdata-poa-start="([^"]+)"[^>]*>[\s\S]*?<\/article>/gi, (card,start) => {
-    if (!(Date.parse(start) <= now)) return card;
+    if (!(Date.parse(start) <= now + 3600000)) return card;
     closed.add(start.slice(0,10));
     return '';
   });
@@ -20,10 +20,7 @@ export function filterExpiredEvents(html, now) {
     }
     const graph = schema?.['@graph'];
     if (!Array.isArray(graph)) return block;
-    const upcoming = graph.filter(node => node?.['@type'] !== 'Event' || !(Date.parse(node.endDate) <= now));
-    for (const event of upcoming) {
-      if (event?.['@type']==='Event' && event.offers && Date.parse(event.startDate)<=now) delete event.offers;
-    }
+    const upcoming = graph.filter(node => node?.['@type'] !== 'Event' || !(Date.parse(node.startDate) <= now + 3600000));
     if (!upcoming.length) return '';
     schema['@graph'] = upcoming;
     return open + JSON.stringify(schema).replaceAll('<', '\\u003c') + close;
@@ -41,14 +38,21 @@ export default {
       }
     }
     // Calendar attachments can be downloaded but should not appear as search hits.
-    if (/^\/agenda\/[^/]+\/[^/]+\.ics$/i.test(url.pathname)) {
+    if (url.pathname === '/assets/checklist-changement-reseau.csv' || /^\/agenda\/[^/]+\/[^/]+\.ics$/i.test(url.pathname)) {
       const file = await env.ASSETS.fetch(request);
       const calendar = new Response(file.body, file);
       calendar.headers.set('X-Robots-Tag','noindex');
       return calendar;
     }
     const isPresentation = presentationPage.test(url.pathname);
-    const isSession = isPresentation && url.searchParams.has('session');
+    // Legacy booking links resolve to the canonical document, preserving campaigns.
+    const session = url.searchParams.get('session');
+    if (isPresentation && /^\d{4}-\d{2}-\d{2}$/.test(session) && /^(GET|HEAD)$/.test(request.method)) {
+      url.pathname=url.pathname.replace(/(?:\.html|\/)$/, '');
+      url.searchParams.delete('session');
+      url.hash='session-'+session;
+      return Response.redirect(url.href, 301);
+    }
     const isProfile = simulatorPage.test(url.pathname) && url.searchParams.has('profil');
     const hasEventMarkup = (isPresentation || /^\/(?:en\/|es\/|de\/|it\/|pt\/)?$/.test(url.pathname)) && (request.method === 'GET' || request.method === 'HEAD');
     const transform = hasEventMarkup || isProfile;
@@ -62,13 +66,13 @@ export default {
     const response = await env.ASSETS.fetch(assetRequest);
     const isDynamicHtml = transform && response.status === 200 &&
       response.headers.get('Content-Type')?.includes('text/html');
-    const markNoindex = (isSession || isProfile) && (response.status === 200 || response.status === 304);
+    const markNoindex = isProfile && (response.status === 200 || response.status === 304);
     if (!isDynamicHtml && !markNoindex) return response;
 
     const headers = new Headers(response.headers);
     if (isDynamicHtml) {
       for (const header of ['Content-Length', 'Content-Encoding', 'ETag', 'Last-Modified']) headers.delete(header);
-      headers.set('Cache-Control', isPresentation ? 'no-store' : 'public, max-age=0, must-revalidate');
+      headers.set('Cache-Control', hasEventMarkup ? 'no-store' : 'public, max-age=0, must-revalidate');
     }
     if (markNoindex) {
       headers.set('X-Robots-Tag', 'noindex, follow');

@@ -1,5 +1,6 @@
 // Run at build time. Keep stable source URLs in the repository and give each
 // deployed CSS, script and selected visual an immutable, content-addressed URL.
+import './guides.mjs';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { basename, extname, join } from 'node:path';
@@ -59,6 +60,16 @@ const teamRoles = {
 };
 function prepareNavigation(html, language, name) {
   const lang = language || 'fr';
+  html=html.replace(/href="\/(en|es|de|it|pt)\/article-reconversion-2026(?:\.html|\/)?(?=[?#"])/g,'href="/$1/parcours-reconversion');
+  if(name==='parcours-reconversion.html' && !language) html=html.replace(/<nav class="language-bar"[\s\S]*?<\/nav>/,n=>n.replace(/href="\/(en|es|de|it|pt)\/"/g,'href="/$1/parcours-reconversion"'));
+  const notice = {fr:'Les inscriptions ferment une heure avant le début de chaque présentation.',en:'Registration closes one hour before each session starts.',es:'La inscripción se cierra una hora antes de cada sesión.',de:'Die Anmeldung endet eine Stunde vor Veranstaltungsbeginn.',it:'Le iscrizioni chiudono un’ora prima di ogni incontro.',pt:'As inscrições encerram uma hora antes de cada sessão.'};
+  html=html.replaceAll('https://www.google.com/maps?cid=10249811500579735043','https://maps.app.goo.gl/7YMDYy23162RHRKC7')
+    .replace(/(\/presentation-opportunites-affaires)\?session=(\d{4}-\d{2}-\d{2})(?:#inscription)?/g,'$1#session-$2')
+    .replace(/<article\b[^>]*data-poa-start="(\d{4}-\d{2}-\d{2})[^"]*"[^>]*>/g,(tag,day)=>tag.includes(' id=')?tag:tag.replace('<article ','<article id="session-'+day+'" '))
+    .replace(/(<select\b[^>]*(?:id="presentation-session"|data-home-meeting-select)[^>]*>)/,'<small class="deadline">'+notice[lang]+'</small>$1')
+    .replace(/href="(?:https:\/\/tribu-immo\.com)?\/(en|es|de|it|pt)(?=[?#"])/g,'href="/$1/')
+    .replace(/href="(?:https:\/\/tribu-immo\.com)?\/article-reconversion-2026(?:\.html|\/)?(?=[?#"])/g,'href="/parcours-reconversion');
+  if(language)html=html.replace(/href="\/(?:(?:en|es|it|pt|de)\/)?decouvrir-iad(?:\.html)?(?:#[^"]+)?"/g,'href="/'+language+'/devenir-conseiller-immobilier-iad"');
   if (!language) html=html.replace(/href="(?:https:\/\/tribu-immo\.com)?\/article-reconversion-2026(?:\.html)?(?=[?#"])/g,'href="/parcours-reconversion');
   if (lang==='es') html=html.replace(/\b([Cc])onsejer(o|a)(s?)\b/g,(_,c,g,s)=>(c==='C'?'A':'a')+'sesor'+(g==='a'?'a'+s:s?'es':''));
   if (lang==='pt') html=html.replace(/\b([Cc])onselheir(o|a)(s?)\b/g,(_,c,g,s)=>c+'onsultor'+(g==='a'?'a'+s:s?'es':''));
@@ -92,7 +103,7 @@ function prepareNavigation(html, language, name) {
 };
   // Playiad genealogy, 13 December 2026. All five levels, including managers.
   html = html.replace(/<strong>130\+<\/strong><span>[^<]*<\/span>/g,
-    '<strong>130</strong><span>'+headcountLabels[lang]+'</span>');
+    '<strong>130</strong><span>'+headcountLabels[lang]+' (Playiad)</span>');
   const bio = {
     fr:'Conseiller immobilier indépendant et manager iad depuis 2013, à Narbonne, dans l’Aude et l’Hérault.',
     en:'Independent property adviser and team manager with iad since 2013, based in Narbonne, France.',

@@ -5,7 +5,7 @@ main = "scripts/indexing-worker.mjs"
 
 [assets]
 binding = "ASSETS"
-run_worker_first = ["/agenda/*","/","/en","/en/","/de","/de/","/es","/es/","/it","/it/","/pt","/pt/","/presentation-opportunites-affaires*","/simulateur*","/en/presentation-opportunites-affaires*","/es/presentation-opportunites-affaires*","/it/presentation-opportunites-affaires*","/de/presentation-opportunites-affaires*","/pt/presentation-opportunites-affaires*"]
+run_worker_first = ["/assets/checklist-changement-reseau.csv","/agenda/*","/","/en","/en/","/de","/de/","/es","/es/","/it","/it/","/pt","/pt/","/presentation-opportunites-affaires*","/simulateur*","/en/presentation-opportunites-affaires*","/es/presentation-opportunites-affaires*","/it/presentation-opportunites-affaires*","/de/presentation-opportunites-affaires*","/pt/presentation-opportunites-affaires*"]
 directory = "."
 
 [build]

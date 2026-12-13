@@ -87,26 +87,32 @@ test('calendar deadlines are evaluated per request in all languages',()=>{
     const events=doc=>parseNodes(doc).filter(n=>n['@type']==='Event');
     assert.ok(events(html).length);
     for(const event of events(html)){
-      const until=Date.parse(event.endDate), day=event.startDate.slice(0,10);
+      const until=Date.parse(event.startDate)-3600000, day=event.startDate.slice(0,10);
       assert.ok(events(filterExpiredEvents(html,until-1)).some(e=>e.url===event.url));
       const after=filterExpiredEvents(html,until);
       assert.ok(!events(after).some(e=>e.url===event.url));
       assert.ok(!after.includes('/'+day+'.ics'));
       assert.ok(!after.includes('data-poa-start="'+day));
       assert.ok(!after.includes('value="'+day+'"'));
-      assert.ok(event.url.includes('?session='+day));
+      assert.ok(event.url.endsWith('#session-'+day) && html.includes('id="session-'+day+'"'));
       assert.equal(event.organizer['@id'],base+'/#guillaume-roque');
       if(event.isAccessibleForFree)assert.equal(event.offers.price,0);
     }
   }
 });
 
-test('session and profile variants preserve their canonical and are noindex in both HTML and headers',async()=>{
+test('session links redirect once, profiles remain noindex',async()=>{
   for(const path of ['/presentation-opportunites-affaires?session=2026-12-22','/simulateur?profil=equipe','/en/presentation-opportunites-affaires?session=2026-12-22']){
     const url=new URL(path,base);
     const env={ASSETS:{fetch:()=>new Response(read(url.pathname.slice(1)+'.html'),{headers:{'Content-Type':'text/html','ETag':'old'}})}};
     for(const method of ['GET','HEAD']){
       const response=await worker.fetch(new Request(url,{method}),env);
+      if(url.searchParams.has('session')){
+        assert.equal(response.status,301);
+        assert.equal(response.headers.get('location'),base+url.pathname+'#session-2026-12-22');
+        assert.equal(response.headers.get('X-Robots-Tag'),null);
+        continue;
+      }
       assert.equal(response.headers.get('X-Robots-Tag'),'noindex, follow');
       assert.equal(response.headers.get('ETag'),null);
       if(method==='GET'){

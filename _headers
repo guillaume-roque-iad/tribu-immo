@@ -74,3 +74,6 @@
   Cache-Control: public, max-age=86400
 /photo-guillaume-800.webp
   Cache-Control: public, max-age=86400
+
+/assets/checklist-changement-reseau.csv
+  X-Robots-Tag: noindex

@@ -23,7 +23,10 @@
   session.setAttribute('aria-describedby', status.id);
   const error = document.getElementById('f-erreur');
   let sessions = [], ready = false, busy = false;
-  let requested = new URLSearchParams(location.search).get('session');
+  const fromHash=()=>location.hash.match(/^#session-(\d{4}-\d{2}-\d{2})$/)?.[1];
+  let requested = fromHash() || new URLSearchParams(location.search).get('session');
+  addEventListener('hashchange',()=>{if(fromHash()) choose(fromHash());});
+  session.addEventListener('change',()=>{requested=session.value;});
   const dateLabel = s => new Intl.DateTimeFormat(lang, {dateStyle:'full', timeStyle:'short', timeZone:'Europe/Paris'}).format(new Date(s.start)) + ' · ' + (s.format === 'En visio' ? ui[9] : s.format);
   function choose(value) {
     requested = value;
@@ -36,7 +39,7 @@
     const available = new Set();
     document.querySelectorAll('[data-poa-start]').forEach(card => {
       const date = card.querySelector('[data-session]')?.dataset.session;
-      const future = new Date(card.dataset.poaStart).getTime() > Date.now();
+      const future = new Date(card.dataset.poaStart).getTime() > Date.now() + 3600000;
       card.hidden = !future;
       if (date && future) available.add(date);
     });
@@ -48,12 +51,15 @@
     choose(requested);
     ready = sessions.length > 0;
     status.textContent = ready ? ui[2] : ui[3];
-    session.disabled = button.disabled = !ready;
+    session.disabled = !ready;
+    button.disabled = busy || !ready;
   }
   window.preparerInscriptionPresentation = function (event) {
     event.preventDefault();
     event.stopImmediatePropagation();
-    if (!ready || busy || !form.reportValidity()) return false;
+    const selected=session.value;
+    loadSessions();
+    if (!selected || selected!==session.value || !ready || busy || !form.reportValidity()) return false;
     const data = new FormData(form);
     if (data.get('societe')) return false;
     data.set('action', 'presentation_register');
@@ -83,4 +89,7 @@
   };
   document.querySelectorAll('[data-session]').forEach(link => link.addEventListener('click', () => {choose(link.dataset.session); if(ready) session.focus({preventScroll:true});}));
   loadSessions();
+  addEventListener('pageshow',loadSessions);
+  document.addEventListener('visibilitychange',loadSessions);
+  document.addEventListener('poa:closed',loadSessions);
 })();
