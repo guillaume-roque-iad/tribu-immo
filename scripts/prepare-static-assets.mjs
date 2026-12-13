@@ -135,7 +135,7 @@ function prepareNavigation(html, language, name) {
       if (/class="[^"]*footer-/.test(img)) return img;
       const first=candidate;
       candidate=false;
-      if (first) return img.replace(/\sloading="lazy"/i,' loading="eager"');
+      if (first && !img.includes('class="local-plan"')) return img.replace(/\sloading="lazy"/i,' loading="eager"');
       if (!/\s(?:loading|fetchpriority)=/.test(img) && !img.includes('data:image/')) return img.replace('<img ','<img loading="lazy" ');
       return img;
     });

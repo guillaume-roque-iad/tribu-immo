@@ -106,7 +106,13 @@ const citations={
 export function evidence(lang,keys){
  return '<p class="source-note">'+info[lang][0]+' · '+keys.map(k=>'<a href="'+refs[k][1]+'">'+refs[k][0]+'</a>').join(' · ')+'</p><p class="source-note">'+info[lang][1]+'</p>';
 }
+export const localGuides=JSON.parse(fs.readFileSync(new URL('i18n/local-guides.json',root)));
 export function generateGuides(){
+for (const [lang,copy] of Object.entries(localGuides)){
+  const map='<img class="local-plan" width="680" height="216" src="/assets/optimized/secteur-narbonne-'+lang+'-v1.svg" alt="Carcassonne, Lézignan-Corbières, Narbonne, Béziers, Montpellier" loading="lazy" decoding="async"><p><a href="https://maps.app.goo.gl/7YMDYy23162RHRKC7">'+copy.map+'</a></p>';
+  publishGuide(lang,'iad-narbonne-aude',copy.area,'2026-12-13',map,'WebPage');
+  publishGuide(lang,'iad-vs-autres-reseaux-mandataires',copy.networks,'2026-12-13',evidence(lang,['iad','safti']));
+}
 for(const [lang,row] of Object.entries(courses))publishGuide(lang,'parcours-reconversion',row,'2026-12-13','','WebPage');
 for(const [slug,translations] of Object.entries(articles)){
  for(const [lang,row] of Object.entries(translations)){

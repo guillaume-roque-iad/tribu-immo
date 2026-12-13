@@ -74,3 +74,14 @@ test('Alternative formats resolve and public guides have a local language versio
   }
  }
 });
+
+test('The local map, the four-network comparison and the budgeting guide are connected',()=>{
+ for(const prefix of lang.slice(1)){
+  const area=read(prefix+'iad-narbonne-aude.html'),comparison=read(prefix+'iad-vs-autres-reseaux-mandataires.html');
+  for(const key of ['Carcassonne','Béziers','Montpellier','Lézignan-Corbières','7YMDYy23162RHRKC7'])assert.ok(area.includes(key));
+  for(const host of ['join-iad.fr','join-safti.com','recrutement.capifrance.fr','liberkeys.com'])assert.ok(comparison.includes(host));
+  assert.ok(read(prefix+'guillaume-roque.html').includes('href="/'+prefix+'iad-narbonne-aude"'));
+  assert.ok(read(prefix+'combien-gagne-mandataire-iad.html').includes('href="/simulateur"'));
+  assert.ok(read(prefix+'article-iad-safti.html').includes('href="/'+prefix+'iad-vs-autres-reseaux-mandataires"'));
+ }
+});
