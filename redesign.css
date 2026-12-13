@@ -665,3 +665,33 @@ body.editorial{background:white}.editorial .navbar{display:none}.editorial .qnav
 .earnings-example table { width:100%; min-width:520px; border-collapse:collapse; }
 .earnings-example th,.earnings-example td { padding:.65rem; border:1px solid #d6e3e8; text-align:left; }
 .earnings-example tbody th,.earnings-example td { white-space:nowrap; }
+
+/* Navigation multilingue et accès au choix de la présentation. */
+.header .language-bar,.hero-copy .micro,.topbar{font-size:.875rem}
+.language-bar .lang-code{display:none}
+#poa .poa-choose{margin-top:1rem}
+#poa-dates{scroll-margin-top:1rem}
+.simulator-page .simulator-heading p{color:#314459}
+@media(min-width:1051px){.hero-new .vertical-note{right:0}}
+@media(max-width:800px){
+ .header .language-bar .language-inner{display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:0;max-width:28rem;margin:auto}
+ .header .language-inner>span,.language-bar .lang-name{display:none}
+ .header .language-bar a{display:grid;place-items:center;min-height:44px;padding:0;font-size:.875rem}
+ .language-bar .lang-code{display:inline}
+ .header .language-bar a[aria-current]{background:#d3f4fc}
+ .hero-new .hero-inner,#poa.section{padding-top:1.125rem}
+ #poa .section-head{margin-bottom:1.25rem}
+ #poa .section-head h1{font-size:clamp(1.7rem,7.2vw,2.4rem);line-height:1.12}
+ .hero-new .hero-copy h1{font-size:clamp(1.75rem,7.6vw,2.6rem);line-height:1.1;margin:0}
+ .hero-new .hero-copy>p{margin:.75rem 0;line-height:1.45}
+ .hero-new .hero-copy .actions-decision{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.875rem;gap:.5rem}
+ .hero-new .hero-copy .actions-decision>a{min-height:44px;font-size:.875rem;padding:.5rem .75rem;white-space:normal}
+ .hero-new .hero-copy .actions-decision .presentation-principale{grid-column:1/-1;font-size:1rem}
+ .hero-new .hero-copy>.micro{margin-top:.75rem}
+ .bandeau-cookies .bc-btn button,.bandeau-cookies .bc-txt p{font-size:.875rem}
+}
+@media(max-width:800px) and (max-height:740px){
+ .hero-new .hero-copy>.eyebrow,#poa .section-head .eyebrow{display:none}
+ .hero-new .hero-inner{padding-top:1rem}
+ .hero-new .hero-copy h1{font-size:1.7rem}
+}

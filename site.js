@@ -345,3 +345,18 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
  }
  for(const group of Object.values(groups)){if(group&&!group.children.length)group.remove();}
 })();
+
+// On the homepage the native form already contains the appointment selector.
+// Only restore a budget summary for a visitor returning from the project page.
+if (document.querySelector('[data-home-meeting-select]') && new URLSearchParams(location.search).has('projet')) {
+  try {
+    const draft = JSON.parse(sessionStorage.getItem('recruitment-project') || 'null');
+    const field = document.querySelector('#fm textarea[name="message"]');
+    if (field && draft && typeof draft.summary === 'string' && Date.now() - draft.at < 3600000) {
+      field.value = (field.value ? field.value + '\n\n' : '') + draft.summary;
+      const details = field.closest('details');
+      if (details) details.open = true;
+      sessionStorage.removeItem('recruitment-project');
+    }
+  } catch { /* The form remains available if storage is disabled. */ }
+}

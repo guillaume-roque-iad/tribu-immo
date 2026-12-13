@@ -61,3 +61,16 @@
 # Calendar downloads remain available from the registration pages.
 /agenda/*
   X-Robots-Tag: noindex
+
+/favicon.ico
+  Cache-Control: public, max-age=604800
+/favicon-tribu-immo.png
+  Cache-Control: public, max-age=604800
+/tribu-immo-logo.png
+  Cache-Control: public, max-age=604800
+/propertips-logo.svg
+  Cache-Control: public, max-age=604800
+/photo-guillaume-avatar.webp
+  Cache-Control: public, max-age=86400
+/photo-guillaume-800.webp
+  Cache-Control: public, max-age=86400

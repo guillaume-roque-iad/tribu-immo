@@ -2,4 +2,14 @@ Site tribu-immo.com - deploiement automatique via Cloudflare Workers Builds.
 
 Performance : `node scripts/prepare-static-assets.mjs` prépare les copies immuables des ressources avant le déploiement Cloudflare, à partir de leur contenu. Les pages utilisent la feuille CSS partagée. Les images versionnées sous `assets/optimized` doivent changer de nom si leur contenu évolue.
 
-Indexation : `node scripts/update-indexing.mjs` applique la même politique après génération des traductions et lors de chaque build. Option A : seules les pages publiques françaises sont indexables. Les pages EN/ES/IT/DE/PT restent accessibles avec noindex, follow et hors sitemap. Une liste blanche vide dans scripts/update-indexing.mjs prépare la réactivation des seules traductions relues. Les confirmations, la page 404, le simulateur intégré et les contenus migrés restent exclus. Le script synchronise les URL canoniques et les sitemaps. Les cinq sitemaps traduits sont conservés vides et le sitemap index référence seulement sitemap-fr.xml. Aucun groupe hreflang ni x-default n’est émis sans équivalent traduit indexable. lastmod provient de dateModified ou d’une date éditoriale affichée ; il est omis si aucune date fiable n’est disponible. Une modification du HTML ou un build ne crée pas de date éditoriale. `i18n/reviewed-pages.json` suit uniquement la relecture éditoriale, sans bloquer Google.
+## Indexation multilingue
+
+Après la génération des pages, exécuter dans l’ordre les commandes de `wrangler.toml`. Le script `scripts/update-indexing.mjs` indexe les pages publiques françaises et les seuls fichiers traduits inscrits par langue dans `i18n/reviewed-pages.json`. Vérifier le texte complet, les chiffres et les liens avant d’ajouter une traduction. En cas de retour à une traduction abrégée, retirer sa ligne. Les pages techniques, les redirections et les contenus migrés restent exclus.
+
+Les variantes indexables d’un même fichier reçoivent des liens hreflang réciproques. Le français sert de x-default. La date de modification provient des données éditoriales et ne dépend pas de la date de compilation. Les pages de présentation et d’accueil filtrent les sessions passées à la requête. Le simulateur intégré et les variantes session et profil restent hors index.
+
+Contrôle après compilation depuis la racine du projet
+
+```sh
+node --test tests/seo.test.mjs
+```
