@@ -11,7 +11,19 @@
     security_storage: 'granted', wait_for_update: 500
   });
 
-  var charge = false;
+  var charge = false, allowed = false;
+  function idle(fn) {
+    var run = function () {
+      if (window.requestIdleCallback) window.requestIdleCallback(fn, {timeout: 2000});
+      else setTimeout(fn, 200);
+    };
+    if (document.readyState === 'complete') run();
+    else window.addEventListener('load',run,{once:true});
+  }
+  function scheduleAnalytics() {
+    allowed = true;
+    idle(function () { if (allowed) chargerMesure(); });
+  }
   function chargerMesure() {
     if (charge) { return; }
     charge = true;
@@ -32,12 +44,14 @@
   function accepter() {
     ecrire('accepte');
     gtag('consent', 'update', { analytics_storage: 'granted' });
-    chargerMesure();
+    scheduleAnalytics();
     masquer();
   }
-  function refuser() { ecrire('refuse'); masquer(); }
+  function refuser() { allowed = false; ecrire('refuse'); masquer(); }
 
   window.tribuRetirerConsentement = function () {
+    allowed = false;
+    gtag('consent','update',{analytics_storage:'denied'});
     ecrire('refuse');
     try { document.cookie.split(';').forEach(function (c) {
       var n = c.split('=')[0].trim();
@@ -51,7 +65,7 @@
   };
 
   var choix = lire();
-  if (choix === 'accepte') { gtag('consent', 'update', { analytics_storage: 'granted' }); chargerMesure(); masquer(); }
+  if (choix === 'accepte') { gtag('consent', 'update', { analytics_storage: 'granted' }); scheduleAnalytics(); masquer(); }
   else if (choix === 'refuse') { masquer(); }
 
   var a = document.getElementById('bc-accepter'), r = document.getElementById('bc-refuser');
@@ -88,7 +102,7 @@
   if (imp) { imp.addEventListener('click', function () {
     window.tribuEvt('guide_telecharge', { page: location.pathname }); }); }
 
-  (function () {
+  idle(function () {
     var section = document.getElementById('propertips');
     if (section && !section.querySelector('.pt-card,.propertips-card')) return;
     if (!section && !document.getElementById('remuneration')) return;
@@ -101,6 +115,6 @@
     m.src = '/propertips-media.js?v=20260916j';
     m.defer = true;
     document.head.appendChild(m);
-  })();
+  });
 
 })();

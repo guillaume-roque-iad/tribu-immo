@@ -12,14 +12,16 @@ const pages = new Map(), index = read('sitemap.xml');
 const files = [...index.matchAll(/<loc>https:\/\/tribu-immo\.com\/(sitemap-[a-z]+\.xml)<\/loc>/g)];
 for (const [,file] of files) {
   const xml = read(file);
-  const items = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([\d-]+)<\/lastmod><\/url>/g)];
+  const items = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([\d-]+)<\/lastmod>((?:<xhtml:link [^>]+\/>)*)<\/url>/g)];
   assert.ok(items.length>0);
   assert.equal(items.length,xml.match(/<url>/g).length,file);
-  for (const [,url,day] of items) {
+  for (const [,url,day,links] of items) {
     assert.equal(new Date(day).toISOString().slice(0,10),day,url);
     const path = new URL(url).pathname;
     const html = read(path.slice(1)+(path.endsWith('/')?'index.html':'.html'));
     const alternatives = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)];
+    const xmlLangs = [...links.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)];
+    assert.deepEqual(xmlLangs.map(m=>m.slice(1)),alternatives.map(m=>m.slice(1)),url);
     assert.ok(!pages.has(url),url);
     pages.set(url,{html,langs:Object.fromEntries(alternatives.map(([,lang,href])=>[lang,href]))});
   }
@@ -128,3 +130,99 @@ test('homepage retains booking and project summary without the calculator script
   assert.match(read('site.js'),/recruitment-project/);
   assert.match(read('preparer-mon-projet.html'),/projet-recrutement\.[\da-f]+\.js/);
 });
+
+test('share cards, metadata and organization references match the page',()=>{
+  const covers = new Set();
+  for(const [url,{html}] of pages){
+    const desc=html.match(/<meta name="description" content="([^"]+)"/)[1];
+    assert.ok(desc.length>=120 && !desc.includes('…'),url+' '+desc);
+    assert.ok(html.includes('property="og:description" content="'+desc+'"'),url);
+    assert.doesNotMatch(html,/\[0<\/p>|130\+|plus de 130|décembre 2025|language of wood/i,url);
+    const graph=parseNodes(html);
+    const image=html.match(/property="og:image" content="([^"]+)"/)[1];
+    assert.ok(image.startsWith(base+'/assets/optimized/share/'),url);
+    assert.ok(readFileSync(new URL(image).pathname.slice(1)).length>4096,url);
+    assert.ok(html.includes('name="twitter:image" content="'+image+'"'),url);
+    covers.add(image);
+    const person=graph.find(n=>n['@type']==='Person');
+    assert.ok(person.description && person.sameAs.length>=2,url);
+    assert.ok(graph.find(n=>n['@type']==='Organization').description,url);
+    const logo=graph.find(n=>n['@id']===base+'/#logo');
+    assert.equal(logo.width,1254);assert.equal(logo.height,1254);
+    for(const node of graph) {
+      if(['Article','Event'].includes(node['@type']))assert.equal(node.image,image,url);
+      if(node['@id']===url+'#page')assert.deepEqual(node.publisher,{'@id':base+'/#organisation'});
+    }
+    const first=html.split('</header>').at(-1).match(/<img\b[^>]*>/i)?.[0];
+    if(first && !first.includes('footer-')) assert.doesNotMatch(first,/loading="lazy"/,url);
+  }
+  assert.equal(covers.size,pages.size,'unique page covers');
+});
+
+test('commercial examples and French sources remain consistent',()=>{
+  const earnings=read('combien-gagne-mandataire-iad.html');
+  for(const count of [5,10,15]){
+    const yearly=4000*0.69*count-12*166.58;
+    for(const value of [yearly,yearly/12]){
+      const displayed=value.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2}).replaceAll('\u202f',' ');
+      assert.ok(earnings.includes(displayed+' €'),displayed);
+    }
+  }
+  assert.match(earnings,/31 décembre 2026/);
+  assert.match(earnings,/30 juin 2027/);
+  assert.match(read('guillaume-roque.html'),/130 membres sur cinq niveaux/);
+  for(const prefix of ['',...Object.keys(reviewed).map(l=>l+'/')]){
+    assert.ok(read(prefix+'dispositifs.html').includes('form.iadfrance.fr/mentions-legales-starter-pack/'));
+    assert.match(read(prefix+'index.html'),/<strong>130<\/strong><span>[^<]+2026/);
+  }
+});
+
+
+test('local HTML links, fragments and article images resolve in all languages',()=>{
+  const all = new Map();
+  for(const lang of ['',...Object.keys(reviewed)]) {
+    const prefix=lang?lang+'/':'';
+    for (const file of readdirSync(lang||'.').filter(n=>n.endsWith('.html'))){
+      const html=read(prefix+file);
+      if(html.includes('<head')) all.set('/'+prefix+(file==='index.html'?'':file.slice(0,-5)),html);
+    }
+  }
+  let checked=0;
+  for(const [path,html] of all){
+    if (path==='/simulateur-outil') continue;
+    for(const node of parseNodes(html)){
+      if(!['Article','Event'].includes(node['@type'])) continue;
+      assert.ok(node.image?.startsWith(base+'/assets/optimized/share/'),path);
+      assert.ok(readFileSync(new URL(node.image).pathname.slice(1)).length>4096);
+    }
+    for(const [,href] of html.matchAll(/<a\b[^>]*?href="([^"]+)"/g)){
+      const u=new URL(href,base+path);
+      if(u.origin!==base||/\.[a-zA-Z0-9]{2,6}$/.test(u.pathname))continue;
+      assert.ok(all.has(u.pathname),path+' links to '+href);
+      if(u.hash)assert.ok(all.get(u.pathname).includes('id="'+decodeURIComponent(u.hash.slice(1))+'"'),path+' links to '+href);
+      checked++;
+    }
+  }
+  console.log(checked+' local HTML links checked');
+});
+test('Google Analytics stays off without consent, waits for idle and respects cancellation',async()=>{
+  const {runInNewContext}=await import('node:vm');
+  for(const choice of [null,'refuse','accepte','cancel','optIn']) {
+    let saved=['cancel','accepte'].includes(choice)?'accepte':choice,queue=[],loaded=[],clicks={};
+    const context={
+      localStorage:{getItem:()=>saved,setItem:(k,v)=>{saved=v;}},
+      document:{readyState:'complete',cookie:'',addEventListener(){},querySelector(){return null;},
+        getElementById(id){return id.startsWith('bc-') ? {addEventListener:(name,fn)=>{clicks[id]=fn;}}:null;},
+        createElement:()=>({}),head:{appendChild:s=>loaded.push(s.src)}},
+      requestIdleCallback:fn=>queue.push(fn),alert(){},location:{reload(){}}
+    };
+    context.window=context;
+    runInNewContext(read('analytics.js'),context);
+    if(choice==='cancel')context.tribuRetirerConsentement();
+    if(choice==='optIn')clicks['bc-accepter']();
+    assert.equal(loaded.length,0);
+    queue.forEach(fn=>fn());
+    assert.equal(loaded.length,['accepte','optIn'].includes(choice)?1:0);
+  }
+});
+

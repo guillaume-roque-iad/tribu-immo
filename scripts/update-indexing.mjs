@@ -1,5 +1,6 @@
 // French public pages are indexable; translations require explicit approval.
 // Run after translation generation and on every production build.
+import { makeCover } from './share-cards.mjs';
 import { parseNodes, linkGraph } from './structured-data.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -92,10 +93,13 @@ const rules = pages.filter(p => !p.route.endsWith('/') && p.name !== '404.html' 
   p.canonical === base + p.route && !sources.has(p.route+'/')).map(p=>p.route+'/ '+p.route+' 301');
 fs.writeFileSync(rulesFile, manual+'\n\n'+marker+'\n'+rules.join('\n')+'\n');
 
+const renderCover=await makeCover();
 const profile = parseNodes(pages.find(p => p.route==='/guillaume-roque').html).find(n=>n['@type']==='Person');
 const organization = parseNodes(pages.find(p => p.route==='/').html).find(n=>n['@type']==='Organization');
 for (const p of pages) {
   if (!technical.has(p.name) && p.canonical === base + p.route) {
+    const label = p.html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
+    if (label) p.cover = renderCover(label.replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"'));
     p.html = linkGraph(p, profile, organization);
   }
 }
@@ -134,11 +138,13 @@ for (const lang of languages) {
   const entries = pages.filter(p => p.lang === lang && !p.excluded);
   const urls = entries.map(p => {
     const modified = editorialDate(p.html);
-    return `<url><loc>${xml(p.canonical)}</loc>${modified ? `<lastmod>${modified}</lastmod>` : ''}</url>`;
+    const alternates = [...p.html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)]
+      .map(([,lang,href])=>'<xhtml:link rel="alternate" hreflang="'+lang+'" href="'+href+'"/>').join('');
+    return `<url><loc>${xml(p.canonical)}</loc>${modified ? `<lastmod>${modified}</lastmod>` : ''}${alternates}</url>`;
   }).join('');
   // Keep empty language sitemap files instead of deleting them. Only nonempty
   // sitemaps are referenced by the index below.
-  fs.writeFileSync(path.join(root, `sitemap-${lang}.xml`), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="${ns}">${urls}</urlset>\n`);
+  fs.writeFileSync(path.join(root, `sitemap-${lang}.xml`), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="${ns}" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls}</urlset>\n`);
   if (entries.length) included.push(lang);
 }
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="${ns}">${included.map(lang => `<sitemap><loc>${base}/sitemap-${lang}.xml</loc></sitemap>`).join('')}</sitemapindex>\n`);
