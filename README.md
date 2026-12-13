@@ -13,3 +13,9 @@ Contrôle après compilation depuis la racine du projet
 ```sh
 node --test tests/seo.test.mjs
 ```
+
+## Données et aperçus de partage
+
+Les indicateurs d’équipe sont datés du 13 décembre 2026 et proviennent des cinq niveaux de la généalogie Playiad. L’effectif est indiqué sur les accueils et les pages de profil. Pour actualiser les conditions de rémunération, vérifier la période sur Playiad et les conditions publiques, puis mettre à jour ensemble les guides de rémunération, les dispositifs et les hypothèses du simulateur. Ne pas utiliser un plafond de commission comme prévision de revenu.
+
+La construction des plans de site génère aussi un visuel de partage JPEG de 1 200 × 630 pixels pour chaque titre. Elle utilise le portrait, le logo et la police du site. Le module de dessin @napi-rs/canvas 0.1.100 est réservé à la compilation et installé sous scripts si nécessaire. En cas d’indisponibilité, le visuel de secours de l’équipe conserve le format attendu. Le contrôle des images distinctes signale ce cas. Le robot vérifie également les liens internes et le consentement avant chargement de Google Analytics.

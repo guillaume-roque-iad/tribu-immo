@@ -27,12 +27,15 @@ function fingerprint(url) {
   if (!match) return url;
   const [, source, fragment = ''] = match;
   const isScriptOrStyle = /^\/[\w-]+\.(?:css|js)$/.test(source);
-  const isOwnVisual = /^\/assets\/(?:tribu-immo-couts-revenus(?:-mobile)?\.svg|videos\/[\w/-]+\.mp4)$/.test(source);
-  if (!isScriptOrStyle && !isOwnVisual && source !== '/photo-guillaume-800.webp') return url;
+  const isOwnVisual = /^\/assets\/(?:iad-icons\/[\w-]+\.svg|tribu-immo-couts-revenus(?:-mobile)?\.svg|videos\/[\w/-]+\.mp4)$/.test(source);
+  if (!isScriptOrStyle && !isOwnVisual && !['/photo-guillaume-avatar.webp','/photo-guillaume-800.webp'].includes(source)) return url;
 
   if (!assetUrl.has(source)) {
     let bytes = readFileSync(join(root, source));
     // Include the fingerprints of dynamically imported scripts in the parent hash.
+    if (source === '/redesign.css') {
+      bytes = Buffer.from(bytes.toString().replace(/\/assets\/iad-icons\/[\w-]+\.svg/g, icon=>fingerprint(icon)));
+    }
     if (source === '/analytics.js') {
       bytes = Buffer.from(bytes.toString().replace(/\/propertips(?:-media)?\.js(?:\?v=[\w-]+)?/g, url => fingerprint(url)));
     }
@@ -61,18 +64,65 @@ function prepareNavigation(html, language, name) {
   html = html.replace(/<style data-inline-css="redesign">[\s\S]*?<\/style>/,
     '<link rel="stylesheet" href="/redesign.css">');
   const labelsByLanguage = {
-    en: [['Withdraw my consent to the hearing','Withdraw analytics consent'],['Consent to hearing','Analytics consent'],['Change real estate network','Switch property networks'],['Preparing for conversion','Plan a career change'],['Understand everything about iad','About iad (in French)'],['>Reconversion<','>Career change<'],['Consult customer reviews','Read client reviews'],['You want to sell a property?', 'Selling your property?'],['This tool stores cookies and transmits data to Google. It only triggers with your consent','Google only receives data and stores cookies with your consent'],['independent real estate advisor iad France','independent property adviser with iad France'],['Independent website, unofficial iad France.', 'Independent website. This is not the official iad France website.']],
+    en: [['How long to live real estate?', 'When do property sales start paying the bills?'],['How long before you live real estate?', 'When do property sales start paying the bills?'],['Also to read','Related guides'],['Become an iad advisor','Become an iad adviser'],['Withdraw my consent to the hearing','Withdraw analytics consent'],['Consent to hearing','Analytics consent'],['Change real estate network','Switch property networks'],['Preparing for conversion','Plan a career change'],['Understand everything about iad','About iad (in French)'],['>Reconversion<','>Career change<'],['Consult customer reviews','Read client reviews'],['You want to sell a property?', 'Selling your property?'],['This tool stores cookies and transmits data to Google. It only triggers with your consent','Google only receives data and stores cookies with your consent'],['independent real estate advisor iad France','independent property adviser with iad France'],['Independent website, unofficial iad France.', 'Independent website. This is not the official iad France website.']],
     de: [['Meine Zustimmung zur Anhörungsmaßnahme zurücknehmen','Einwilligung zur Webanalyse widerrufen'],['Vorbereitung der Umstellung','Berufswechsel planen'],['Ändern von Immobiliennetzwerk','Immobiliennetzwerk wechseln'],['Wollen Sie etwas verkaufen?', 'Möchten Sie Ihre Immobilie verkaufen?'],['wie seine Seiten','wie die Seiten'],['Alles über iad verstehen','Über iad (Französisch)']],
     it: [["Ritiro il mio consenso all'udienza",'Revoca il consenso ai cookie di analisi'],['Preparazione per la conversione','Preparare il cambio di professione'],['Si innesca solo','Si attiva solo'],['Cambiare la rete immobiliare','Cambiare rete immobiliare'],['Sito web indipendente, iad non ufficiale Francia.', 'Sito indipendente da quello ufficiale di iad France.']],
     es: [['Retirar mi consentimiento a la medida de audiencia','Retirar mi consentimiento al análisis de visitas'], ['Convertirse en consejero de iad','Trabajar como asesor iad'],['Preparar su reconversión','Preparar tu cambio profesional'],['Contáctenos','Contacta con nosotros'],['Cambiar la red inmobiliaria','Cambiar de red inmobiliaria'],['consejero inmobiliario independiente iad France','asesor inmobiliario independiente de iad France']],
     pt: [['Retire o meu consentimento para a audiência','Retirar o consentimento para a análise de visitas'],['Preparação para a conversão','Preparar a mudança de profissão'],['Contate-nos','Contacte-nos'],['Torne-se um conselheiro da iad','Torne-se consultor da iad'],['Mudar a rede imobiliária','Mudar de rede imobiliária'],['Desenvolvimento de equipes','Desenvolvimento de equipas'],['conselheiro imobiliário independente iad France','consultor imobiliário independente da iad France']]
   };
   for (const [from,to] of labelsByLanguage[lang] || []) html = html.replaceAll(from,to);
-  // Latest dated headcount supplied by the team. Avoid implying a live count.
-  const asOf = {fr:'décembre 2025',es:'diciembre de 2025',en:'December 2025',de:'Dezember 2025',it:'dicembre 2025',pt:'dezembro de 2025'}[lang];
-  html = html.replace(/\b130 (?:conseillers(?: indépendants)?|(?:independent )?(?:councillors|advisors|advisers)|consejeros(?: independientes)?|asesores|(?:unabhängigen )?Beratern|consiglieri|consulenti(?: indipendenti)?|conselheiros(?: independentes)?|consultores)(?![\wÀ-ž]| \()/gu,
-    value=>value.replace('councillors','advisers')+' ('+asOf+')')
-    .replace(/(<strong>130\+<\/strong><span>)([^<()]+)(<\/span>)/g, '$1$2 ('+asOf+')$3');
+  const headcountLabels = {
+  "fr": "membres sur cinq niveaux au 13 décembre 2026",
+  "en": "members across five levels on 13 December 2026",
+  "es": "miembros en cinco niveles a 13 de diciembre de 2026",
+  "it": "membri su cinque livelli al 13 dicembre 2026",
+  "de": "Mitglieder auf fünf Ebenen am 13. Dezember 2026",
+  "pt": "membros em cinco níveis a 13 de dezembro de 2026"
+};
+  // Playiad genealogy, 13 December 2026. All five levels, including managers.
+  html = html.replace(/<strong>130\+<\/strong><span>[^<]*<\/span>/g,
+    '<strong>130</strong><span>'+headcountLabels[lang]+'</span>');
+  const bio = {
+    fr:'Conseiller immobilier indépendant et manager iad depuis 2013, à Narbonne, dans l’Aude et l’Hérault.',
+    en:'Independent property adviser and team manager with iad since 2013, based in Narbonne, France.',
+    it:'Consulente immobiliare indipendente e manager iad dal 2013 a Narbonne, in Francia.',
+    de:'Selbstständiger Immobilienberater und Teamleiter bei iad seit 2013 in Narbonne, Frankreich.',
+    es:'Asesor inmobiliario independiente y responsable de equipo en iad desde 2013 en Narbona, Francia.',
+    pt:'Consultor imobiliário independente e líder de equipa na iad desde 2013, em Narbonne, França.'
+  };
+  html=html.replace(/<span>([^<>]*(?:<br\s*\/?>[^<>]*)*)<\/span>/gi,(tag,body)=>
+    /\b130\b/.test(body) && /2013/.test(body) ? '<span>'+bio[lang]+'</span>' : tag);
+  html=html.replace(/plus de\s+130 conseillers/g,'conseillers')
+    .replace(/more than\s+130 (?:independent )?(?:councillors|advisors|advisers)/g,'independent property advisers')
+    .replace(/más de 130 (?:consejeros|asesores)/g,'asesores')
+    .replace(/mais de 130 (?:conselheiros|consultores)/g,'consultores')
+    .replace(/oltre 130 (?:consiglieri|consulenti)/g,'consulenti')
+    .replace(/mehr als 130 (unabhängigen )?Beratern/g,'$1Beratern');
+  html = html.replace(/href="\/(de|en|pt|es|it)(?=[?#"])/g,'href="/$1/')
+    .replace(/tribu-logo-(160|220|380)-v1\.webp/g,'tribu-logo-$1-v2.webp');
+  const endHeader=html.indexOf('</header>');
+  if (endHeader!==-1) {
+    let candidate = true;
+    const body = html.slice(endHeader).replace(/<img\b[^>]*>/gi, img => {
+      if (/class="[^"]*footer-/.test(img)) return img;
+      const first=candidate;
+      candidate=false;
+      if (first) return img.replace(/\sloading="lazy"/i,' loading="eager"');
+      if (!/\s(?:loading|fetchpriority)=/.test(img) && !img.includes('data:image/')) return img.replace('<img ','<img loading="lazy" ');
+      return img;
+    });
+    html = html.slice(0,endHeader)+body;
+  }
+  const cookie = {
+    fr:['Avec votre accord, Google Analytics utilise des cookies et transmet vos données de visite à Google. Le refus ne limite pas le site.', 'Détails'],
+    en:['With your consent, Google Analytics sets cookies and sends visit data to Google. Declining does not limit access.', 'Details'],
+    es:['Si aceptas, Google Analytics usa cookies y envía datos de tu visita a Google. Puedes rechazar sin perder funciones.', 'Detalles'],
+    de:['Mit Ihrer Zustimmung setzt Google Analytics Cookies und sendet Besuchsdaten an Google. Ablehnen schränkt die Nutzung nicht ein.', 'Details'],
+    it:['Con il tuo consenso Google Analytics usa cookie e invia a Google i dati di visita. Puoi rifiutare senza limitazioni.', 'Dettagli'],
+    pt:['Se aceitar, o Google Analytics utiliza cookies e envia dados da visita à Google. Pode recusar sem perder funcionalidades.', 'Detalhes']
+  }[lang];
+  html = html.replace(/(<div class="bc-txt">\s*<strong>[^<]+<\/strong>\s*)<p>[\s\S]*?<\/p>/, (_,prefix)=>
+    prefix+'<p>'+cookie[0]+' <a href="'+(language?'/'+language:'')+'/mentions-legales">'+cookie[1]+'</a></p>');
   html = html.replace(/<span>[^<>]*Platinum[^<>]*<\/span>/gi, '<span>'+teamRoles[lang]+'</span>');
   html = html.replace(/<nav class="language-bar"[^>]*>[\s\S]*?<\/nav>/g, bar =>
     bar.replace(/<a ([^>]*\blang="([a-z]{2})"[^>]*)>([^<]+)<\/a>/g,
