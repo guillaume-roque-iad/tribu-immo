@@ -1,3 +1,4 @@
+import { pictures } from './pictures.mjs';
 import { discovery } from './discovery.mjs';
 import { performance } from './performance.mjs';
 import { edit } from './editorial.mjs';
@@ -191,6 +192,7 @@ for (const language of languages) {
         (_,file) => { styles.push(readFileSync(join(root,file+'.css'),'utf8')); return ''; });
       if (styles.length) html = html.replace('</head>', () => '<style data-home-forms>'+styles.join('\n')+'</style></head>');
     }
+    html=pictures(html);
     html = html.replace(/<(?:script|link|source|img|video)\b[^>]*>/gi, tag => {
       return tag.replace(/(\b(?:src|href|srcset|imagesrcset)=)(["'])([^"']+)\2/gi, (whole, attr, quote, value) => {
         const rewritten = attr.toLowerCase().endsWith('srcset=')

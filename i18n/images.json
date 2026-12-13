@@ -1,0 +1,42 @@
+{
+  "/photo-guillaume-800.webp": {
+    "target": "/assets/optimized/photo-guillaume-800-f7770053c02b.avif",
+    "source": "353561ef2090a25ced6ec487251d2ca74137eb92815cf6b3909c34c91595e14b"
+  },
+  "/photo-guillaume-portrait-480.webp": {
+    "target": "/assets/optimized/photo-guillaume-portrait-480-033111090b7e.avif",
+    "source": "f86c86d135ec5b10e973eb277b2095b15cec64707123210483d982fb46b3d52f"
+  },
+  "/photo-guillaume-portrait-800.webp": {
+    "target": "/assets/optimized/photo-guillaume-portrait-800-d6fb8ce8ec1d.avif",
+    "source": "627ee2288fc24629085afd57ba0c4b6c592330329cca619d4e3fc13d7b683b57"
+  },
+  "/photo-guillaume-avatar.webp": {
+    "target": "/assets/optimized/photo-guillaume-avatar-c3fc335f68bd.avif",
+    "source": "7dcfa74b2f0a604b8d142f826753b1956331f1902854bcd4764e191855255840"
+  },
+  "/photo-guillaume-rond.webp": {
+    "target": "/assets/optimized/photo-guillaume-rond-a62c53b1b10b.avif",
+    "source": "d7002239b8ab5ac65bc70f31e6a644422e57d448a3bbc931b780ece68e76fa1f"
+  },
+  "/assets/optimized/guillaume-400-v2.webp": {
+    "target": "/assets/optimized/guillaume-400-v2-0aa0b1de0362.avif",
+    "source": "10c1c1bc9be9ca0f9620235ea86b30ac00355184173fcdcf291153c6a4c02248"
+  },
+  "/assets/optimized/guillaume-660-v2.webp": {
+    "target": "/assets/optimized/guillaume-660-v2-ed7779903dbf.avif",
+    "source": "3f8ad158255340378deca27c2b178757df578ed514831109fa20c0fbd59129df"
+  },
+  "/assets/optimized/iad-implantations-monde-2026-10-768.webp": {
+    "target": "/assets/optimized/iad-implantations-monde-2026-10-768-94a890b3afe3.avif",
+    "source": "54fdb926566fd31763c084d03cd56bd76317984bbaedfb256b38d29342ab7780"
+  },
+  "/assets/optimized/iad-implantations-monde-2026-10-1280.webp": {
+    "target": "/assets/optimized/iad-implantations-monde-2026-10-1280-3009638e20d0.avif",
+    "source": "05fcb7452ae86877f67dd75842b5c6d5ba95587559be5cd493d8d8b7ee6e8ea8"
+  },
+  "/assets/optimized/iad-implantations-monde-2026-10-2048.webp": {
+    "target": "/assets/optimized/iad-implantations-monde-2026-10-2048-51855b495e1e.avif",
+    "source": "fbf9f5f1a6c16f7de1df3ec3c243080319f04bf1f14b8b2026d63e12087777d7"
+  }
+}
