@@ -1,3 +1,4 @@
+import { performance } from './performance.mjs';
 import { edit } from './editorial.mjs';
 import { onPage } from './on-page.mjs';
 // Run at build time. Keep stable source URLs in the repository and give each
@@ -32,7 +33,7 @@ function fingerprint(url) {
   const [, source, fragment = ''] = match;
   const isScriptOrStyle = /^\/[\w-]+\.(?:css|js)$/.test(source);
   const isOwnVisual = /^\/assets\/(?:iad-icons\/[\w-]+\.svg|tribu-immo-couts-revenus(?:-mobile)?\.svg|videos\/[\w/-]+\.mp4)$/.test(source);
-  if (!isScriptOrStyle && !isOwnVisual && !['/photo-guillaume-avatar.webp','/photo-guillaume-800.webp'].includes(source)) return url;
+  if (!isScriptOrStyle && !isOwnVisual && !['/propertips-logo.svg','/favicon.ico','/favicon-tribu-immo.png','/tribu-immo-logo.png','/photo-guillaume-avatar.webp','/photo-guillaume-800.webp'].includes(source)) return url;
 
   if (!assetUrl.has(source)) {
     let bytes = readFileSync(join(root, source));
@@ -197,6 +198,7 @@ for (const language of languages) {
         return attr + quote + rewritten + quote;
       });
     });
+    html=performance(html,root,name,language||'fr');
     if (html !== source) writeFileSync(file, html);
   }
 }

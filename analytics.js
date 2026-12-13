@@ -113,10 +113,12 @@
     s.defer = true;
     document.head.appendChild(s);
 
+    idle(function(){
     var m = document.createElement('script');
     m.src = '/propertips-media.js?v=20260916j';
     m.defer = true;
     document.head.appendChild(m);
+    });
   });
 
 })();

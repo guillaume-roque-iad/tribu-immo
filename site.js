@@ -218,7 +218,12 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
       if (entry.isIntersecting) { reveal(entry.target); observer.unobserve(entry.target); }
     });
   }, {rootMargin: '400px 0px'});
-  videos.forEach(video => observer.observe(video));
+  const pending=Array.from(videos);
+  function observeNext(){
+    for(const video of pending.splice(0,3))observer.observe(video);
+    if(pending.length) (window.requestIdleCallback||window.setTimeout)(observeNext);
+  }
+  observeNext();
 })();
 
 // Recruitment planning entry point; the detailed page is currently in French.
