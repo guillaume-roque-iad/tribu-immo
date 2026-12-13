@@ -103,5 +103,13 @@
   "es/article-choisir-accompagnement-immobilier.html": "Cómo elegir apoyo inmobiliario | Tribu Immo",
   "it/article-choisir-accompagnement-immobilier.html": "Come scegliere un mentore immobiliare | Tribu Immo",
   "de/article-choisir-accompagnement-immobilier.html": "Immobilien-Mentoring richtig wählen | Tribu Immo",
-  "pt/article-choisir-accompagnement-immobilier.html": "Como escolher apoio imobiliário | Tribu Immo"
+  "pt/article-choisir-accompagnement-immobilier.html": "Como escolher apoio imobiliário | Tribu Immo",
+  "de/index.html": {
+    "title": "Immobilienberater bei iad werden | Tribu Immo",
+    "description": "Starte im Immobilienbereich oder wechsle dein Netzwerk. Guillaume Roque begleitet dich bei La Tribu Immo und stellt dir iad vor."
+  },
+  "pt/index.html": {
+    "title": "Seja consultor imobiliário iad | Tribu Immo",
+    "description": "Começa na mediação imobiliária ou muda de rede. Conhece a iad e o acompanhamento de Guillaume Roque na equipa La Tribu Immo."
+  }
 }
