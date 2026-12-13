@@ -3,6 +3,8 @@ const origin = 'https://tribu-immo.com';
 const id = value => ({ '@id': value });
 const person = id(origin + '/#guillaume-roque');
 const org = id(origin + '/#organisation');
+// Only these on-site presentations have a confirmed speaker.
+const guillaumeInNarbonne = new Set(['2027-01-12', '2027-04-20', '2027-06-29']);
 const site = id(origin + '/#site');
 const logo = id(origin + '/#logo');
 const scripts = /<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
@@ -105,6 +107,8 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
       const eventUrl = url+'?session='+day;
       const date = new Intl.DateTimeFormat(inLanguage, {dateStyle:'long', timeStyle:'short', timeZone:'Europe/Paris'}).format(new Date(n.startDate));
       Object.assign(n,id(url+'#'+day),{url:eventUrl, image, organizer:person, description:names[lang]+' · '+date+' · '+(n.location?.name || 'Google Meet')});
+      if (n.location?.['@type']==='Place' && n.location.address?.addressLocality==='Narbonne'
+          && guillaumeInNarbonne.has(day)) n.performer=person;
       // Language of the booking page does not determine the spoken language.
       if (n.location?.['@type']==='VirtualLocation') n.location.url = eventUrl;
       // A selectable date and a live booking control are the source of availability.

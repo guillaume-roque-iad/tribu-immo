@@ -29,6 +29,11 @@ test('localised homepages, identities, bylines and booking links',()=>{
     const events=parseNodes(poa).filter(n=>n['@type']==='Event');
     assert.ok(events.length);
     for (const e of events) {
+      if (e.location?.['@type']==='VirtualLocation') assert.equal(e.performer,undefined);
+      if (e.location?.address?.addressLocality==='Narbonne' &&
+          ['2027-01-12','2027-04-20','2027-06-29'].includes(e.startDate.slice(0,10))) {
+        assert.equal(e.performer['@id'],person['@id']);
+      }
       if (!e.isAccessibleForFree) continue;
       assert.equal(e.offers.availability,'https://schema.org/InStock');
       assert.equal(e.offers.validThrough,e.startDate);
