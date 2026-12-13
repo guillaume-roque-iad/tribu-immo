@@ -34,7 +34,7 @@ async function renderer() {
   ctx.beginPath(); ctx.arc(164,541,8,0,Math.PI*2); ctx.fill();
   ctx.font = 'bold 25px Tribu';ctx.fillStyle = '#00567a';
   ctx.fillText('tribu-immo.com',191,550);
-  return function render(label) {
+  return function render(label,article=false) {
     ctx.fillStyle='#f2fbff';ctx.fillRect(0,155,716,360);
     ctx.fillStyle='#082d43';
     let lines, size;
@@ -54,7 +54,19 @@ async function renderer() {
     const data=canvas.toBuffer('image/jpeg',87);
     const file=createHash('sha256').update(data).digest('hex').slice(0,20)+'.jpg';
     writeFileSync(join(dir,file),data);
-    return 'https://tribu-immo.com/assets/optimized/share/'+file;
+    const url='https://tribu-immo.com/assets/optimized/share/'+file;
+    if(!article)return url;
+    // Keep the entire approved composition, using the source background for margins.
+    const variants=[1200,900,675].map(h=>{
+      const out=createCanvas(1200,h),brush=out.getContext('2d');
+      brush.fillStyle='#f2fbff';brush.fillRect(0,0,1200,h);
+      brush.drawImage(canvas,0,Math.floor((h-630)/2));
+      const bytes=out.toBuffer('image/jpeg',88);
+      const filename=createHash('sha256').update(bytes).digest('hex').slice(0,20)+'.jpg';
+      writeFileSync(join(dir,filename),bytes);
+      return 'https://tribu-immo.com/assets/optimized/share/'+filename;
+    });
+    return {url,variants};
   };
 }
 

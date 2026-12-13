@@ -157,7 +157,8 @@ test('share cards, metadata and organization references match the page',()=>{
     const logo=graph.find(n=>n['@id']===base+'/#logo');
     assert.equal(logo.width,1254);assert.equal(logo.height,1254);
     for(const node of graph) {
-      if(['Article','Event'].includes(node['@type']))assert.equal(node.image,image,url);
+      if(node['@type']==='Event')assert.equal(node.image,image,url);
+      if(node['@type']==='Article')assert.equal(new Set(node.image).size,3,url);
       if(node['@id']===url+'#page')assert.deepEqual(node.publisher,{'@id':base+'/#organisation'});
     }
     const first=html.split('</header>').at(-1).match(/<img\b[^>]*>/i)?.[0];
@@ -199,8 +200,10 @@ test('local HTML links, fragments and article images resolve in all languages',(
     if (path==='/simulateur-outil') continue;
     for(const node of parseNodes(html)){
       if(!['Article','Event'].includes(node['@type'])) continue;
-      assert.ok(node.image?.startsWith(base+'/assets/optimized/share/'),path);
-      assert.ok(readFileSync(new URL(node.image).pathname.slice(1)).length>4096);
+      for(const src of [node.image].flat()){
+        assert.ok(src?.startsWith(base+'/assets/optimized/share/'),path);
+        assert.ok(readFileSync(new URL(src).pathname.slice(1)).length>4096);
+      }
     }
     for(const [,href] of html.matchAll(/<a\b[^>]*?href="([^"]+)"/g)){
       const u=new URL(href,base+path);

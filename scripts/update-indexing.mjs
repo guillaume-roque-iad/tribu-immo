@@ -101,7 +101,8 @@ const organization = parseNodes(pages.find(p => p.route==='/').html).find(n=>n['
 for (const p of pages) {
   if (!technical.has(p.name) && p.canonical === base + p.route) {
     const label = p.html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
-    if (label) p.cover = renderCover(label.replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"'));
+    if (label) p.cover = renderCover(label.replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"'),parseNodes(p.html).some(n=>n['@type']==='Article')||p.name==='article-choisir-accompagnement-immobilier.html');
+    p.modified=editorialDate(p.html) || (p.name==='article-choisir-accompagnement-immobilier.html'?'2026-12-13':undefined);
     p.html = linkGraph(p, profile, organization);
   }
 }
@@ -139,7 +140,7 @@ const included = [];
 for (const lang of languages) {
   const entries = pages.filter(p => p.lang === lang && !p.excluded);
   const urls = entries.map(p => {
-    const modified = editorialDate(p.html);
+    const modified = p.modified;
     const alternates = [...p.html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)]
       .map(([,lang,href])=>'<xhtml:link rel="alternate" hreflang="'+lang+'" href="'+href+'"/>').join('');
     return `<url><loc>${xml(p.canonical)}</loc>${modified ? `<lastmod>${modified}</lastmod>` : ''}${alternates}</url>`;

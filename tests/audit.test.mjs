@@ -36,7 +36,7 @@ test('localised homepages, identities, bylines and booking links',()=>{
       }
       if (!e.isAccessibleForFree) continue;
       assert.equal(e.offers.availability,'https://schema.org/InStock');
-      assert.equal(e.offers.validThrough,e.startDate);
+      assert.equal(Date.parse(e.offers.validThrough),Date.parse(e.startDate)-3600000);
       assert.ok(!parseNodes(filterExpiredEvents(poa,Date.parse(e.startDate))).find(n=>n['@id']===e['@id'])?.offers);
     }
     if(l!=='fr')for(const page of ['article-delai-revenus','guillaume-roque','combien-gagne-mandataire-iad']){

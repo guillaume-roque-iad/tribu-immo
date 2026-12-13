@@ -1,4 +1,5 @@
 // Produce one connected graph from the individual article, FAQ, service and event templates.
+import { entities } from './entities.mjs';
 const origin = 'https://tribu-immo.com';
 const id = value => ({ '@id': value });
 const person = id(origin + '/#guillaume-roque');
@@ -29,7 +30,7 @@ export function parseNodes(html) {
   });
 }
 
-export function linkGraph({html, lang, name, canonical: url, cover}, profile, organization) {
+export function linkGraph({html, lang, name, canonical: url, cover, modified}, profile) {
   const nodes = parseNodes(html);
   // A page without a legacy schema still gets a connected WebPage graph.
   const type = n => n['@type'];
@@ -41,17 +42,10 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
   const inLanguage = locale[lang];
   const page = nodes.find(n => ['WebPage','ProfilePage','CollectionPage'].includes(type(n))) || {'@type':'WebPage'};
   Object.assign(page, id(url+'#page'), {name:title, url, description, inLanguage, isPartOf:site});
-  const image = cover || origin+'/tribu-immo-logo.png';
+  const image = cover?.url || cover || origin+'/tribu-immo-logo.png';
   const network = id('https://www.iadfrance.fr/#organization');
   const identity = {...profile, url:home+'guillaume-roque', affiliation:network};
-  const descriptionOrg = {
-    fr:'Équipe de conseillers immobiliers indépendants du réseau iad animée par Guillaume Roque à Narbonne. Accompagnement à la reconversion et au changement de réseau.',
-    en:'Team of independent iad property advisers led by Guillaume Roque in Narbonne, supporting career changes and network transitions.',
-    es:'Equipo de asesores inmobiliarios independientes de iad dirigido por Guillaume Roque en Narbona. Acompaña a quienes cambian de profesión o de red.',
-    de:'Team selbstständiger iad-Immobilienberater unter der Leitung von Guillaume Roque in Narbonne. Begleitung bei Berufs- und Netzwerkwechsel.',
-    it:'Gruppo di consulenti immobiliari indipendenti iad guidato da Guillaume Roque a Narbonne. Affiancamento per chi cambia lavoro o rete.',
-    pt:'Equipa de consultores imobiliários independentes da iad liderada por Guillaume Roque em Narbonne. Apoio na mudança de carreira ou de rede.'
-  };
+  const [entity,notice,descriptionPerson,contactType]=entities[lang];
   page.publisher=org;
   if (lang==='fr' && name!=='index.html') page.author=person;
   const revision=html.match(/<meta property="article:modified_time" content="(\d{4}-\d{2}-\d{2})">/i);
@@ -59,12 +53,17 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
   if (page.about?.['@type']==='Person' || find('Service')) page.about=person;
   page.image=image;
   if (lang!=='fr') {
-    identity.description=roles[lang]+' · Narbonne, Aude, Hérault · iad France';
     delete identity.knowsAbout;
   }
+  identity.description=descriptionPerson;
+  identity.knowsLanguage=profile.knowsLanguage;
   const graph = [
     { ...identity, ...person, jobTitle:roles[lang], worksFor:org },
-    { ...organization, ...org, name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo'], memberOf:network, logo, image:logo, founder:person, description:descriptionOrg[lang], location:{'@type':'City',name:'Narbonne'} },
+    { '@type':'Organization', ...org, name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo','Tribu Immo – équipe iad de Guillaume Roque'],
+      url:origin+'/', memberOf:network, logo, image:logo, founder:person, description:entity+' '+notice,
+      location:{'@type':'City',name:'Narbonne'},
+      areaServed:[{'@type':'AdministrativeArea',name:'Aude'},{'@type':'AdministrativeArea',name:'Hérault'},{'@type':'Country',name:'France'}],
+      contactPoint:{'@type':'ContactPoint',contactType,url:home+'presentation-opportunites-affaires',availableLanguage:Object.keys(locale)} },
     { '@type':'ImageObject', ...logo, url:origin+'/tribu-immo-logo.png', contentUrl:origin+'/tribu-immo-logo.png', width:1254, height:1254 },
     { '@type':'Organization', ...network, name:'iad France', url:'https://www.iadfrance.fr/' },
     { '@type':'WebSite', ...site, url:origin+'/', name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo'], inLanguage:Object.values(locale), publisher:org },
@@ -75,8 +74,12 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
   if (!article && name==='article-choisir-accompagnement-immobilier.html') {
     article = {'@type':'Article', datePublished:'2026-10-12', dateModified:'2026-12-13'};
   }
+  if (name==='couts-et-revenus.html'){
+    page.datePublished='2026-12-09'; // first added in b9380ec
+    if(article) article.datePublished=page.datePublished;
+  }
   if (article) {
-    Object.assign(article, id(url+'#article'), {headline:heading, image, author:person, publisher:org, url,
+    Object.assign(article, id(url+'#article'), {headline:heading, image:cover?.variants || image, author:person, publisher:org, url,
       description, inLanguage, mainEntityOfPage:id(page['@id'])});
     page.mainEntity = id(article['@id']);
     if (article.dateModified) page.dateModified = article.dateModified;
@@ -94,6 +97,10 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
   }
   for (const n of nodes) {
     if (n===page || n['@id']===logo['@id'] || ['Article','BreadcrumbList','Organization','Person','WebSite'].includes(type(n))) continue;
+    if(type(n)==='WebApplication' && name==='simulateur.html'){
+      n.browserRequirements='Requires JavaScript';
+      n.offers={'@type':'Offer',price:0,priceCurrency:'EUR',url};
+    }
     if (type(n)==='Service' || type(n)==='WebApplication') {
       Object.assign(n, id(url+'#'+type(n).toLowerCase()), {url, provider:type(n)==='Service'?person:org});
       page.mainEntity = id(n['@id']);
@@ -114,7 +121,7 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
       // A selectable date and a live booking control are the source of availability.
       // No speculative opening date or remaining capacity.
       if (n.isAccessibleForFree===true) {
-        n.offers={'@type':'Offer',price:0,priceCurrency:'EUR',url:eventUrl,validThrough:n.startDate};
+        n.offers={'@type':'Offer',price:0,priceCurrency:'EUR',url:eventUrl,validThrough:new Date(Date.parse(n.startDate)-3600000).toISOString()};
         if (n.eventStatus==='https://schema.org/EventScheduled' &&
             html.includes('data-session="'+day+'"') &&
             html.match(/<option\b[^>]*>/gi)?.some(t=>t.includes('value="'+day+'"') && !/\bdisabled\b/i.test(t)))
@@ -122,6 +129,10 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
       }
     }
     graph.push(n);
+  }
+  for(const node of [page,article].filter(Boolean)){
+    if(modified)node.dateModified=modified;
+    else delete node.dateModified;
   }
   const json = JSON.stringify({'@context':'https://schema.org','@graph':graph},
     function(key,value){return key==='@context' && this['@graph']!==graph ? undefined : value;});
