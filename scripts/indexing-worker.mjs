@@ -21,7 +21,9 @@ export function filterExpiredEvents(html, now) {
     const graph = schema?.['@graph'];
     if (!Array.isArray(graph)) return block;
     const upcoming = graph.filter(node => node?.['@type'] !== 'Event' || !(Date.parse(node.endDate) <= now));
-    if (upcoming.length === graph.length) return block;
+    for (const event of upcoming) {
+      if (event?.['@type']==='Event' && event.offers && Date.parse(event.startDate)<=now) delete event.offers;
+    }
     if (!upcoming.length) return '';
     schema['@graph'] = upcoming;
     return open + JSON.stringify(schema).replaceAll('<', '\\u003c') + close;
@@ -37,6 +39,13 @@ export default {
         url.pathname += '/';
         return Response.redirect(url.href, 301);
       }
+    }
+    // Calendar attachments can be downloaded but should not appear as search hits.
+    if (/^\/agenda\/[^/]+\/[^/]+\.ics$/i.test(url.pathname)) {
+      const file = await env.ASSETS.fetch(request);
+      const calendar = new Response(file.body, file);
+      calendar.headers.set('X-Robots-Tag','noindex');
+      return calendar;
     }
     const isPresentation = presentationPage.test(url.pathname);
     const isSession = isPresentation && url.searchParams.has('session');

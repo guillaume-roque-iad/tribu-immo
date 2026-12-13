@@ -712,3 +712,26 @@ body.editorial{background:white}.editorial .navbar{display:none}.editorial .qnav
 }
 
 #cookies{scroll-margin-top:calc(var(--header-height,150px) + 1rem)}
+
+/* Guides de choix et pages locales */
+.article-body .comparison-scroll {overflow-x:auto;margin:1.5rem 0;border-radius:12px;border:1px solid #c9dfe9}
+.comparison-scroll table {border-collapse:collapse;line-height:1.55;text-align:left;width:100%;font-size:1rem}
+.comparison-scroll caption {padding:1rem;font-weight:700;color:#00567a;background:#e9fcff}
+.comparison-scroll th,.comparison-scroll td {padding:.875rem;vertical-align:top;border-bottom:1px solid #d5e5ee}
+.comparison-scroll th {color:#143344}
+.comparison-scroll thead {background:#f4fafc}
+.comparison-scroll tbody tr:last-child>* {border-bottom:0}
+.article-body [id],.journey-roadmap[id] {scroll-margin-top:10rem}
+.site-footer .team-mark {width:56px;height:56px;flex-shrink:0;object-fit:contain}
+.topbar a[href^="tel:"],.site-footer a:not(.footer-brand),.direct a[href^="tel:"],.site-footer .lien-consentement {min-height:28px;display:inline-flex;align-items:center}
+body input[type="checkbox"][name="consentement"],body .frgpd input[type="checkbox"] {width:24px;min-width:24px;height:24px;flex:0 0 24px;cursor:pointer;accent-color:#006390}
+@media (max-width:760px) {
+ .comparison-scroll th,.comparison-scroll td {padding:.625rem;overflow-wrap:anywhere}
+ .comparison-scroll table {font-size:.875rem;hyphens:auto}
+ .comparison-scroll th:first-child {width:26%}
+ .site-footer a:not(.footer-brand),.site-footer .lien-consentement,.direct a[href^="tel:"] {min-height:44px}
+ .bandeau-cookies {padding:8px 12px;gap:6px;max-height:40dvh}
+ .bandeau-cookies .bc-btn {gap:8px}
+ .bandeau-cookies .bc-txt p {font-size:.875rem;line-height:1.25}
+ .hero-copy h1,.article-hero h1,.cover h1,#poa-title {overflow-wrap:anywhere;hyphens:auto}
+}

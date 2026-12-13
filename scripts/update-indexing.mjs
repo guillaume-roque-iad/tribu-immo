@@ -71,6 +71,8 @@ for (const lang of languages) {
       block.replace(/("areaServed"\s*:\s*\[\s*\{\s*"@type"\s*:\s*"Country"\s*,\s*"name"\s*:\s*"(?:France|Francia|Frankreich|França)"\s*\})\s*,\s*"Pays où iad est implanté"\s*\]/g, '$1]'));
     const route = (lang === 'fr' ? '/' : `/${lang}/`) + (name === 'index.html' ? '' : name.slice(0, -5));
     const destination = redirects.get(route) || migrated[name.slice(0, -5)];
+    // Redirects have no editorial graph of their own.
+    if (destination) html=html.replace(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi,'');
     const translationExcluded = lang !== 'fr' && !indexableTranslatedRoutes.has(route);
     const excluded = technical.has(name) || Boolean(destination) || translationExcluded;
     const robots = [...html.matchAll(tag)].map(match => match[0]).filter(t => ['robots', 'googlebot'].includes(attr(t, 'name')?.toLowerCase()));

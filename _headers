@@ -19,7 +19,7 @@
   # Protection contre l'intégration du site dans une iframe tierce.
   # X-Frame-Options pour les navigateurs anciens, frame-ancestors pour les autres.
   X-Frame-Options: SAMEORIGIN
-  Content-Security-Policy: frame-ancestors 'self'
+  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
 
   # HSTS. Vérifié avant activation le 15/08/2026 : http://tribu-immo.com et
   # http://www.tribu-immo.com redirigent tous deux vers https://tribu-immo.com.
@@ -28,7 +28,7 @@
   # rapidement. À n'ajouter qu'après avoir vérifié chaque sous-domaine.
   Strict-Transport-Security: max-age=31536000
 
-  # Politique de sécurité du contenu, en observation seulement.
+  # Sources de scripts et connexions en observation, en complément des règles actives.
   # Elle n'est pas encore appliquée : le site charge des scripts en ligne et des
   # gestionnaires onsubmit/onclick, et les formulaires envoient vers Google Apps
   # Script. Une CSP appliquée trop tôt casserait l'estimation et la candidature.

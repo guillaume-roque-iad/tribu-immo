@@ -19,3 +19,11 @@ node --test tests/seo.test.mjs
 Les indicateurs d’équipe sont datés du 13 décembre 2026 et proviennent des cinq niveaux de la généalogie Playiad. L’effectif est indiqué sur les accueils et les pages de profil. Pour actualiser les conditions de rémunération, vérifier la période sur Playiad et les conditions publiques, puis mettre à jour ensemble les guides de rémunération, les dispositifs et les hypothèses du simulateur. Ne pas utiliser un plafond de commission comme prévision de revenu.
 
 La construction des plans de site génère aussi un visuel de partage JPEG de 1 200 × 630 pixels pour chaque titre. Elle utilise le portrait, le logo et la police du site. Le module de dessin @napi-rs/canvas 0.1.100 est réservé à la compilation et installé sous scripts si nécessaire. En cas d’indisponibilité, le visuel de secours de l’équipe conserve le format attendu. Le contrôle des images distinctes signale ce cas. Le robot vérifie également les liens internes et le consentement avant chargement de Google Analytics.
+
+## Contrôle des guides, langues et séances
+
+Le nom principal est Tribu Immo. Les variantes historiques sont des alias dans le graphe. Les accueils anglais, allemand, espagnol, italien et portugais figurent dans la liste de révision. Les versions abrégées des guides sur les revenus, les délais et le profil renvoient à leur version longue française. Le guide français de reconversion de 2026 rejoint le parcours de reconversion et sa simulation de trésorerie.
+
+La date de vérification des créneaux concerne uniquement l’agenda. Les révisions d’une page proviennent de son contenu, indépendamment de la date de compilation. Pour fermer les inscriptions, retirer ou désactiver la date dans la liste du formulaire et adapter la carte correspondante. Ne pas déduire une date d’ouverture de la date de construction.
+
+Après les commandes de compilation déclarées dans wrangler.toml, exécuter `node --test tests/*.test.mjs` pour vérifier aussi les pages locales et comparatives, le calendrier, les langues et les liens d’inscription.

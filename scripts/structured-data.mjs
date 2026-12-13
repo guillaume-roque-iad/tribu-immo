@@ -29,7 +29,7 @@ export function parseNodes(html) {
 
 export function linkGraph({html, lang, name, canonical: url, cover}, profile, organization) {
   const nodes = parseNodes(html);
-  if (!nodes.length && name !== 'article-choisir-accompagnement-immobilier.html') return html;
+  // A page without a legacy schema still gets a connected WebPage graph.
   const type = n => n['@type'];
   const find = t => nodes.find(n => type(n) === t);
   const title = text(html.match(/<title>(.*?)<\/title>/i)?.[1] || '');
@@ -40,7 +40,8 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
   const page = nodes.find(n => ['WebPage','ProfilePage','CollectionPage'].includes(type(n))) || {'@type':'WebPage'};
   Object.assign(page, id(url+'#page'), {name:title, url, description, inLanguage, isPartOf:site});
   const image = cover || origin+'/tribu-immo-logo.png';
-  const identity = {...profile};
+  const network = id('https://www.iadfrance.fr/#organization');
+  const identity = {...profile, url:home+'guillaume-roque', affiliation:network};
   const descriptionOrg = {
     fr:'Équipe de conseillers immobiliers indépendants du réseau iad animée par Guillaume Roque à Narbonne. Accompagnement à la reconversion et au changement de réseau.',
     en:'Team of independent iad property advisers led by Guillaume Roque in Narbonne, supporting career changes and network transitions.',
@@ -50,6 +51,9 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
     pt:'Equipa de consultores imobiliários independentes da iad liderada por Guillaume Roque em Narbonne. Apoio na mudança de carreira ou de rede.'
   };
   page.publisher=org;
+  if (lang==='fr' && name!=='index.html') page.author=person;
+  const revision=html.match(/<meta property="article:modified_time" content="(\d{4}-\d{2}-\d{2})">/i);
+  if (revision) page.dateModified=revision[1];
   if (page.about?.['@type']==='Person' || find('Service')) page.about=person;
   page.image=image;
   if (lang!=='fr') {
@@ -58,9 +62,10 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
   }
   const graph = [
     { ...identity, ...person, jobTitle:roles[lang], worksFor:org },
-    { ...organization, ...org, alternateName:'Tribu Immo', logo, image:logo, founder:person, description:descriptionOrg[lang], location:{'@type':'City',name:'Narbonne'} },
+    { ...organization, ...org, name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo'], memberOf:network, logo, image:logo, founder:person, description:descriptionOrg[lang], location:{'@type':'City',name:'Narbonne'} },
     { '@type':'ImageObject', ...logo, url:origin+'/tribu-immo-logo.png', contentUrl:origin+'/tribu-immo-logo.png', width:1254, height:1254 },
-    { '@type':'WebSite', ...site, url:origin+'/', name:'La Tribu Immo', alternateName:'Tribu Immo', publisher:org },
+    { '@type':'Organization', ...network, name:'iad France', url:'https://www.iadfrance.fr/' },
+    { '@type':'WebSite', ...site, url:origin+'/', name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo'], inLanguage:Object.values(locale), publisher:org },
     page
   ];
   if (type(page)==='ProfilePage') page.mainEntity=person;
@@ -102,7 +107,15 @@ export function linkGraph({html, lang, name, canonical: url, cover}, profile, or
       Object.assign(n,id(url+'#'+day),{url:eventUrl, image, organizer:person, description:names[lang]+' · '+date+' · '+(n.location?.name || 'Google Meet')});
       // Language of the booking page does not determine the spoken language.
       if (n.location?.['@type']==='VirtualLocation') n.location.url = eventUrl;
-      if (n.isAccessibleForFree===true) n.offers={'@type':'Offer',price:0,priceCurrency:'EUR',url:eventUrl};
+      // A selectable date and a live booking control are the source of availability.
+      // No speculative opening date or remaining capacity.
+      if (n.isAccessibleForFree===true) {
+        n.offers={'@type':'Offer',price:0,priceCurrency:'EUR',url:eventUrl,validThrough:n.startDate};
+        if (n.eventStatus==='https://schema.org/EventScheduled' &&
+            html.includes('data-session="'+day+'"') &&
+            html.match(/<option\b[^>]*>/gi)?.some(t=>t.includes('value="'+day+'"') && !/\bdisabled\b/i.test(t)))
+          n.offers.availability='https://schema.org/InStock';
+      }
     }
     graph.push(n);
   }
