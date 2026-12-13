@@ -57,3 +57,7 @@
 
 /assets/iad-implantations-monde-2026-10.png
   Cache-Control: public, max-age=86400
+
+# Calendar downloads remain available from the registration pages.
+/agenda/*
+  X-Robots-Tag: noindex
