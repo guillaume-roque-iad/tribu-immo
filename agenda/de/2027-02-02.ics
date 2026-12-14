@@ -2,10 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Tribu Immo//Presentations//FR
 BEGIN:VEVENT
-UID:2026-12-08@tribu-immo.com
-DTSTAMP:20260914T000000Z
-DTSTART:20261208T173000Z
-DTEND:20261208T181500Z
+UID:2027-02-02@tribu-immo.com
+DTSTAMP:20261214T073000Z
+DTSTART:20270202T173000Z
+DTEND:20270202T181500Z
 SUMMARY:Präsentation der Geschäftsmöglichkeiten · Online
 LOCATION:Online über Google Meet
 DESCRIPTION:Wähle einen Termin und fülle das Formular aus. Deine Anmeldung wird registriert und du erhältst eine Google-Kalender-Einladung für diese Präsentation.
