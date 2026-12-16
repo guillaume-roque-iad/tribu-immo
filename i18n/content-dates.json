@@ -1,16 +1,16 @@
 {
   "article-changer-reseau-mandats-commissions.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "article-changer-reseau-mandats-commissions.html",
-        "sha256": "dfa308d296456424f0035dd4174f988d6126f83ff2c2a97c21684f7a919a4c48",
-        "day": "2026-12-13"
+        "sha256": "438bd63936aa12db1c2c9c1ffa2207f97c4b17b17449fd354fc4a5601240ab82",
+        "day": "2026-12-16"
       }
     ]
   },
   "article-changer-reseau-rc-pro.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/guides-2026-12.json",
@@ -18,8 +18,13 @@
           "article-changer-reseau-rc-pro",
           "fr"
         ],
-        "sha256": "4e26448e0bef4eed13e19cb5d5a7f6dcdf4c77def7157bba0e308099adab545d",
-        "day": "2026-12-13"
+        "sha256": "d6b9b406c15cc9d8f84e75cca691e0962ebf8cc4819867fb9fa7349d2368d037",
+        "day": "2026-12-16"
+      },
+      {
+        "file": "scripts/articles/article-changer-reseau-rc-pro.html",
+        "sha256": "724155139255c1432279d4f9ade65440cee7c081524b4ecc44e25c1d5eaf79e9",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -63,22 +68,8 @@
       }
     ]
   },
-  "article-iad-mlm.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "fr"
-        ],
-        "sha256": "96dd0168137bdf83349a84ecdeffe05f52e109ae2f542494c9ab62f72f17ce9e",
-        "day": "2026-12-13"
-      }
-    ]
-  },
   "article-iad-safti.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/guides-2026-12.json",
@@ -86,8 +77,13 @@
           "article-iad-safti",
           "fr"
         ],
-        "sha256": "357767d3fdb897779da7305db28c7bd02eb2f4055c8be218261cd52d509b8a9d",
-        "day": "2026-12-13"
+        "sha256": "6f1bf4e5e6fdb64b1076bbab4369cf0644f2a0ebb9590cd2894d576a0e36045f",
+        "day": "2026-12-16"
+      },
+      {
+        "file": "scripts/articles/article-iad-safti.html",
+        "sha256": "95cf7a3be91bee9c8965689c7fda0a277ca0828ff2a0894434d91174e732ea0a",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -142,12 +138,21 @@
     ]
   },
   "article-parrainage.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "article-parrainage.html",
         "sha256": "2cea07b77c57e5992407679fac5ac4a94cbfa8179a93e43a1750ad0f3dfaee28",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "article-parrainage",
+          "fr"
+        ],
+        "sha256": "5e1f1cebe06e5a7eb12225c1bae2f248e8adc4984a49a48e322805e234800491",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -167,20 +172,6 @@
       {
         "file": "article-reconversion-45-ans.html",
         "sha256": "1b3f749787452445403cb34754322c912dd6465f513ed6e058c0f0c5c0872e9d",
-        "day": "2026-12-13"
-      }
-    ]
-  },
-  "article-rejoindre-iad-etranger.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "fr"
-        ],
-        "sha256": "ccf3300a8629cd3d0747fa775895fa6a5a265f219f6014d1688e7d836f512f0a",
         "day": "2026-12-13"
       }
     ]
@@ -320,20 +311,6 @@
       }
     ]
   },
-  "de/article-iad-mlm.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "de"
-        ],
-        "sha256": "59d5c73bde02616f787ab2e03728c029cbc5ea16ab766da1e63472e8e42b60c7",
-        "day": "2026-12-13"
-      }
-    ]
-  },
   "de/article-iad-safti.html": {
     "day": "2026-12-13",
     "sources": [
@@ -419,12 +396,21 @@
     ]
   },
   "de/article-parrainage.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "de/article-parrainage.html",
         "sha256": "a0eb1035c2bca50bb35f58d9d8a9ef6bdbd82af5f24bb8b7bc7fc54b33b6d755",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "article-parrainage",
+          "de"
+        ],
+        "sha256": "3455240ac027faaedc58211a90ffe4de9013d00e000f06ac9478816a7a1ad53b",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -445,20 +431,6 @@
         "file": "de/article-reconversion-45-ans.html",
         "sha256": "ba3330df975005dacc4f56811daccbfe33141e0a4abe4b214dccc5827b188eb7",
         "day": "2026-10-29"
-      }
-    ]
-  },
-  "de/article-rejoindre-iad-etranger.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "de"
-        ],
-        "sha256": "43ead97c34000488a5db747054ee965b798ebdd2b9a88ce920332240617fea7c",
-        "day": "2026-12-13"
       }
     ]
   },
@@ -728,12 +700,21 @@
     ]
   },
   "de/rejoindre-iad-france-international.html": {
-    "day": "2026-12-12",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "de/rejoindre-iad-france-international.html",
         "sha256": "7483da3fa424e744f5855467b4fe910b5542547aaf8b88366af03fd54e3010b7",
         "day": "2026-12-12"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "rejoindre-iad-france-international",
+          "de"
+        ],
+        "sha256": "f8793b101eca38b673c3c63ff7e943177311de3e6cb51e00e550c24613869819",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -763,26 +744,6 @@
           0
         ],
         "sha256": "afe3be30d9b0fbe84db92990b23f94569a70e79259f754b6771a16754d6bcbbd",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "de",
-          0
-        ],
-        "sha256": "75f2a22c9cb7d826a09f46668c64febeafe715c835202aec4ecae1222d000a88",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "de",
-          0
-        ],
-        "sha256": "dd060417e3bf8b270fa59926ee287e1def899cdb4f0f17a921d416f6eacd14f3",
         "day": "2026-12-13"
       },
       {
@@ -935,20 +896,6 @@
       }
     ]
   },
-  "en/article-iad-mlm.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "en"
-        ],
-        "sha256": "dab678467b56485bbf7ed804b62a06c43bcab323b87f56cb01297765cabe097e",
-        "day": "2026-12-13"
-      }
-    ]
-  },
   "en/article-iad-safti.html": {
     "day": "2026-12-13",
     "sources": [
@@ -1034,12 +981,21 @@
     ]
   },
   "en/article-parrainage.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "en/article-parrainage.html",
         "sha256": "ab5fab06e5e51de959a86ea75593f739c7c9a2a9921a4362ca0160901950951f",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "article-parrainage",
+          "en"
+        ],
+        "sha256": "901babab91dac7c821278f07a11efd31f18474bd72cecd0a292c05be45f09a20",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1059,20 +1015,6 @@
       {
         "file": "en/article-reconversion-45-ans.html",
         "sha256": "2f3bd2109208d392e6fd9627bd270562766ad7cc2f5d36446b8acb37ebd8ab76",
-        "day": "2026-12-13"
-      }
-    ]
-  },
-  "en/article-rejoindre-iad-etranger.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "en"
-        ],
-        "sha256": "18c6f94158b04947848464d45ab39e3e2e67a559fc43bf3d06c72f1cb16401d6",
         "day": "2026-12-13"
       }
     ]
@@ -1343,12 +1285,21 @@
     ]
   },
   "en/rejoindre-iad-france-international.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "en/rejoindre-iad-france-international.html",
         "sha256": "19dc8c34c61046df58a5a061a6b390a6c8276f6a308eacb91ce941422a7a5e0c",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "rejoindre-iad-france-international",
+          "en"
+        ],
+        "sha256": "cba7375af0c0289e02aa0d06e4b975544ea40c9c5c3b4c17328db8d23a2e9f3e",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1378,26 +1329,6 @@
           0
         ],
         "sha256": "65adc99f3a1382e19fdbe41e1eff3bdf260fadac814062e054586e60a90d4a30",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "en",
-          0
-        ],
-        "sha256": "3e62be3e30e61c04472081829deabba2fd0d4f23e387b973c4471e175c8cbad2",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "en",
-          0
-        ],
-        "sha256": "456999b79f62b5451b0ff09b21d9526c491340c1971d85d7f6395577e4e8d4f0",
         "day": "2026-12-13"
       },
       {
@@ -1514,20 +1445,6 @@
       }
     ]
   },
-  "es/article-iad-mlm.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "es"
-        ],
-        "sha256": "042158face10625489d6164d9f0ebdfd48b25baed5e73756c87597d462cf41a4",
-        "day": "2026-12-13"
-      }
-    ]
-  },
   "es/article-iad-safti.html": {
     "day": "2026-12-13",
     "sources": [
@@ -1613,12 +1530,21 @@
     ]
   },
   "es/article-parrainage.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "es/article-parrainage.html",
         "sha256": "ff91584b0f2d4ad04e1458b4014f4ba94b2c81d05162afbf0c8a5eec76b138ec",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "article-parrainage",
+          "es"
+        ],
+        "sha256": "46a258af5eb288481d9a45d820c4c71ea27af66005acfbed4ea0e32d26ff6de5",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1639,20 +1565,6 @@
         "file": "es/article-reconversion-45-ans.html",
         "sha256": "fe53b46bdc2fff33c7386bcf14872a45d6788f2a959ccc3250bc7e7b3f82dcd2",
         "day": "2026-10-29"
-      }
-    ]
-  },
-  "es/article-rejoindre-iad-etranger.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "es"
-        ],
-        "sha256": "f75ac98cf9d27f6944dc5ccf759c39824e473bb1e493a2eac1a34aa571f9c1ce",
-        "day": "2026-12-13"
       }
     ]
   },
@@ -1922,12 +1834,21 @@
     ]
   },
   "es/rejoindre-iad-france-international.html": {
-    "day": "2026-12-12",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "es/rejoindre-iad-france-international.html",
         "sha256": "05fcd26111971eb3f5c69f6b3542ca6775aefb21b1bbe2e83332c244c20ba639",
         "day": "2026-12-12"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "rejoindre-iad-france-international",
+          "es"
+        ],
+        "sha256": "f4ee7ff2ffdd9c1e7960f5f7dce09dc46f59414efbe196fe33e7a5a02b01b63a",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1957,26 +1878,6 @@
           0
         ],
         "sha256": "3373565f5597508f297b92d42ece5888f0bc590043ea36ffd8178c8bb6bf4285",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "es",
-          0
-        ],
-        "sha256": "e7dae9ed438ad22d2172a3c53f2b460d67c6dc36a9a392954f718f48ff7b35f8",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "es",
-          0
-        ],
-        "sha256": "3f72dd0712e0a9bc6e049bc20ccea9b7a8c8fe2a9426e35196d55c00787c9071",
         "day": "2026-12-13"
       },
       {
@@ -2165,20 +2066,6 @@
       }
     ]
   },
-  "it/article-iad-mlm.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "it"
-        ],
-        "sha256": "ea1b19d187a5c23499d8e95751b397f3cff7c306f87055e870d74208bb643840",
-        "day": "2026-12-13"
-      }
-    ]
-  },
   "it/article-iad-safti.html": {
     "day": "2026-12-13",
     "sources": [
@@ -2264,12 +2151,21 @@
     ]
   },
   "it/article-parrainage.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "it/article-parrainage.html",
         "sha256": "70e0ed5e9a310bcba5ebeafcfcbda4c3768ddc48b9faa1e248f702a59fab1349",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "article-parrainage",
+          "it"
+        ],
+        "sha256": "7291fc7efdc12bf7bbf1ec75f2f154335645d18fd62f94f8860fb289af5b7fb5",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -2290,20 +2186,6 @@
         "file": "it/article-reconversion-45-ans.html",
         "sha256": "6fd69d3efdee752c07352b2ed86e8e0c155ed50dee58c8d16d9ac6a012eba78b",
         "day": "2026-10-29"
-      }
-    ]
-  },
-  "it/article-rejoindre-iad-etranger.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "it"
-        ],
-        "sha256": "1373d795d5339d429d2129a831d0e4530d9315da27a3587eb1646bc879f3e6f0",
-        "day": "2026-12-13"
       }
     ]
   },
@@ -2573,12 +2455,21 @@
     ]
   },
   "it/rejoindre-iad-france-international.html": {
-    "day": "2026-12-12",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "it/rejoindre-iad-france-international.html",
         "sha256": "e846ccfbd177527cafa34e01db21f584b2ecbf5ea637a8742033934770a5992d",
         "day": "2026-12-12"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "rejoindre-iad-france-international",
+          "it"
+        ],
+        "sha256": "10b6b71744e7efcaacfb1fa48382ad5e70367180a546b41e82488e84d3d4ae97",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -2608,26 +2499,6 @@
           0
         ],
         "sha256": "221819eaa8c1c90e2da1878ba2e134309d46f08ea4a705aa4c1176969f13781f",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "it",
-          0
-        ],
-        "sha256": "beaf0ab99e34e19fcb4f4f2c56f3ba68a7b8260af3717bae9bd6686d87c4a231",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "it",
-          0
-        ],
-        "sha256": "41cfc248c42dc7859855af2909483c680f5d5ee057cccd3b3d5de2c8dfd9c88e",
         "day": "2026-12-13"
       },
       {
@@ -2832,20 +2703,6 @@
       }
     ]
   },
-  "pt/article-iad-mlm.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "pt"
-        ],
-        "sha256": "4a321a7e60410d363f13749d2649a305d7766a5c2865301fec3b0c851bb39474",
-        "day": "2026-12-13"
-      }
-    ]
-  },
   "pt/article-iad-safti.html": {
     "day": "2026-12-13",
     "sources": [
@@ -2931,12 +2788,21 @@
     ]
   },
   "pt/article-parrainage.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "pt/article-parrainage.html",
         "sha256": "b1561fd1f4f7b96cd83e877caf6b7ef23b6d9f456bae9e63e915aa2e0df3b44a",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "article-parrainage",
+          "pt"
+        ],
+        "sha256": "d2b500810ac06d050dc9aa8a5677ecf8e5f6df5cc9287ef96383e6c7ccaf772b",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -2957,20 +2823,6 @@
         "file": "pt/article-reconversion-45-ans.html",
         "sha256": "223974ec8f0c9b2d5430fe6e946f29a939ea7f7644713d47b948a3e8ad94ffa0",
         "day": "2026-10-29"
-      }
-    ]
-  },
-  "pt/article-rejoindre-iad-etranger.html": {
-    "day": "2026-12-13",
-    "sources": [
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "pt"
-        ],
-        "sha256": "9616abc913dd886b7bc5cea74c0e23382f92031dce6550da3a7a89ea77852c8b",
-        "day": "2026-12-13"
       }
     ]
   },
@@ -3240,12 +3092,21 @@
     ]
   },
   "pt/rejoindre-iad-france-international.html": {
-    "day": "2026-12-12",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "pt/rejoindre-iad-france-international.html",
         "sha256": "93e20476838abe753b9780b7252fdf722b34e18e241fff1f491f6c61cf964542",
         "day": "2026-12-12"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "rejoindre-iad-france-international",
+          "pt"
+        ],
+        "sha256": "f78381228ab1ca5bb720a08eb74c7ca99927c2510a88de071a806964a3b1316c",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -3275,26 +3136,6 @@
           0
         ],
         "sha256": "ccb192e72ade94b78a5080471676eaeccfa1822ad47cffeaff3eb0047b7370e1",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "pt",
-          0
-        ],
-        "sha256": "0144ff06ccb36fd07e85598a7aaba85f4d78f3d32dd1c237b6623f8169bf9d8e",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "pt",
-          0
-        ],
-        "sha256": "83161d3b504623802514e83743b590a974c6a8f92e1fbbad77e39971fd40eb52",
         "day": "2026-12-13"
       },
       {
@@ -3339,12 +3180,21 @@
     ]
   },
   "rejoindre-iad-france-international.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "rejoindre-iad-france-international.html",
         "sha256": "abeafcb3fc20d1a1136a37e3a5cd975cf43ce68002caf1bfb184e67976cdd6ab",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/merged-guides.json",
+        "keys": [
+          "rejoindre-iad-france-international",
+          "fr"
+        ],
+        "sha256": "857670d9ff75d745341f0e425f8c49c725da8f51d40fcf4eaf6cb94389b9b957",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -3374,26 +3224,6 @@
           0
         ],
         "sha256": "8ae4dea56dd2d1911929517dccf180afd9e0ba9510d3b738e18fdc07210325bd",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-iad-mlm",
-          "fr",
-          0
-        ],
-        "sha256": "68b04c00c4512ab26836ee4d644f3b9b90fb6adcacdebf21fb430bfeff27cde0",
-        "day": "2026-12-13"
-      },
-      {
-        "file": "i18n/guides-2026-12.json",
-        "keys": [
-          "article-rejoindre-iad-etranger",
-          "fr",
-          0
-        ],
-        "sha256": "d07670892aeaa72b379820c904bcf30f2524362dc0a9978cb2b7bda21a6ee144",
         "day": "2026-12-13"
       }
     ]

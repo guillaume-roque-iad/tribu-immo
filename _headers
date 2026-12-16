@@ -19,19 +19,12 @@
   # Protection contre l'intégration du site dans une iframe tierce.
   # X-Frame-Options pour les navigateurs anciens, frame-ancestors pour les autres.
   X-Frame-Options: SAMEORIGIN
-  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
+  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com
 
-  # HSTS. Vérifié avant activation le 15/08/2026 : http://tribu-immo.com et
-  # http://www.tribu-immo.com redirigent tous deux vers https://tribu-immo.com.
-  # Volontairement SANS includeSubDomains et SANS preload : les deux engagent
-  # l'ensemble des sous-domaines, présents et à venir, et ne se révoquent pas
-  # rapidement. À n'ajouter qu'après avoir vérifié chaque sous-domaine.
-  Strict-Transport-Security: max-age=31536000
+  # HTTPS vérifié sur www, espace et recrutement le 16 décembre 2026.
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
 
-  # Sources de scripts et connexions en observation, en complément des règles actives.
-  # Elle n'est pas encore appliquée : le site charge des scripts en ligne et des
-  # gestionnaires onsubmit/onclick, et les formulaires envoient vers Google Apps
-  # Script. Une CSP appliquée trop tôt casserait l'estimation et la candidature.
+  # La politique complète reste en observation en parallèle des directives actives.
   # Inventaire des ressources réellement chargées :
   #   scripts   : en ligne, Cloudflare Web Analytics, Google Tag Manager (GA4)
   #   styles    : en ligne, Google Fonts
@@ -63,7 +56,7 @@
   X-Robots-Tag: noindex
 
 /favicon.ico
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=31536000
 /favicon-tribu-immo.png
   Cache-Control: public, max-age=604800
 /tribu-immo-logo.png

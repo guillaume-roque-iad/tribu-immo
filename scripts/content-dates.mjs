@@ -32,6 +32,7 @@ function signature(raw, source){
   if(raw===undefined)return undefined;
   if(source.keys){try{let value=JSON.parse(raw);for(const key of source.keys)value=value[key];return value===undefined?undefined:sha(JSON.stringify(value));}catch{return undefined;}}
   if(source.match){const value=raw.match(new RegExp(source.match,'m'))?.[0];return value?sha(value):undefined;}
+  if(source.file.startsWith('scripts/articles/'))return sha(raw);
   const value=htmlText(raw);return value?sha(value):undefined;
 }
 const html=(file)=>({file});
@@ -40,11 +41,16 @@ const html=(file)=>({file});
 // exact record(s) that contribute to that page, not all changes to a dictionary.
 export function sourcesFor(name,lang){
  const slug=name.slice(0,-5), prefix=lang==='fr'?'':lang+'/';
- if(Object.hasOwn(generated,slug))return [json('guides-2026-12',slug,lang)];
+ if(Object.hasOwn(generated,slug)){
+   const records=[json('guides-2026-12',slug,lang)];
+   if(lang==='fr')records.push(html('scripts/articles/'+slug+'.html'));
+   return records;
+ }
  if(lang!=='fr' && slug==='parcours-reconversion')return [json('reconversion',lang)];
  if(lang!=='fr' && slug==='iad-narbonne-aude')return [json('local-guides',lang,'area'),json('local-guides',lang,'map')];
  if(lang!=='fr' && slug==='iad-vs-autres-reseaux-mandataires')return ['networks','table','extra'].map(k=>json('local-guides',lang,k));
  const result=[html(prefix+name)];
+ if(['article-parrainage','rejoindre-iad-france-international'].includes(slug))result.push(json('merged-guides',slug,lang));
  const section=(file,match)=>result.push({file,match});
  if(lang!=='fr'){
    if(slug==='combien-gagne-mandataire-iad')result.push(json('budgets',lang),json('local-guides',lang,'tool'),json('local-guides',lang,'cta'));

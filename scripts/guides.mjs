@@ -99,12 +99,19 @@ const refs={
 export const articles=JSON.parse(fs.readFileSync(new URL('i18n/guides-2026-12.json',root)));
 const citations={
  'article-iad-safti':['iad','starter','safti'],
- 'article-changer-reseau-rc-pro':['hoguet','rc','habil','service'],
- 'article-iad-mlm':['dgccrf','iad'],
- 'article-rejoindre-iad-etranger':['tax','social','hoguet','service']
+ 'article-changer-reseau-rc-pro':['hoguet','rc','habil','service']
 };
 export function evidence(lang,keys){
  return '<p class="source-note">'+info[lang][0]+' · '+keys.map(k=>'<a href="'+refs[k][1]+'">'+refs[k][0]+'</a>').join(' · ')+'</p><p class="source-note">'+info[lang][1]+'</p>';
+}
+const merged=JSON.parse(fs.readFileSync(new URL('i18n/merged-guides.json',root)));
+export function supplement(slug,lang){
+ const row=merged[slug]?.[lang];
+ if(!row)return '';
+ const [heading,body,first,second,checked]=row;
+ const [a,b]=slug==='article-parrainage'?['iad','dgccrf']:['tax','social'];
+ const cite=(text,k)=>text+' (<a href="'+refs[k][1]+'">'+refs[k][0]+'</a>, '+checked+').';
+ return '<section class="encadre"><h2>'+heading+'</h2><p>'+body+'</p><p>'+cite(first,a)+' '+cite(second,b)+'</p></section>';
 }
 export const localGuides=JSON.parse(fs.readFileSync(new URL('i18n/local-guides.json',root)));
 export function generateGuides(){
@@ -116,7 +123,10 @@ for (const [lang,copy] of Object.entries(localGuides)){
 for(const [lang,row] of Object.entries(courses))publishGuide(lang,'parcours-reconversion',row,'2026-12-13','','WebPage');
 for(const [slug,translations] of Object.entries(articles)){
  for(const [lang,row] of Object.entries(translations)){
-   publishGuide(lang,slug,row,'2026-12-13',evidence(lang,citations[slug]));
+   const body=lang==='fr'
+     ? fs.readFileSync(new URL('scripts/articles/'+slug+'.html',root),'utf8')
+     : evidence(lang,citations[slug]);
+   publishGuide(lang,slug,row,'2026-12-13',body);
  }
 }
 }

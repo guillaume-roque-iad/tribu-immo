@@ -25,7 +25,7 @@ test('Files excluded from search, articles cached within Workers limits',async()
  const headers=read('_headers');
  assert.ok(headers.split('\n').filter(l=>l.startsWith('/')).length<=100);
  assert.ok(headers.includes('/article-*\n  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400'));
- assert.doesNotMatch(headers,/^\/(?:en\/)?presentation-opportunites-affaires$/m);
+ assert.match(headers,/^\/presentation-opportunites-affaires\n  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400$/m);
  const r=await worker.fetch(new Request(base+'assets/checklist-changement-reseau.csv'),{ASSETS:{fetch:()=>new Response('csv')}});
  assert.equal(r.headers.get('X-Robots-Tag'),'noindex');
 });

@@ -160,11 +160,12 @@ for (const lang of languages) {
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="${ns}">${included.map(lang => `<sitemap><loc>${base}/sitemap-${lang}.xml</loc></sitemap>`).join('')}</sitemapindex>\n`);
 console.log(`Indexing: ${pages.filter(p => !p.excluded).length} indexable pages; ${unblocked} noindex blocks removed; ${pages.filter(p => p.excluded).length} technical/migrated/unapproved pages excluded.`);
 
-// Workers Static Assets versions the edge cache at deployment. Time-sensitive
-// forms, URL variants and private confirmations deliberately stay outside this rule.
+// Language directories contain HTML only. Group them to stay below the
+// Cloudflare rule limit. Worker responses handle agenda and profile variants.
 const headerPath = path.join(root,'_headers'), cacheMarker='# Static guide caching';
-const routes=new Set(pages.filter(p=>!p.excluded && p.name!=='index.html' && !/^(?:presentation-opportunites-affaires|simulateur|preparer-mon-projet)\.html$/.test(p.name))
- .map(p=>p.route.replace(/\/article-[^/]+$/,'/article-*')));
+const routes=new Set(pages.filter(p=>p.lang==='fr' && (p.canonical===base+p.route || p.name==='simulateur-outil.html'))
+ .map(p=>p.route.replace(/^\/article-.*$/,'/article-*')));
+for(const lang of languages.slice(1))routes.add('/'+lang+'/*');
 const staticHeaders=[...routes].map(route=>route+'\n  Cache-Control: public, max-age=0, s-maxage=3600, stale-while-revalidate=86400').join('\n');
 fs.writeFileSync(headerPath,fs.readFileSync(headerPath,'utf8').split(cacheMarker)[0].trimEnd()+'\n\n'+cacheMarker+'\n'+staticHeaders+'\n');
 

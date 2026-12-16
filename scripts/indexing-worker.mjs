@@ -70,13 +70,13 @@ export default {
     if (!isDynamicHtml && !markNoindex) return response;
 
     const headers = new Headers(response.headers);
+    // Profile selection happens in the browser. The public HTML contains no user input.
+    headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
     if (isDynamicHtml) {
       for (const header of ['Content-Length', 'Content-Encoding', 'ETag', 'Last-Modified']) headers.delete(header);
-      headers.set('Cache-Control', hasEventMarkup ? 'no-store' : 'public, max-age=0, must-revalidate');
     }
     if (markNoindex) {
       headers.set('X-Robots-Tag', 'noindex, follow');
-      headers.set('Cache-Control', 'private, no-store');
     }
 
     let body = response.body;

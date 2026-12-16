@@ -4,11 +4,11 @@ import {readFileSync,readdirSync} from 'node:fs';
 import {parseNodes} from '../scripts/structured-data.mjs';
 const read=p=>readFileSync(p,'utf8'), base='https://tribu-immo.com';
 const langs=['fr','en','es','de','it','pt'];
-const excludedSlugs=['article-changer-reseau-rc-pro','article-iad-mlm','article-iad-safti','article-rejoindre-iad-etranger','iad-narbonne-aude','parcours-reconversion'];
+const excludedSlugs=['article-changer-reseau-rc-pro','article-iad-safti','iad-narbonne-aude','parcours-reconversion'];
 const excluded=new Set(langs.slice(1).flatMap(l=>[...excludedSlugs,...(l==='de'?['iad-vs-autres-reseaux-mandataires']:[])].map(s=>'/'+l+'/'+s)));
 const title=p=>read(p+'.html').match(/<title>([^<]+)<\/title>/)[1];
-test('31 translations remain accessible but excluded from indexing, all sitemaps and hreflang',()=>{
- assert.equal(excluded.size,31);
+test('21 remaining translations remain accessible but excluded from indexing, all sitemaps and hreflang',()=>{
+ assert.equal(excluded.size,21);
  const docs=langs.flatMap(l=>{const dir=l==='fr'?'':l+'/';return readdirSync(dir||'.').filter(n=>n.endsWith('.html')).map(n=>read(dir+n));});
  for(const route of excluded){
   const html=read(route.slice(1)+'.html');
@@ -21,7 +21,7 @@ test('31 translations remain accessible but excluded from indexing, all sitemaps
     }
   }
  }
- for(const slug of excludedSlugs.slice(0,4))assert.match(read(slug+'.html'),/<meta name="robots" content="index, follow,/);
+ for(const slug of excludedSlugs.slice(0,2))assert.match(read(slug+'.html'),/<meta name="robots" content="index, follow,/);
 });
 test('explicit titles, H1 and English local headings survive the production build',()=>{
  const p='combien-gagne-mandataire-iad',h=read(p+'.html');

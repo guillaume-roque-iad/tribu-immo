@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import {articles,evidence,info,localGuides} from './guides.mjs';
+import {supplement,articles,evidence,info,localGuides} from './guides.mjs';
 import {entities} from './entities.mjs';
 const read=n=>JSON.parse(fs.readFileSync(new URL('../i18n/'+n+'.json',import.meta.url)));
 const budgets=read('budgets'), careers=read('careers'), comparisons=read('comparisons');
@@ -31,6 +31,11 @@ const intro={
 export function edit(html,lang,file){
  const slug=file.slice(0,-5),prefix=lang==='fr'?'/':'/'+lang+'/';
  const insert=(where,extra)=>{html=html.replace(where,match=>extra+match);};
+ const addition=supplement(slug,lang);
+ if(addition){
+   if(slug==='article-parrainage' && lang==='fr')html=html.replace(/(<section id="mlm">[\s\S]*?<\/section>)/,m=>m+addition);
+   else insert('</article>',addition);
+ }
  const fr=lang==='fr';
  const headings=Object.entries(articles).map(([route,all])=>'<li><a href="'+prefix+route+'">'+all[lang][0]+'</a></li>').join('');
  const extraLinks=fr?'':[['iad-narbonne-aude',localGuides[lang].area[0]],['iad-vs-autres-reseaux-mandataires',localGuides[lang].networks[0]]].map(([path,label])=>'<li><a href="'+prefix+path+'">'+label+'</a></li>').join('');
