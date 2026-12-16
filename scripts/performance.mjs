@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 // Preserve nested media queries and selector order when taking the critical subset.
-function critical(css){
+function critical(css,classes){
  let result='',pos=0;
  while(pos<css.length){
   const open=css.indexOf('{',pos);
@@ -14,29 +14,39 @@ function critical(css){
   if(depth)return '';
   const body=css.slice(open+1,end-1);
   if(/^@(media|supports|layer)/.test(selector)){
-   const inner=critical(body);
+   const inner=critical(body,classes);
    if(inner)result+=selector+'{'+inner+'}';
-  } else if(/:root|@font-face|(?:^|,)\s*(?:\*|body|html|a|img|p|button|h[1-3]|main|header)(?:$|,|:|\s)|\.((?:hero|header|logo|brand|nav|language|wrap|btn|presentation-|micro|proof|portrait|actions|accent|eyebrow|menu|bandeau|bc-|skip|team-logo|topbar|site-header|scroll-|container|mobile|subnav|tagline|simulator|article-hero|article-label|article-meta|seo-breadcrumb|section-head|resume|cookie|site-logo))/.test(selector)){
+  } else if(selector.split(',').some(branch=>{
+   // Keep global rules and rules for the initial viewport, in cascade order.
+   const first=branch.match(/\.([a-zA-Z_-][\w-]*)/);
+   return !first || classes.has(first[1]) || /^(menu|header|hero|team|brand|nav|language|bc-|cookie|simulator|project-|mobile|subnav)/.test(first[1]);
+  })){
    result+=selector+'{'+body+'}';
   }
   pos=end;
  }
  return result;
 }
-const criticalCache=new Map();
 export function performance(html,root,name,lang){
  if(!html.includes('</head>'))return html;
  html=html.replace(/<link rel="stylesheet" href="\/(languages|recrutement-reperes|projet-recrutement|home-contact-clean)\.css[^"]*">/g,(tag,k)=>{
    if(!['index.html','devenir-conseiller-immobilier-iad.html','simulateur.html','presentation-opportunites-affaires.html'].includes(name))return tag;
    return '<style data-bundle="'+k+'">'+readFileSync(join(root,k+'.css'),'utf8')+'</style>';
  });
- if(name==='index.html'){
-  html=html.replace(/<link rel="stylesheet" href="(\/assets\/optimized\/site\/redesign\.[a-f0-9]+\.css)">/,(tag,href)=>{
-    if(!criticalCache.has(href))criticalCache.set(href,critical(readFileSync(join(root,href),'utf8').replace(/\/\*[\s\S]*?\*\//g,'')));
-    const rules=criticalCache.get(href);
+ if(['index.html','devenir-conseiller-immobilier-iad.html','simulateur.html'].includes(name)){
+  const menu={de:'Menü',es:'Menú'}[lang]||'Menu';
+  html=html.replace(/(<button class="menu-toggle"[^>]*>)[^<]*(<\/button>)/,
+   (_,open,end)=>open+'<span class="menu-hamburger" aria-hidden="true"></span><span class="menu-caption">'+menu+'</span>'+end);
+  const initial=html.split('</main>')[0];
+  const classes=new Set([...initial.matchAll(/\bclass="([^"]+)"/g)].flatMap(m=>m[1].split(/\s+/)));
+  html=html.replace(/<link rel="stylesheet" href="(\/assets\/optimized\/site\/(redesign|languages|projet-recrutement)\.[a-f0-9]+\.css)">/g,(tag,href)=>{
+    const css=readFileSync(join(root,href),'utf8').replace(/\/\*[\s\S]*?\*\//g,'');
+    const rules=critical(css,classes);
     if(!rules || /<\/style/i.test(rules))return tag;
     return '<style data-critical>'+rules+'</style><link rel="stylesheet" href="'+href+'" media="print" onload="this.media=\'all\';this.onload=null"><noscript>'+tag+'</noscript>';
   });
+ }
+ if(name==='index.html'){
   html=html.replace('</head>','<style>.hero-new,.hero-new *{animation:none!important}.hero-new .hero-visual img{height:auto;max-width:100%}@media(max-width:600px){.hero-new .actions-decision a.presentation-secondaire{display:flex;width:100%;justify-content:center;white-space:nowrap;font-size:clamp(.75rem,3.55vw,.9rem);padding:8px 4px;box-sizing:border-box}}</style></head>');
   if(lang==='fr')html=html.replace('>Simuler mes revenus et mes frais</a>','>Simuler mes revenus</a>');
  }

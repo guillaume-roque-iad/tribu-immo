@@ -20,8 +20,8 @@ test('Merged routes only occur in redirects, and destinations keep their robots 
   for(const name of readdirSync(dir||'.').filter(n=>/\.(html|xml|md)$/.test(n)))clean(dir+name);
  }
  clean('llms.txt');clean('.well-known/ai-catalog.json');
- for(const d of JSON.parse(read('.well-known/ai-catalog.json')).documents){
-  assert.ok(read(d.url.slice(base.length+1)+'.html').includes('<link rel="alternate" type="text/markdown" href="'+d.markdown+'">'));
+ for(const d of JSON.parse(read('.well-known/ai-catalog.json')).entries){
+  assert.ok(read(d.metadata.canonical.slice(base.length+1)+'.html').includes('<link rel="alternate" type="text/markdown" href="'+d.url+'">'));
  }
 });
 test('French guides include an opening answer, comparison, questions, sources and cross-links',()=>{

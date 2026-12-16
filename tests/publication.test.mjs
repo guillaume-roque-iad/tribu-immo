@@ -54,8 +54,8 @@ test('Translated text coverage and comparison length',()=>{
  for(const p of ['mandataire-iad-ou-agent-immobilier','iad-vs-autres-reseaux-mandataires'])assert.ok(words(p)>=1200&&words(p)<=1500);
 });
 test('Alternative formats resolve and public guides have a local language version',()=>{
- for(const doc of JSON.parse(read('.well-known/ai-catalog.json')).documents){
-  assert.ok(read(doc.markdown.slice(base.length)).includes(doc.url));
+ for(const doc of JSON.parse(read('.well-known/ai-catalog.json')).entries){
+  assert.ok(read(doc.url.slice(base.length)).includes(doc.metadata.canonical));
  }
  for(const prefix of lang){
   for(const file of readdirSync(prefix||'.').filter(n=>n.endsWith('.html'))){

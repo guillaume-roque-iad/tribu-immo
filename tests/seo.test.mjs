@@ -233,12 +233,16 @@ test('Google Analytics stays off without consent, waits for idle and respects ca
       requestIdleCallback:fn=>queue.push(fn),alert(){},location:{reload(){}}
     };
     context.window=context;
-    runInNewContext(read('analytics.js'),context);
+    runInNewContext(read('consent.js'),context);
     if(choice==='cancel')context.tribuRetirerConsentement();
     if(choice==='optIn')clicks['bc-accepter']();
     assert.equal(loaded.length,0);
     queue.forEach(fn=>fn());
     if (loaded.length) {
+      assert.deepEqual(loaded,['/analytics.js']);
+      loaded=[];
+      runInNewContext(read('analytics.js'),context);
+      assert.equal(context.dataLayer.filter(call=>call[0]==='config' && call[2].send_page_view).length,1);
       const config=context.dataLayer.find(call=>call[0]==='config')[2];
       assert.equal(config.cookie_update,false);
       assert.equal(config.cookie_expires,390*86400);

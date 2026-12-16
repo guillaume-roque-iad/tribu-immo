@@ -43,8 +43,8 @@ function fingerprint(url) {
     if (source === '/redesign.css') {
       bytes = Buffer.from(bytes.toString().replace(/\/assets\/iad-icons\/[\w-]+\.svg/g, icon=>fingerprint(icon)));
     }
-    if (source === '/analytics.js') {
-      bytes = Buffer.from(bytes.toString().replace(/\/propertips(?:-media)?\.js(?:\?v=[\w-]+)?/g, url => fingerprint(url)));
+    if (source === '/consent.js') {
+      bytes = Buffer.from(bytes.toString().replace(/\/(?:analytics|propertips(?:-media)?)\.js(?:\?v=[\w-]+)?/g, url => fingerprint(url)));
     }
     const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
     const extension = extname(source);
@@ -192,7 +192,9 @@ for (const language of languages) {
         (_,file) => { styles.push(readFileSync(join(root,file+'.css'),'utf8')); return ''; });
       if (styles.length) html = html.replace('</head>', () => '<style data-home-forms>'+styles.join('\n')+'</style></head>');
     }
-    html=pictures(html);
+    html=pictures(html).replace(/src="\/analytics\.js(?:\?[^"]*)?"/g,'src="/consent.js"');
+    html=html.replace(/<img [^>]*src="\/assets\/optimized\/IAD_ICONS-09-v1\.png"[^>]*>/g,
+      img=>'<picture><source type="image/webp" srcset="/assets/optimized/IAD_ICONS-09-v1.webp">'+img+'</picture>');
     html = html.replace(/<(?:script|link|source|img|video)\b[^>]*>/gi, tag => {
       return tag.replace(/(\b(?:src|href|srcset|imagesrcset)=)(["'])([^"']+)\2/gi, (whole, attr, quote, value) => {
         const rewritten = attr.toLowerCase().endsWith('srcset=')

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {join} from 'node:path';
 const keys=/^(?:combien-gagne-mandataire-iad|dispositifs|couts-et-revenus|guillaume-roque|simulateur|parcours-reconversion|article-iad-safti|article-changer-reseau-rc-pro|article-parrainage|rejoindre-iad-france-international)\.html$/;
 export function exportGuides(root,pages){
- const documents=[];
+ const entries=[];
  for(const p of pages){
    if(p.excluded || !keys.test(p.name))continue;
    const body=p.html.match(/<main\b[^>]*>([\s\S]+?)<\/main>/i)?.[1];
@@ -18,8 +18,13 @@ export function exportGuides(root,pages){
    fs.writeFileSync(join(root,route),md+'\n\n['+p.canonical+']('+p.canonical+')\n');
    const tag='<link rel="alternate" type="text/markdown" href="'+p.canonical+'.md">';
    if(!p.html.includes(tag))fs.writeFileSync(p.file,p.html.replace('</head>',tag+'</head>'));
-   documents.push({url:p.canonical,markdown:p.canonical+'.md',inLanguage:p.lang});
+   entries.push({
+     identifier:'urn:air:tribu-immo.com:'+p.route.slice(1),
+     displayName:p.html.match(/<title>(.*?)<\/title>/i)[1].replace(/&amp;/g,'&'),
+     type:'text/markdown',url:p.canonical+'.md',
+     metadata:{canonical:p.canonical,inLanguage:p.lang}
+   });
  }
  const dir=join(root,'.well-known');fs.mkdirSync(dir,{recursive:true});
- fs.writeFileSync(join(dir,'ai-catalog.json'),JSON.stringify({name:'Tribu Immo',url:'https://tribu-immo.com/',documents},null,2));
+ fs.writeFileSync(join(dir,'ai-catalog.json'),JSON.stringify({specVersion:'1.0',host:{displayName:'Tribu Immo',documentationUrl:'https://tribu-immo.com/'},entries},null,2));
 }

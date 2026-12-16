@@ -1,14 +1,15 @@
+import {area,career} from './local-pages.mjs';
 import fs from 'node:fs';
 const root=new URL('../',import.meta.url);
 const languageLinks={fr:'Présentation du réseau',en:'Meet the team',es:'Presentación del equipo',it:'Presentazione del gruppo',de:'Team kennenlernen',pt:'Apresentação da equipa'};
-export function publishGuide(lang,slug,row,day,sources='',type='Article'){
+export function publishGuide(lang,slug,row,day,sources='',type='Article',customMain=''){
  const dir=lang==='fr'?'':lang+'/';
  const [title,description,h1,...content]=row;
  const prefix='/'+dir;
  const data={'@type':type,datePublished:day,dateModified:day};
  const byline='<a href="'+prefix+'guillaume-roque">Guillaume Roque</a> · <time itemprop="dateModified" datetime="'+day+'">'+new Intl.DateTimeFormat(lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(day))+'</time>';
  const sections=content.map((v,i)=>i%2===0?'<h2>'+v+'</h2>':'<p>'+v+'</p>').join('');
- const main='<div class="article-hero"><h1>'+h1+'</h1><div class="article-meta">'+byline+'</div></div><article class="article-body">'+sections+sources+'<p><a class="btn" href="'+prefix+'presentation-opportunites-affaires">'+languageLinks[lang]+'</a></p></article>';
+ const main=customMain||'<div class="article-hero"><h1>'+h1+'</h1><div class="article-meta">'+byline+'</div></div><article class="article-body">'+sections+sources+(slug==='iad-narbonne-aude'?'':'<p><a class="btn" href="'+prefix+'presentation-opportunites-affaires">'+languageLinks[lang]+'</a></p>')+'</article>';
  let html=fs.readFileSync(new URL(dir+'article-delai-revenus.html',root),'utf8')
   .replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/gi,'')
   .replace(/<meta (?:property="(?:og:|article:)|name="twitter:)[^>]*>/g,'')
@@ -117,10 +118,10 @@ export const localGuides=JSON.parse(fs.readFileSync(new URL('i18n/local-guides.j
 export function generateGuides(){
 for (const [lang,copy] of Object.entries(localGuides)){
   const map='<img class="local-plan" width="680" height="216" src="/assets/optimized/secteur-narbonne-'+lang+'-v1.svg" alt="Carcassonne, Lézignan-Corbières, Narbonne, Béziers, Montpellier" loading="lazy" decoding="async"><p><a href="https://maps.app.goo.gl/7YMDYy23162RHRKC7">'+copy.map+'</a></p>';
-  publishGuide(lang,'iad-narbonne-aude',copy.area,'2026-12-13',map,'WebPage');
+  publishGuide(lang,'iad-narbonne-aude',copy.area.slice(0,3),'2026-12-13',area(copy.area,lang,map),'WebPage');
   publishGuide(lang,'iad-vs-autres-reseaux-mandataires',copy.networks,'2026-12-13',evidence(lang,['iad','safti']));
 }
-for(const [lang,row] of Object.entries(courses))publishGuide(lang,'parcours-reconversion',row,'2026-12-13','','WebPage');
+for(const [lang,row] of Object.entries(courses))publishGuide(lang,'parcours-reconversion',row,'2026-12-13','','WebPage',career(row,lang));
 for(const [slug,translations] of Object.entries(articles)){
  for(const [lang,row] of Object.entries(translations)){
    const body=lang==='fr'

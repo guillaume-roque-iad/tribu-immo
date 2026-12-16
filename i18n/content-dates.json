@@ -537,7 +537,7 @@
     ]
   },
   "de/guillaume-roque.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "de/guillaume-roque.html",
@@ -560,13 +560,13 @@
           "area",
           0
         ],
-        "sha256": "47d1a513f39f607aa577cce14063ae30bc9ddee7263d1673ccab359a0e623852",
-        "day": "2026-12-13"
+        "sha256": "e5868ddd180257fc0ebd025223104357fe4c2e50c450ed9797ad42fc778d4d2e",
+        "day": "2026-12-16"
       }
     ]
   },
   "de/iad-narbonne-aude.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/local-guides.json",
@@ -574,8 +574,8 @@
           "de",
           "area"
         ],
-        "sha256": "68b29c9d37f7756c8f20f86ab23e43f9069806e03a03fa0a9ad93d8266d64d9c",
-        "day": "2026-12-13"
+        "sha256": "4f10f2b1033fcd64f8fb43cbf5fcf532940b8e9efad75d83b1af9e3c7fcc7bbc",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -631,7 +631,7 @@
     ]
   },
   "de/mandataire-iad-ou-agent-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "de/mandataire-iad-ou-agent-immobilier.html",
@@ -643,8 +643,8 @@
         "keys": [
           "de"
         ],
-        "sha256": "7a173f3c25812fdd8e66689682cb1da670946635508fa6075a0b3f040ddf0f4f",
-        "day": "2026-12-13"
+        "sha256": "73164b419d436ac60735df33684187badbec07d0d13be19feeb0f0b80cccbd68",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -677,15 +677,15 @@
     ]
   },
   "de/parcours-reconversion.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/reconversion.json",
         "keys": [
           "de"
         ],
-        "sha256": "4c24234cc66b51be9fc0be9ace2a65201faa398f6b2055d61da595e9661fd6f1",
-        "day": "2026-12-13"
+        "sha256": "0f3731fd062030eb8717f7d50b4b965fb7b23f4189abc0c56043110184be59dd",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -719,7 +719,7 @@
     ]
   },
   "de/ressources.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "de/ressources.html",
@@ -753,8 +753,8 @@
           "area",
           0
         ],
-        "sha256": "47d1a513f39f607aa577cce14063ae30bc9ddee7263d1673ccab359a0e623852",
-        "day": "2026-12-13"
+        "sha256": "e5868ddd180257fc0ebd025223104357fe4c2e50c450ed9797ad42fc778d4d2e",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -1122,7 +1122,7 @@
     ]
   },
   "en/guillaume-roque.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "en/guillaume-roque.html",
@@ -1145,8 +1145,8 @@
           "area",
           0
         ],
-        "sha256": "7c9171c3363028700f7d8428946731c93cf33d45f05a51cec202096d979e0005",
-        "day": "2026-12-13"
+        "sha256": "c350c33cfdcfbd47eb150f67945b38eaa00912494f4072b4411a38cd5b19260a",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1159,7 +1159,7 @@
           "en",
           "area"
         ],
-        "sha256": "a1135e8334a35795fc2c10a5932311d590338d51ee576cc24988aec87bab905c",
+        "sha256": "3a580a94c9e87cf6803b8f10ea0323cdd48f32ceebf8abeb14045b4d6c8fad2b",
         "day": "2026-12-16"
       },
       {
@@ -1216,7 +1216,7 @@
     ]
   },
   "en/mandataire-iad-ou-agent-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "en/mandataire-iad-ou-agent-immobilier.html",
@@ -1228,8 +1228,8 @@
         "keys": [
           "en"
         ],
-        "sha256": "18ad0c5b9a2847e4f87cc7d07407eb6777eae8cc286241f82f7fb928b1ad8d66",
-        "day": "2026-12-13"
+        "sha256": "29af57d7d3eddbfcbfd3a114e9e9e037ed017b18735a3828d083167733da3353",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -1262,15 +1262,15 @@
     ]
   },
   "en/parcours-reconversion.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/reconversion.json",
         "keys": [
           "en"
         ],
-        "sha256": "2393db50341c7c8d574153dd8b5dcbb66dacaa7fd33566bf8d1db62fd21bff3a",
-        "day": "2026-12-13"
+        "sha256": "61a40b5a76af8f41149aa777b0b592f6a3c7f9390537d421bbb07643f16fd51b",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1304,7 +1304,7 @@
     ]
   },
   "en/ressources.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "en/ressources.html",
@@ -1338,8 +1338,8 @@
           "area",
           0
         ],
-        "sha256": "7c9171c3363028700f7d8428946731c93cf33d45f05a51cec202096d979e0005",
-        "day": "2026-12-13"
+        "sha256": "c350c33cfdcfbd47eb150f67945b38eaa00912494f4072b4411a38cd5b19260a",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -1671,7 +1671,7 @@
     ]
   },
   "es/guillaume-roque.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "es/guillaume-roque.html",
@@ -1694,13 +1694,13 @@
           "area",
           0
         ],
-        "sha256": "2fe96a8bcb76b3ef0b7e11483d946f100533c8015cfd5d393ee1715e39ab00b1",
-        "day": "2026-12-13"
+        "sha256": "583dd518cbe4e76c758f7afc3919a2f87aecd414cb801bb5eca9b8495b033b7b",
+        "day": "2026-12-16"
       }
     ]
   },
   "es/iad-narbonne-aude.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/local-guides.json",
@@ -1708,8 +1708,8 @@
           "es",
           "area"
         ],
-        "sha256": "ce2b3855b8e65f84131ce2b10b0cdce805a6406859324c40575e477e086f9de6",
-        "day": "2026-12-13"
+        "sha256": "83de963cd44a677210cd6aa640550c3a83beed3f9546f8d851f98bff80d74c45",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -1811,15 +1811,15 @@
     ]
   },
   "es/parcours-reconversion.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/reconversion.json",
         "keys": [
           "es"
         ],
-        "sha256": "04d19189f03861693a7271d206d6b246daf4b128149bffacf4f6824b58cc7282",
-        "day": "2026-12-13"
+        "sha256": "91a9a649ffcbdd0008569de1c52abbc3c5275efa10b83eb9a49dd756ec4c963f",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -1853,7 +1853,7 @@
     ]
   },
   "es/ressources.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "es/ressources.html",
@@ -1887,8 +1887,8 @@
           "area",
           0
         ],
-        "sha256": "2fe96a8bcb76b3ef0b7e11483d946f100533c8015cfd5d393ee1715e39ab00b1",
-        "day": "2026-12-13"
+        "sha256": "583dd518cbe4e76c758f7afc3919a2f87aecd414cb801bb5eca9b8495b033b7b",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -2292,7 +2292,7 @@
     ]
   },
   "it/guillaume-roque.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "it/guillaume-roque.html",
@@ -2315,13 +2315,13 @@
           "area",
           0
         ],
-        "sha256": "892ec49b14d22fb7e9b09d9058a765f0d71f7667a105809823364c7fc6b2d939",
-        "day": "2026-12-13"
+        "sha256": "b779eacfb0584a046b28a858bee8f8bfdd5a6ef81702ed3b6e8c1a225482ad0a",
+        "day": "2026-12-16"
       }
     ]
   },
   "it/iad-narbonne-aude.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/local-guides.json",
@@ -2329,8 +2329,8 @@
           "it",
           "area"
         ],
-        "sha256": "b11cb52915c21210d567237f8b2db0de808e086b6ae83b49cc7d4888790714d6",
-        "day": "2026-12-13"
+        "sha256": "ad8e22cb560c51f8ad2b39e9ba5584f1bf594d96f2b698a99c2815f70e98d8b0",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -2432,15 +2432,15 @@
     ]
   },
   "it/parcours-reconversion.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/reconversion.json",
         "keys": [
           "it"
         ],
-        "sha256": "2b68bd94362860f0c24181719cbc8b16a0ce1c6690ee4e5513dc26eb947cf5dc",
-        "day": "2026-12-13"
+        "sha256": "1f09cc2c7a98d8c507a28622b78924360719553bb21267b82f47202ed635192d",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -2474,7 +2474,7 @@
     ]
   },
   "it/ressources.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "it/ressources.html",
@@ -2508,8 +2508,8 @@
           "area",
           0
         ],
-        "sha256": "892ec49b14d22fb7e9b09d9058a765f0d71f7667a105809823364c7fc6b2d939",
-        "day": "2026-12-13"
+        "sha256": "b779eacfb0584a046b28a858bee8f8bfdd5a6ef81702ed3b6e8c1a225482ad0a",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -2929,7 +2929,7 @@
     ]
   },
   "pt/guillaume-roque.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "pt/guillaume-roque.html",
@@ -2952,13 +2952,13 @@
           "area",
           0
         ],
-        "sha256": "b788c21688f2912cd22b53a5e5d16dd0b8242947b6ead6280b1a787e2bf8fb9c",
-        "day": "2026-12-13"
+        "sha256": "bd1b7faee471c655115e0966a17441442a3a6f5e55407e0cc95575590e0aa4a5",
+        "day": "2026-12-16"
       }
     ]
   },
   "pt/iad-narbonne-aude.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/local-guides.json",
@@ -2966,8 +2966,8 @@
           "pt",
           "area"
         ],
-        "sha256": "d12ac65b638893de87fe9dcb34bd4d23b3eae055fa1202c1f453c4cc08309188",
-        "day": "2026-12-13"
+        "sha256": "6b2bd965f9aa63b0e96bec0081723702aee8e80ebe15da65c5a9472e661709c0",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",
@@ -3069,15 +3069,15 @@
     ]
   },
   "pt/parcours-reconversion.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "i18n/reconversion.json",
         "keys": [
           "pt"
         ],
-        "sha256": "bf7e0e91e8b07ba3af3e83eec1228be2be9c0cd88563cb4dc5370635a2f2a702",
-        "day": "2026-12-13"
+        "sha256": "6b9d09209bc2d76f93bc2c19e8205f2f510d40bc9df0fef455084fc2cea9d1c9",
+        "day": "2026-12-16"
       }
     ]
   },
@@ -3111,7 +3111,7 @@
     ]
   },
   "pt/ressources.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-16",
     "sources": [
       {
         "file": "pt/ressources.html",
@@ -3145,8 +3145,8 @@
           "area",
           0
         ],
-        "sha256": "b788c21688f2912cd22b53a5e5d16dd0b8242947b6ead6280b1a787e2bf8fb9c",
-        "day": "2026-12-13"
+        "sha256": "bd1b7faee471c655115e0966a17441442a3a6f5e55407e0cc95575590e0aa4a5",
+        "day": "2026-12-16"
       },
       {
         "file": "i18n/local-guides.json",

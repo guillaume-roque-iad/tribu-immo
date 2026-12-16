@@ -1,3 +1,4 @@
+import {comparison} from './local-pages.mjs';
 import fs from 'node:fs';
 import {supplement,articles,evidence,info,localGuides} from './guides.mjs';
 import {entities} from './entities.mjs';
@@ -72,9 +73,17 @@ export function edit(html,lang,file){
    if(slug.startsWith('article-indicateurs-'))insert('</main>',p(b.delay[7]));
    if(slug.startsWith('article-integration-'))insert('</main>',p(b.delay[8]));
    if(slug==='mandataire-iad-ou-agent-immobilier'){
-     const a=comparisons[lang];
-     html=html.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+copy.desc+'">');
-     const body=h(a[0])+p(a[1])+h(a[2])+table(a[3],a.slice(4,8).map(x=>x.split('|')))+part(copy.method,[0,2,4,6])+part(a.slice(8),[0,2,4])+networkLink+evidence(lang,['iad','hoguet','habil','service']);
+     const a=comparisons[lang], full=['en','de'].includes(lang);
+     if(full)html=html.replace(/<title>.*?<\/title>/,'<title>'+a[0]+' | Tribu Immo</title>').replace(/<h1>.*?<\/h1>/,'<h1>'+a[0]+'</h1>').replace('>Empfang<','>Startseite<').replace('Durch <a','Von <a').replace('Lesen: 7 Minuten','Lesezeit 7 Minuten');
+     html=html.replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+(full?a[1]:copy.desc)+'">');
+     if(full)html=html.replace(/<main\b[\s\S]*?<\/main>/,main=>main
+       .replace('Unabhängiger Immobilienberater iad','Selbstständiger iad-Berater')
+       .replace('Wie viel verdient ein Immobilienmakler iad?', 'Wie viel verdient ein iad-Berater?')
+       .replace('Independent Real Estate Advisor iad · manager','Independent iad agent and team manager')
+       .replace('iad Agent or Real Estate Agent: Differences',a[0])
+       .replace('Real estate agent: status and approaches','Becoming an iad agent in France')
+       .replace('How much does an iad real estate agent earn?', 'How much does an iad agent earn?'));
+     const body=full ? comparison(a,prefix,table)+evidence(lang,['iad','hoguet','habil','service']) : h(a[0])+p(a[1])+h(a[2])+table(a[3],a.slice(4,8).map(x=>x.split('|')))+part(copy.method,[0,2,4,6])+part(a.slice(8),[0,2,4])+networkLink+evidence(lang,['iad','hoguet','habil','service']);
      html=html.replace(/(<article class="article-body">)[\s\S]*?<\/article>/,(_,open)=>open+body+'</article>');
    }
  }
