@@ -34,6 +34,10 @@ export function pictures(html){
    const avif=srcset(attr(tag,'srcset')||source);
    if(!avif)return tag;
    const sizes=attr(tag,'sizes');
-   return '<picture style="display:contents"><source type="image/avif" srcset="'+avif+'"'+(sizes?' sizes="'+sizes+'"':'')+'>'+tag+'</picture>';
+   // Keep the manager portrait as a single grid item: Chromium can otherwise
+   // lay out the flattened <source> as an extra, empty grid item.
+   const isManagerPortrait=(attr(tag,'class')||'').split(/\s+/).includes('manager-photo');
+   const display=isManagerPortrait?'block':'contents';
+   return '<picture style="display:'+display+'"><source type="image/avif" srcset="'+avif+'"'+(sizes?' sizes="'+sizes+'"':'')+'>'+tag+'</picture>';
  });
 }
