@@ -42,6 +42,10 @@ for l in LANGS:
    title.text=title.text.replace('\\','').replace('IAD的','iad |')
    if 'title' not in override and len(title.text)>65:
     title.text=re.sub(r'\s*[|—–]\s*(La )?Tribu Immo.*$','',title.text)
+  if l=='es' and p.name=='article-idees-recues.html':
+   heading=d.find('.//h1')
+   if heading is not None and heading.text:
+    heading.text=re.sub(r'^(?:Encargado de la vivienda|asesor iad):','Asesor iad:',heading.text,flags=re.I)
   if override.get('description'):meta(d,'description',override['description'])
   description=d.xpath('//meta[@name="description"]/@content')
   if not description or not description[0].strip():

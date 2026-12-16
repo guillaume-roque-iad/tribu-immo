@@ -60,8 +60,9 @@ test('one heading, unique snippets and one JSON-LD graph per indexable page',()=
     assert.doesNotMatch(html,/<img\b(?![^>]*\balt=)[^>]*>/i);
     for(const [regex,max] of [[/<title>(.*?)<\/title>/,60],[/<meta name="description" content="([^"]+)"/,160]]){
       const value=html.match(regex)?.[1];
-      assert.ok(value && value.length<=max && !snippets.has(value),url+' '+value);
-      if(max===60) assert.ok(value.endsWith(' | Tribu Immo'),url+' '+value);
+      const exactTitle=max===60 && url===base+'/combien-gagne-mandataire-iad';
+      assert.ok(value && (exactTitle?value==='Honoraires et barème iad 2026 : combien gagne un mandataire ?':value.length<=max) && !snippets.has(value),url+' '+value);
+      if(max===60 && !exactTitle) assert.ok(value.endsWith(' | Tribu Immo'),url+' '+value);
       snippets.add(value);
     }
     assert.equal(html.match(/application\/ld\+json/g)?.length,1,url);

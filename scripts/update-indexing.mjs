@@ -1,7 +1,7 @@
 import { exportGuides } from './markdown.mjs';
 // French public pages are indexable; translations require explicit approval.
 // Run after translation generation and on every production build.
-import { releaseDate } from './editorial.mjs';
+import { contentDate, writeDateSnapshot } from './content-dates.mjs';
 import { makeCover } from './share-cards.mjs';
 import { parseNodes, linkGraph } from './structured-data.mjs';
 import fs from 'node:fs';
@@ -26,39 +26,41 @@ const xml = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').re
 const pages = [];
 let unblocked = 0;
 
-// Only editorial dates qualify. SEO markup, builds and HTML hashes do not.
-function editorialDate(html) {
-  const dates = new Set();
-  const accept = value => {
-    if (typeof value !== 'string') return;
-    const day = value.match(/^\d{4}-\d{2}-\d{2}(?=$|T)/)?.[0];
-    if (day && !Number.isNaN(Date.parse(day)) && new Date(day).toISOString().slice(0, 10) === day) dates.add(day);
-  };
-  const visit = value => {
-    if (Array.isArray(value)) value.forEach(visit);
-    else if (value && typeof value === 'object') {
-      if (value.dateModified) accept(value.dateModified);
-      Object.values(value).forEach(visit);
-    }
-  };
-  for (const match of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
-    try { visit(JSON.parse(match[1])); } catch { /* Invalid JSON-LD supplies no editorial date. */ }
+// Keep one visible revision date per page, including previously generated guides.
+const updateLabel = {fr:'Mis à jour le',en:'Updated',es:'Actualizado el',it:'Aggiornato il',de:'Aktualisiert am',pt:'Atualizado em'};
+const updateWords = '(?:Mise à jour|Mis à jour(?: le)?|Updated|Actualización|Actualizado(?: el)?|Aggiornato(?: il)?|Update|Aktualisiert(?: am)?|Atualizado(?: em)?)';
+function setRevision(html, lang, day) {
+  const date = day && new Intl.DateTimeFormat({fr:'fr-FR',en:'en-GB',es:'es-ES',it:'it-IT',de:'de-DE',pt:'pt-PT'}[lang],{dateStyle:'long',timeZone:'UTC'}).format(new Date(day));
+  const value = day ? updateLabel[lang]+' <time itemprop="dateModified" datetime="'+day+'">'+date+'</time>' : '';
+  let placed = false;
+  const marker='__TRIBU_EDITORIAL_REVISION__';
+  // Event verification notices are independent evidence. Keep their wording,
+  // attributes and date; reuse as a visible revision only when the dates agree.
+  const notices=[];
+  html=html.replace(/<p class="notice">[^<]*<time\b[^>]*itemprop="dateModified"[^>]*>[^<]*<\/time>[^<]*<\/p>/gi,notice=>{
+    const time=notice.match(/<time\b[^>]*>/i)[0];
+    const same=day && attr(time,'datetime')===day;
+    if(same)placed=true;
+    else notice=notice.replace(/\s+itemprop="dateModified"/i,'');
+    return '__TRIBU_VERIFIED_NOTICE_'+(notices.push(notice)-1)+'__';
+  });
+
+  html=html.replace(/<meta\b[^>]*>/gi,t=>attr(t,'property')==='article:modified_time'?'':t);
+  // Mark old spans, inline bylines, and existing <time> nodes first; then
+  // replace precisely one marker. This also handles already-finalized HTML.
+  html=html.replace(new RegExp('(<span[^>]*>)\\s*'+updateWords+'\\s*:?\\s*[^<]*?20\\d{2}\\s*</span>','gi'),(_,open)=>open+marker+'</span>');
+  html=html.replace(/(<(?:div|p)\b[^>]*class="(?:article-meta|cover-tag)"[^>]*>)([\s\S]*?)(<\/(?:div|p)>)/gi,(_,open,body,close)=>{
+    body=body.replace(new RegExp(updateWords+'\\s*:?\\s*[^<]*?20\\d{2}','gi'),marker);
+    return open+body+close;
+  });
+  html=html.replace(new RegExp('(?:'+updateWords+'\\s*:?\\s*)?<time\\b[^>]*itemprop="dateModified"[^>]*>[^<]*</time>','gi'),marker);
+  html=html.replaceAll(marker,()=>{if(placed||!value)return '';placed=true;return value;});
+  html=html.replace(/__TRIBU_VERIFIED_NOTICE_(\d+)__/g,(_,n)=>notices[Number(n)]);
+  if(day){
+    html=html.replace('</head>','<meta property="article:modified_time" content="'+day+'"></head>');
+    if(!placed)html=html.replace('</main>','<p class="wrap source-note" style="padding-block:1rem">'+value+'</p></main>');
   }
-  if (!dates.size) {
-    for (const match of html.matchAll(/<meta\b[^>]*>/gi)) {
-      if (attr(match[0], 'property') === 'article:modified_time') accept(attr(match[0], 'content'));
-    }
-    for (const match of html.matchAll(/<time\b[^>]*>/gi)) {
-      if (attr(match[0], 'itemprop') === 'dateModified') accept(attr(match[0], 'datetime'));
-    }
-  }
-  if (!dates.size) {
-    const text = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
-    const months = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-    const match = text.match(/(?:Mis à jour(?: le)?|Mise à jour)\s*:?\s*(\d{1,2})\s+(\S+)\s+(\d{4})/i);
-    if (match && months.includes(match[2].toLowerCase())) accept(`${match[3]}-${String(months.indexOf(match[2].toLowerCase()) + 1).padStart(2, '0')}-${match[1].padStart(2, '0')}`);
-  }
-  return dates.size === 1 ? [...dates][0] : undefined;
+  return html;
 }
 
 for (const lang of languages) {
@@ -104,23 +106,13 @@ for (const p of pages) {
   if (!technical.has(p.name) && p.canonical === base + p.route) {
     const label = p.html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
     if (label) p.cover = renderCover(label.replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"'),parseNodes(p.html).some(n=>n['@type']==='Article')||p.name==='article-choisir-accompagnement-immobilier.html');
-    p.modified=releaseDate(p.name.slice(0,-5),p.lang,editorialDate(p.html));
-    p.html=p.html.replace(/<meta property="article:modified_time"[^>]*>/gi,'')
-      .replace(/<span>\s*Mise à jour\s*:?\s*13 décembre 2026\s*<\/span>/gi,'')
-      .replace(/(?:Updated|Actualizado(?: el)?|Aggiornato(?: il)?|Atualizado(?: em)?|Aktualisiert(?: am)?)\s*<time itemprop="dateModified"[^>]*>[^<]*<\/time>/gi,'')
-      .replace(/[·•]\s*<\/div>/g,'</div>');
-    if(p.modified){
-      const label=new Intl.DateTimeFormat(p.lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(p.modified));
-      const text={fr:'Mis à jour le',en:'Updated',es:'Actualizado el',it:'Aggiornato il',de:'Aktualisiert am',pt:'Atualizado em'}[p.lang];
-      const time='<time itemprop="dateModified" datetime="'+p.modified+'">'+label+'</time>';
-      p.html=p.html.replace('</head>','<meta property="article:modified_time" content="'+p.modified+'"></head>');
-      if(!p.html.includes('itemprop="dateModified"') && !p.html.includes(label+'</time>') && !p.html.includes(text+' '+label)){
-        p.html=p.html.replace('</main>','<p class="wrap source-note" style="padding-block:1rem">'+text+' '+time+'</p></main>');
-      }
-    }
+    p.modified=contentDate(p.name,p.lang);
+    p.html=setRevision(p.html,p.lang,p.modified);
     p.html = linkGraph(p, profile, organization);
   }
 }
+
+writeDateSnapshot();
 
 const indexableCanonicalUrls = new Set(pages.filter(p => !p.excluded).map(p => p.canonical));
 

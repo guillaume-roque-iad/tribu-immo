@@ -111,5 +111,21 @@
   "pt/index.html": {
     "title": "Seja consultor imobiliário iad | Tribu Immo",
     "description": "Começa na mediação imobiliária ou muda de rede. Conhece a iad e o acompanhamento de Guillaume Roque na equipa La Tribu Immo."
+  },
+  "combien-gagne-mandataire-iad.html": {
+    "title": "Honoraires et barème iad 2026 : combien gagne un mandataire ?",
+    "production": true
+  },
+  "es/article-changer-reseau-mandats-commissions.html": {
+    "title": "Mandatos y comisiones al cambiar de red | Tribu Immo",
+    "production": true
+  },
+  "de/statut-demarches-mandataire-immobilier.html": {
+    "title": "iad-Berater: Status und Schritte 2026 | Tribu Immo",
+    "production": true
+  },
+  "es/statut-demarches-mandataire-immobilier.html": {
+    "title": "Asesor iad: estatuto y trámites 2026 | Tribu Immo",
+    "production": true
   }
 }

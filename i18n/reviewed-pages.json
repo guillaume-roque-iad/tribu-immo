@@ -14,12 +14,6 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html",
-    "article-iad-safti.html",
-    "article-changer-reseau-rc-pro.html",
-    "article-iad-mlm.html",
-    "article-rejoindre-iad-etranger.html",
-    "iad-narbonne-aude.html",
     "iad-vs-autres-reseaux-mandataires.html"
   ],
   "es": [
@@ -37,12 +31,6 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html",
-    "article-iad-safti.html",
-    "article-changer-reseau-rc-pro.html",
-    "article-iad-mlm.html",
-    "article-rejoindre-iad-etranger.html",
-    "iad-narbonne-aude.html",
     "iad-vs-autres-reseaux-mandataires.html"
   ],
   "de": [
@@ -59,14 +47,7 @@
     "combien-gagne-mandataire-iad.html",
     "dispositifs.html",
     "guillaume-roque.html",
-    "index.html",
-    "parcours-reconversion.html",
-    "article-iad-safti.html",
-    "article-changer-reseau-rc-pro.html",
-    "article-iad-mlm.html",
-    "article-rejoindre-iad-etranger.html",
-    "iad-narbonne-aude.html",
-    "iad-vs-autres-reseaux-mandataires.html"
+    "index.html"
   ],
   "it": [
     "article-changer-reseau-mandats-commissions.html",
@@ -83,12 +64,6 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html",
-    "article-iad-safti.html",
-    "article-changer-reseau-rc-pro.html",
-    "article-iad-mlm.html",
-    "article-rejoindre-iad-etranger.html",
-    "iad-narbonne-aude.html",
     "iad-vs-autres-reseaux-mandataires.html"
   ],
   "pt": [
@@ -106,12 +81,6 @@
     "dispositifs.html",
     "guillaume-roque.html",
     "index.html",
-    "parcours-reconversion.html",
-    "article-iad-safti.html",
-    "article-changer-reseau-rc-pro.html",
-    "article-iad-mlm.html",
-    "article-rejoindre-iad-etranger.html",
-    "iad-narbonne-aude.html",
     "iad-vs-autres-reseaux-mandataires.html"
   ]
 }

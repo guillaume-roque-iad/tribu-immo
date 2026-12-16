@@ -69,7 +69,7 @@ test('Alternative formats resolve and public guides have a local language versio
   assert.match(read(prefix+'index.html'),/type="image\/avif"/);
   for(const key of Object.keys(JSON.parse(read('i18n/guides-2026-12.json')))){
    const html=read(prefix+key+'.html');
-   assert.equal((html.match(/<link rel="alternate" hreflang=/g)||[]).length,7);
+   assert.equal((html.match(/<link rel="alternate" hreflang=/g)||[]).length,prefix?0:2);
    assert.ok(read(prefix+'ressources.html').includes('href="/'+prefix+key+'"'));
   }
  }

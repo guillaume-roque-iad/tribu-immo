@@ -28,21 +28,6 @@ const intro={
  de:'In Frankreich kann Starter+ den Paketpreis senken. Production+ gilt für bestimmte eigene Verkäufe. Booster+ betrifft einzelne Teamprovisionen. Prüfen Sie vor der Planung die Laufzeit, die Ausschlüsse und die Kosten jedes Programms. Ein Rabatt senkt lediglich die Ausgaben und garantiert kein Einkommen.',
  pt:'Em França, o Starter+ pode reduzir o custo do pacote. O Production+ aplica-se a vendas pessoais elegíveis e o Booster+ a certas comissões de equipa. Antes de preparar o orçamento, confirme os prazos, exclusões e custos de cada programa. Não há garantia de rendimentos.'
 };
-const current=new Set(['article-indicateurs-suivi-activite-conseiller-immobilier','article-integration-nouveau-reseau-immobilier-30-jours','article-delai-revenus','guillaume-roque','combien-gagne-mandataire-iad','dispositifs','parcours-reconversion','iad-narbonne-aude','mandataire-iad-ou-agent-immobilier','iad-vs-autres-reseaux-mandataires','couts-et-revenus','simulateur','ressources','presentation-opportunites-affaires','index','article-choisir-accompagnement-immobilier',...Object.keys(articles)]);
-// Dated editorial release. A rebuild alone never advances this value.
-export function releaseDate(slug,lang,source){
- if(source && source>'2026-12-13')return source;
- if(current.has(slug) && !(lang==='fr' && (slug.startsWith('article-indicateurs')||slug.startsWith('article-integration'))))return '2026-12-13';
- // 82b5c53 added the two sourced dossiers and the cash-flow stress test.
- // 685caca replaced the prior team-rate language with checked Booster+ conditions.
- if(lang==='fr' && ['article-quitter-salariat','article-reconversion-45-ans','preparer-mon-projet','statut-demarches-mandataire-immobilier'].includes(slug))return '2026-12-13';
- if(source!=='2026-12-13')return source;
- // Compared with the published text at 1a349c6. Only substantive changes count.
- if(lang==='fr' && ['article-changer-reseau-mandats-commissions','article-double-activite-immobilier-organiser-semaine','article-parrainage','changer-reseau-immobilier','decouvrir-iad','devenir-conseiller-immobilier-iad','parcours-equipe'].includes(slug))return source;
- if(lang==='fr' && slug==='rejoindre-iad-france-international')return '2026-08-14';
- // A historical batch stamp is insufficient to establish a revision.
- return undefined;
-}
 export function edit(html,lang,file){
  const slug=file.slice(0,-5),prefix=lang==='fr'?'/':'/'+lang+'/';
  const insert=(where,extra)=>{html=html.replace(where,match=>extra+match);};

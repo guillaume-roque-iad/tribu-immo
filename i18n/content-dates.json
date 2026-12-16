@@ -1,0 +1,3427 @@
+{
+  "article-changer-reseau-mandats-commissions.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "article-changer-reseau-mandats-commissions.html",
+        "sha256": "dfa308d296456424f0035dd4174f988d6126f83ff2c2a97c21684f7a919a4c48",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-changer-reseau-rc-pro.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "fr"
+        ],
+        "sha256": "4e26448e0bef4eed13e19cb5d5a7f6dcdf4c77def7157bba0e308099adab545d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-choisir-accompagnement-immobilier.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "article-choisir-accompagnement-immobilier.html",
+        "sha256": "65a2d7ca6281ccdbf476b0d6cfbc7898aa04d3f892c41d60123260eee407c876",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "article-conseiller-immobilier-sans-diplome.html": {
+    "day": "2026-09-21",
+    "sources": [
+      {
+        "file": "article-conseiller-immobilier-sans-diplome.html",
+        "sha256": "554bda302194497d5ef5e15b50ac448adf1c4e39f72231595a5f2d3bd0724264",
+        "day": "2026-09-21"
+      }
+    ]
+  },
+  "article-delai-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "article-delai-revenus.html",
+        "sha256": "e29e4e77eec7eede414331a3a80b69ed84dbbd85686351a4df87a0f6976bfd9c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-double-activite-immobilier-organiser-semaine.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "article-double-activite-immobilier-organiser-semaine.html",
+        "sha256": "dac4ebd92725fc6fce163bdf17e8c0bdfa277ed8fa3d77bc4b9b6c9da03cf4e2",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-iad-mlm.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "fr"
+        ],
+        "sha256": "96dd0168137bdf83349a84ecdeffe05f52e109ae2f542494c9ab62f72f17ce9e",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-iad-safti.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "fr"
+        ],
+        "sha256": "357767d3fdb897779da7305db28c7bd02eb2f4055c8be218261cd52d509b8a9d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-idees-recues.html": {
+    "day": "2026-08-15",
+    "sources": [
+      {
+        "file": "article-idees-recues.html",
+        "sha256": "fc9f13c30c233ec24b5c9cef8915dab9b6fc1dccd37a041db23fe8ea3a62cf2d",
+        "day": "2026-08-15"
+      }
+    ]
+  },
+  "article-indicateurs-suivi-activite-conseiller-immobilier.html": {
+    "day": "2026-11-08",
+    "sources": [
+      {
+        "file": "article-indicateurs-suivi-activite-conseiller-immobilier.html",
+        "sha256": "ed52e51d456e61dbac0a4bd339acb751d3c8afee52aea6ae7dfd22b451c1dbb0",
+        "day": "2026-11-08"
+      }
+    ]
+  },
+  "article-integration-nouveau-reseau-immobilier-30-jours.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "article-integration-nouveau-reseau-immobilier-30-jours.html",
+        "sha256": "6594b69126b85126a0ac2b7cfc73cd0dbd9747e5812e49e431b52a9266839e90",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "article-lire-bareme-honoraires-reseau-immobilier.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "article-lire-bareme-honoraires-reseau-immobilier.html",
+        "sha256": "d589fc8e73ecf6abfd3005edcf8521cf0336fecf9bcf6a6085a9eaaa23b13951",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "article-organiser-formation-conseiller-immobilier-independant.html": {
+    "day": "2026-11-23",
+    "sources": [
+      {
+        "file": "article-organiser-formation-conseiller-immobilier-independant.html",
+        "sha256": "f1317986d692cbafe735bc814e42377314e9b8c507e620eca98b1a19429cce83",
+        "day": "2026-11-23"
+      }
+    ]
+  },
+  "article-parrainage.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "article-parrainage.html",
+        "sha256": "2cea07b77c57e5992407679fac5ac4a94cbfa8179a93e43a1750ad0f3dfaee28",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-quitter-salariat.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "article-quitter-salariat.html",
+        "sha256": "b267000267f5ba67b2d9c20c52df56c19dde25c6892f104877d74aeba638acc8",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-reconversion-45-ans.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "article-reconversion-45-ans.html",
+        "sha256": "1b3f749787452445403cb34754322c912dd6465f513ed6e058c0f0c5c0872e9d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-rejoindre-iad-etranger.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "fr"
+        ],
+        "sha256": "ccf3300a8629cd3d0747fa775895fa6a5a265f219f6014d1688e7d836f512f0a",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "article-suivi-vendeur-sans-visite.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "article-suivi-vendeur-sans-visite.html",
+        "sha256": "30804e8fbc4198a7fdb2108ef4796f9320aefd80922f6ba6ebf2c852274775d1",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "article-teletravail-immo.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "article-teletravail-immo.html",
+        "sha256": "7e53b4443dbabfc48940774d879fd8e6d6f2913bc28a496bd735f88a0d9d209d",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "changer-reseau-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "changer-reseau-immobilier.html",
+        "sha256": "4777886890e72d91930316111cca4fe183aeed30a69fad262cd0033cfd146caf",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "combien-gagne-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "combien-gagne-mandataire-iad.html",
+        "sha256": "21a6cc066a4246f46b8dd466f862869f814aa0064833c758d0e583e985cd740a",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ if\\(fr && slug==='combien-gagne-mandataire-iad'\\)[^\\n]*",
+        "sha256": "719c1cee34aa5a5725d9f28adfa0f6a7b99a795782fda878679e5fa8f1aeef21",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "couts-et-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "couts-et-revenus.html",
+        "sha256": "5b1722e43c0802f4cd8a0a34113894a5d75256a3dfd73082c21197c8aeef156d",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ if\\(slug==='couts-et-revenus'\\)[^\\n]*",
+        "sha256": "0909770fa5b3717f06da7a357e2a7557d94d4a7ece80802e860e358c510a38b7",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-changer-reseau-mandats-commissions.html": {
+    "day": "2026-09-28",
+    "sources": [
+      {
+        "file": "de/article-changer-reseau-mandats-commissions.html",
+        "sha256": "1fa4f0e573073631ad831bcb226e8ec61c95c55cf88d253f0e1d33dc224d4684",
+        "day": "2026-09-28"
+      }
+    ]
+  },
+  "de/article-changer-reseau-rc-pro.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "de"
+        ],
+        "sha256": "92454fc3d1181a353a6b7a1fbd3add0c3cb6f7b33b04a5e11a919bcb2cd36338",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-choisir-accompagnement-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/article-choisir-accompagnement-immobilier.html",
+        "sha256": "36c3e1c982cca8bcf6ba931d3aeec86cc6efab346dad77febee0ccd75ee8b364",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-conseiller-immobilier-sans-diplome.html": {
+    "day": "2026-09-21",
+    "sources": [
+      {
+        "file": "de/article-conseiller-immobilier-sans-diplome.html",
+        "sha256": "87fde8701d0e1f01f5181fcc6bc34d15867fec6476c9424f5962df1abb6796f6",
+        "day": "2026-09-21"
+      }
+    ]
+  },
+  "de/article-delai-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/article-delai-revenus.html",
+        "sha256": "12b9d86b81387a18b0e4821cfab96360bd71697f77b40c8455033894c3e2d6ae",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "de",
+          "delay"
+        ],
+        "sha256": "2cc4891ab261a6d1592f49e382a44e0f6ee90a05ecdd6dc9547c800484891ec6",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-double-activite-immobilier-organiser-semaine.html": {
+    "day": "2026-11-09",
+    "sources": [
+      {
+        "file": "de/article-double-activite-immobilier-organiser-semaine.html",
+        "sha256": "6011ace8fd0b41329a642688d48fa004bc83982014b301b96c73ea7f5924bf16",
+        "day": "2026-11-09"
+      }
+    ]
+  },
+  "de/article-iad-mlm.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "de"
+        ],
+        "sha256": "59d5c73bde02616f787ab2e03728c029cbc5ea16ab766da1e63472e8e42b60c7",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-iad-safti.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "de"
+        ],
+        "sha256": "5fbbf4f8b0d40005febe4b862074fbb9f9ee040b249f4660d25290c14f58e459",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-idees-recues.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "de/article-idees-recues.html",
+        "sha256": "2fd459e4ccb4f2d886776a596d861da526a8f010adeed4c8b047311960d2ff8f",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "de/article-indicateurs-suivi-activite-conseiller-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/article-indicateurs-suivi-activite-conseiller-immobilier.html",
+        "sha256": "9f41f7dc5cf2ce0ede120869835c211c0f0ea046f45a5cb9a6937df267fab695",
+        "day": "2026-11-08"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "de",
+          "delay",
+          7
+        ],
+        "sha256": "a074231c1efe6b51cee0749068106aeaeb1219fcee41b19dba6377a8315d8948",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-integration-nouveau-reseau-immobilier-30-jours.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/article-integration-nouveau-reseau-immobilier-30-jours.html",
+        "sha256": "b42a0671185d25c71e5b98b65e9aae79c03190cfa2be130e411bd77a3b7a3628",
+        "day": "2026-11-16"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "de",
+          "delay",
+          8
+        ],
+        "sha256": "60a89900e374315faa6ab0dc5203125ff762f599aed795df7f8de3e3263ffbb7",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-lire-bareme-honoraires-reseau-immobilier.html": {
+    "day": "2026-11-30",
+    "sources": [
+      {
+        "file": "de/article-lire-bareme-honoraires-reseau-immobilier.html",
+        "sha256": "de1f4f1dddfce8c142e02d9dcbf44b2ebffbfccc6832789839fefa5e39eda76c",
+        "day": "2026-11-30"
+      }
+    ]
+  },
+  "de/article-organiser-formation-conseiller-immobilier-independant.html": {
+    "day": "2026-11-23",
+    "sources": [
+      {
+        "file": "de/article-organiser-formation-conseiller-immobilier-independant.html",
+        "sha256": "769e35df24bbd9200ff9df70e69b50f2ba94482ce892347670cd9912be60cce4",
+        "day": "2026-11-23"
+      }
+    ]
+  },
+  "de/article-parrainage.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "de/article-parrainage.html",
+        "sha256": "a0eb1035c2bca50bb35f58d9d8a9ef6bdbd82af5f24bb8b7bc7fc54b33b6d755",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "de/article-quitter-salariat.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "de/article-quitter-salariat.html",
+        "sha256": "677f5ad1cd47a4654d17895b704de8748f1e39515934bdf0163537c37f58c0ac",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "de/article-reconversion-45-ans.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "de/article-reconversion-45-ans.html",
+        "sha256": "ba3330df975005dacc4f56811daccbfe33141e0a4abe4b214dccc5827b188eb7",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "de/article-rejoindre-iad-etranger.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "de"
+        ],
+        "sha256": "43ead97c34000488a5db747054ee965b798ebdd2b9a88ce920332240617fea7c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/article-suivi-vendeur-sans-visite.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "de/article-suivi-vendeur-sans-visite.html",
+        "sha256": "ea2e264506f5e257c6fbb90b226c622515d9acd55c9aa1be44212e2a4ccbab96",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "de/article-teletravail-immo.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "de/article-teletravail-immo.html",
+        "sha256": "b69bc1417514f6d7f455a3ae5b002b983c9a8a694ed18f99917fdf1883eb40b4",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "de/changer-reseau-immobilier.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "de/changer-reseau-immobilier.html",
+        "sha256": "648e69a2047d273405dfbe91297785d0552539b15d5f0ea7f0aedf8882cc86fa",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "de/combien-gagne-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/combien-gagne-mandataire-iad.html",
+        "sha256": "a6b0415f123c9102f944d5db2399c669d3fc3650cdd3301b6cabf8984b821cc3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/budgets.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "bdf9b44fea46ddd2def39734969c5712a9e8dbb7154bf1fc95cc92b6b50bbb3e",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "tool"
+        ],
+        "sha256": "bca5e3a4db5f280513cbcd0b2bb0315494133b78fab4519346cbbca4efb3d3c3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "cta"
+        ],
+        "sha256": "57833aa4ebe361772bd1423335cdcf80f34f02c2650c0ddd76ff67a4e385ab38",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/devenir-conseiller-immobilier-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/devenir-conseiller-immobilier-iad.html",
+        "sha256": "c1741d1ab1f06318e78c66bb91e6818fc97dc6b257fa33e286f618bc712f6e42",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/dispositifs.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/dispositifs.html",
+        "sha256": "10f69a435f3f26e24fc3c8c4bba8c405ad0f455ceded0961b027388b583579b3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ de:'[^\\n]*",
+        "sha256": "586774f9669a1818af582bb2ad80251daeeeb2194341a5fae891c2db02b9b7a2",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/guide-1-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/guide-1-mandataire-iad.html",
+        "sha256": "39df71950ac7acf09822be24f0d0d17112558d5bde3f6d58a0f313e0014c0fd5",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/guillaume-roque.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/guillaume-roque.html",
+        "sha256": "6aaa057988557940caedbe0168ac5e232734983c88e970d99e033be3428b33f7",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "de",
+          "bio"
+        ],
+        "sha256": "d03435c893ad9c91f917aaf24d71210c25e53570c0ac9b50575b1d67807605c5",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "area",
+          0
+        ],
+        "sha256": "47d1a513f39f607aa577cce14063ae30bc9ddee7263d1673ccab359a0e623852",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/iad-narbonne-aude.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "area"
+        ],
+        "sha256": "68b29c9d37f7756c8f20f86ab23e43f9069806e03a03fa0a9ad93d8266d64d9c",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "map"
+        ],
+        "sha256": "2c6708eb525f36c15e9edf363e9a906ce8c04adf764f3b826c23c7d5345356a2",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/iad-vs-autres-reseaux-mandataires.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "networks"
+        ],
+        "sha256": "9cd28bb110cb322aa98deda41d7898a05b4c1d4b23d46cfab57c0036a6d971c7",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "table"
+        ],
+        "sha256": "d2da0ca47c20848908462d7570d323fbb4f9ac6559e624972ac88514cdba0033",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "extra"
+        ],
+        "sha256": "dd6db4a197b94f7b779951948d6586d4a6b9a18221824deb505ef8eb417462e5",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/index.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "de/index.html",
+        "sha256": "37e9c7e8200e25f67f6cd7a4efe340758e5185d22d70d853a5fc20148ac9abdf",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "de/mandataire-iad-ou-agent-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/mandataire-iad-ou-agent-immobilier.html",
+        "sha256": "ff9aa7e9dec49e0c57a2a076fe6ef1701a01bacfec40097620c9f9c4768319ac",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7a173f3c25812fdd8e66689682cb1da670946635508fa6075a0b3f040ddf0f4f",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "method"
+        ],
+        "sha256": "fecf896fa96deed3fb3dd9e0ded8b1639dcb0f8d8b244e46077808f3aa941404",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "desc"
+        ],
+        "sha256": "01c6c1df07148d7ffeb5ed4cf1629ab559709164cd11776df22645b953b0314a",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/mentions-legales.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/mentions-legales.html",
+        "sha256": "968fd3522cf1270cb21e60a343811906fbcebc95d70207fe6ecdaf30e5fc3c35",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/parcours-reconversion.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/reconversion.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "4c24234cc66b51be9fc0be9ace2a65201faa398f6b2055d61da595e9661fd6f1",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/presentation-opportunites-affaires.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "de/presentation-opportunites-affaires.html",
+        "sha256": "541ed2a0644f756da8b73152794fb907a6b815ebe1bec54f819aba61fba1495d",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "de/rejoindre-iad-france-international.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "de/rejoindre-iad-france-international.html",
+        "sha256": "7483da3fa424e744f5855467b4fe910b5542547aaf8b88366af03fd54e3010b7",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "de/ressources.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/ressources.html",
+        "sha256": "16278d00140fd0f9b3ce5cbccd861ee04a50d14f27205df32d725cbce8763acb",
+        "day": "2026-11-30"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "de",
+          0
+        ],
+        "sha256": "1b160b8ae70ed093bcd8af7c844dd73dbe20636d1489df146b5c03df247170e8",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "de",
+          0
+        ],
+        "sha256": "afe3be30d9b0fbe84db92990b23f94569a70e79259f754b6771a16754d6bcbbd",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "de",
+          0
+        ],
+        "sha256": "75f2a22c9cb7d826a09f46668c64febeafe715c835202aec4ecae1222d000a88",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "de",
+          0
+        ],
+        "sha256": "dd060417e3bf8b270fa59926ee287e1def899cdb4f0f17a921d416f6eacd14f3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "area",
+          0
+        ],
+        "sha256": "47d1a513f39f607aa577cce14063ae30bc9ddee7263d1673ccab359a0e623852",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "de",
+          "networks",
+          0
+        ],
+        "sha256": "b3714bf232f18c2b3582ce04076217422661e270e3bed3947eba3ba670cad343",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "de/statut-demarches-mandataire-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "de/statut-demarches-mandataire-immobilier.html",
+        "sha256": "8a3ad4d6f838d19469bad16e88fce13641305a0aea8963387f0d339c05a74ab3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/titles.json",
+        "keys": [
+          "statut-demarches-mandataire-immobilier",
+          3
+        ],
+        "sha256": "cbadde712d89ce062bba89b0d535c69deee5780e5d341513e406cfa430f98209",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "decouvrir-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "decouvrir-iad.html",
+        "sha256": "77b14b70919391cd85486cf5dfb2298de6565524d252caa9b467c5201b5925bd",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "devenir-conseiller-immobilier-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "devenir-conseiller-immobilier-iad.html",
+        "sha256": "d9b59e35f3ccef120a014791f3af50abbe51c666acb4913c18ed90c736ce7df1",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "dispositifs.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "dispositifs.html",
+        "sha256": "e59b0c60f7b84a8ae1f5205638817fa9b41d86e034c76e64c6d344f612da80b3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ fr:'[^\\n]*",
+        "sha256": "f686e567b148f76080a229fdbce02c7b3b6560d25baa9d1a232fe4d9335e5129",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-changer-reseau-mandats-commissions.html": {
+    "day": "2026-09-28",
+    "sources": [
+      {
+        "file": "en/article-changer-reseau-mandats-commissions.html",
+        "sha256": "4d3284e1364e8e9102d514b2c794e41e3f01b60b64d5b68f2b286227c518a199",
+        "day": "2026-09-28"
+      }
+    ]
+  },
+  "en/article-changer-reseau-rc-pro.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "en"
+        ],
+        "sha256": "c3a58c8338642ce71a18904e0bd24324d8ed48d2183faa1ee8567665bad39b3d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-choisir-accompagnement-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-choisir-accompagnement-immobilier.html",
+        "sha256": "0c5e2b57a5c5a3366c4476609881b0140cb33e337654a324d716d7ec3ff00930",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-conseiller-immobilier-sans-diplome.html": {
+    "day": "2026-09-21",
+    "sources": [
+      {
+        "file": "en/article-conseiller-immobilier-sans-diplome.html",
+        "sha256": "9daca04c361b88aba985950c1dcc213a1255a5a9a9b9c9ce694a0472e90b498a",
+        "day": "2026-09-21"
+      }
+    ]
+  },
+  "en/article-delai-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-delai-revenus.html",
+        "sha256": "866c6a59a5deb5a97e6789be3ee80d2b49d26f8f88bd2d5c4ea7f266620504ff",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "en",
+          "delay"
+        ],
+        "sha256": "addd44c29ed8c53817eef3d16ea6e816bd85347f7d9980fd0f065dc0adabeef2",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-double-activite-immobilier-organiser-semaine.html": {
+    "day": "2026-11-09",
+    "sources": [
+      {
+        "file": "en/article-double-activite-immobilier-organiser-semaine.html",
+        "sha256": "f5e03fd817ef69bc3f3d8a85269eeb51a8cb00f4b81cc571871c43852b183056",
+        "day": "2026-11-09"
+      }
+    ]
+  },
+  "en/article-iad-mlm.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "en"
+        ],
+        "sha256": "dab678467b56485bbf7ed804b62a06c43bcab323b87f56cb01297765cabe097e",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-iad-safti.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "en"
+        ],
+        "sha256": "02f267c99eaf520dbce47bf0cf09226f5ec8d8808862a0a6cbda71a1559e8108",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-idees-recues.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-idees-recues.html",
+        "sha256": "64ceaab9dd178f2ca4ffdceadaf5f7d5f3bf8f66a07f776279a5320537522f46",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-indicateurs-suivi-activite-conseiller-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-indicateurs-suivi-activite-conseiller-immobilier.html",
+        "sha256": "18ea2a393a0d154625a5001b886fc02f2b0aadb59c040cc28866bca9fdfc6586",
+        "day": "2026-11-08"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "en",
+          "delay",
+          7
+        ],
+        "sha256": "d89e9a20e6f09f4769807b03d18b201e6d6966b243585587250889fb738d008a",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-integration-nouveau-reseau-immobilier-30-jours.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-integration-nouveau-reseau-immobilier-30-jours.html",
+        "sha256": "ed5c58f5d826978b543d710b312b706c1a77759ca8fcc795ca24512f07e011f3",
+        "day": "2026-11-16"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "en",
+          "delay",
+          8
+        ],
+        "sha256": "bf432099d6dc3730ce2c5ed83dab7d62fedd123e264bd708e8674d1849d0ecf9",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-lire-bareme-honoraires-reseau-immobilier.html": {
+    "day": "2026-11-30",
+    "sources": [
+      {
+        "file": "en/article-lire-bareme-honoraires-reseau-immobilier.html",
+        "sha256": "950252925e4f16cf819f807336886364e648fd946914d5e190738382f0edf793",
+        "day": "2026-11-30"
+      }
+    ]
+  },
+  "en/article-organiser-formation-conseiller-immobilier-independant.html": {
+    "day": "2026-11-23",
+    "sources": [
+      {
+        "file": "en/article-organiser-formation-conseiller-immobilier-independant.html",
+        "sha256": "48b3a8575b0c4af546e8f9bfdecf9a6b75dbde666503e98c7ed0d919054ed69f",
+        "day": "2026-11-23"
+      }
+    ]
+  },
+  "en/article-parrainage.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "en/article-parrainage.html",
+        "sha256": "ab5fab06e5e51de959a86ea75593f739c7c9a2a9921a4362ca0160901950951f",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "en/article-quitter-salariat.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-quitter-salariat.html",
+        "sha256": "92a386d82fc998929b746fd1cfbd7485e3e91e978a1abcdea16319be55d04c4c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-reconversion-45-ans.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/article-reconversion-45-ans.html",
+        "sha256": "2f3bd2109208d392e6fd9627bd270562766ad7cc2f5d36446b8acb37ebd8ab76",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-rejoindre-iad-etranger.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "en"
+        ],
+        "sha256": "18c6f94158b04947848464d45ab39e3e2e67a559fc43bf3d06c72f1cb16401d6",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/article-suivi-vendeur-sans-visite.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "en/article-suivi-vendeur-sans-visite.html",
+        "sha256": "c2a05e91bb2a5eeef45400e93699d5576ae21917b66a88c75d62d801c37fd4bd",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "en/article-teletravail-immo.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "en/article-teletravail-immo.html",
+        "sha256": "6da1d23b5b36001089d790cc518169fffc3e403f3e43f56ed389e6e6ae86f61e",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "en/changer-reseau-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/changer-reseau-immobilier.html",
+        "sha256": "8b44a4bd3d751513d2a618ea74e35af23db422cd31c7cb62f5e6cd685ce790b2",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/combien-gagne-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/combien-gagne-mandataire-iad.html",
+        "sha256": "411060bd4219c51fdfdd172412e478ace446303f70119e4ad4597cac36093beb",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/budgets.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "d8fc2a58322b98a526d224db8a9ea39022139778828546dbe8c59c4214517e4f",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "tool"
+        ],
+        "sha256": "41ac8c3410a8da8c7dba860dcb55970cd782ed41c9a75cad3767638f8bbef2f7",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "cta"
+        ],
+        "sha256": "71f5a4e929b8d8adcc146555dca0cbca2d2fb45190be23c7960b5f849c8d447a",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/devenir-conseiller-immobilier-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/devenir-conseiller-immobilier-iad.html",
+        "sha256": "0601bc26392606481148ab17bc27854eabf10e986801e3f0b413f75fcb52d499",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/dispositifs.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/dispositifs.html",
+        "sha256": "4c6bf9cd4e25ed12d16f90835266ff6a1434eb2c8b48a6969b125614242aee10",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ en:'[^\\n]*",
+        "sha256": "b7dae04a2127017071b0631a62390d781e6e269bd1baa65de70555c4332692fa",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/guide-1-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/guide-1-mandataire-iad.html",
+        "sha256": "916db1975c801dd93debbce9f007540c2e5c3233e8bb9f37c86afb98131a02fe",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/guillaume-roque.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/guillaume-roque.html",
+        "sha256": "d3d5875b94f9fff6b8951b62207187af6bae45909f968f478d17972b9410dedc",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "en",
+          "bio"
+        ],
+        "sha256": "5210fe41c0946fffc223ee6451ae978e697994eec91f8ce77c3fa93c67fce04b",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "area",
+          0
+        ],
+        "sha256": "7c9171c3363028700f7d8428946731c93cf33d45f05a51cec202096d979e0005",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/iad-narbonne-aude.html": {
+    "day": "2026-12-16",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "area"
+        ],
+        "sha256": "a1135e8334a35795fc2c10a5932311d590338d51ee576cc24988aec87bab905c",
+        "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "map"
+        ],
+        "sha256": "b46378b1ae3c92264081b6aa2a239c12b0e7ee42eb9699d1ef6352efd4ba9baf",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/iad-vs-autres-reseaux-mandataires.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "networks"
+        ],
+        "sha256": "c16784c2403a05baef8ea15962fbc5d443e486cd6e39312b7ffc27a8f035ee36",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "table"
+        ],
+        "sha256": "b93bbe058c0d81a285cf6a75d0d271d770f273d40dfc4d3b60a52fbbb650b16f",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "extra"
+        ],
+        "sha256": "f39ee74e5ba6dcf203429ae79f3af9c4ad434f0f4575f5b2cba152dffb6bb7c1",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/index.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "en/index.html",
+        "sha256": "e4cf509c431a3319ca3f25bcec4cc95413eb7f7bd21931d4824956d9fbb2d951",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "en/mandataire-iad-ou-agent-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/mandataire-iad-ou-agent-immobilier.html",
+        "sha256": "90ceb401dafe692dbe566ca73a8be9f96790816853b284044495add7f4c2c6ab",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "18ad0c5b9a2847e4f87cc7d07407eb6777eae8cc286241f82f7fb928b1ad8d66",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "method"
+        ],
+        "sha256": "70424f71a7577bae8499e05bab5ef4d8370b29db498069bf6c3ef90048bbd6cb",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "desc"
+        ],
+        "sha256": "1da08ce1db3b623adb9ef3593ebea793915746811b7d6d6a61b56950d971d2d5",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/mentions-legales.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/mentions-legales.html",
+        "sha256": "9f523bd0e05a51f9be434fb6444c23fba88246b82d36ec2776d9741dd904cf37",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/parcours-reconversion.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/reconversion.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "2393db50341c7c8d574153dd8b5dcbb66dacaa7fd33566bf8d1db62fd21bff3a",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/presentation-opportunites-affaires.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "en/presentation-opportunites-affaires.html",
+        "sha256": "03dbc09bb6e8e1fcbdad5204f819af43cf5de9da08b1177554cef17405bd0f19",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "en/rejoindre-iad-france-international.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/rejoindre-iad-france-international.html",
+        "sha256": "19dc8c34c61046df58a5a061a6b390a6c8276f6a308eacb91ce941422a7a5e0c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/ressources.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/ressources.html",
+        "sha256": "69c8f28dfd3c7f95262245ab14b1e59aab935866898c9d167b4fa5bdd82e965c",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "en",
+          0
+        ],
+        "sha256": "ffbf89a03539e8b66674f6ec13c76ae5a8bbd1f6af5a09f6de274699d61ccf24",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "en",
+          0
+        ],
+        "sha256": "65adc99f3a1382e19fdbe41e1eff3bdf260fadac814062e054586e60a90d4a30",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "en",
+          0
+        ],
+        "sha256": "3e62be3e30e61c04472081829deabba2fd0d4f23e387b973c4471e175c8cbad2",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "en",
+          0
+        ],
+        "sha256": "456999b79f62b5451b0ff09b21d9526c491340c1971d85d7f6395577e4e8d4f0",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "area",
+          0
+        ],
+        "sha256": "7c9171c3363028700f7d8428946731c93cf33d45f05a51cec202096d979e0005",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "en",
+          "networks",
+          0
+        ],
+        "sha256": "5f9bfde2b91e19d984d370d8db2da378c076e640cd663a6818080c1703864b5c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "en/statut-demarches-mandataire-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "en/statut-demarches-mandataire-immobilier.html",
+        "sha256": "1f4635ac443fe6508c414f2a69eba35226d14b652501e9db088fe081d8ecf00c",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/titles.json",
+        "keys": [
+          "statut-demarches-mandataire-immobilier",
+          0
+        ],
+        "sha256": "6aca93dd7d19056f0083a273ba71d3dce1ba5155dd1f5a51e1db4b8f25e90e4b",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-changer-reseau-mandats-commissions.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "es/article-changer-reseau-mandats-commissions.html",
+        "sha256": "1fe7b3dba9d75320449f5f70e2a83a81f349c8bb08376d2f0d0a7c978c6350d7",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "es/article-changer-reseau-rc-pro.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "es"
+        ],
+        "sha256": "c62426c4d68ece047c364c913b3eaa36a4657052938a5aa9578c136766105abe",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-choisir-accompagnement-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/article-choisir-accompagnement-immobilier.html",
+        "sha256": "7117f52cae283a80111fbbfc9cb1d78baf90443f639fa7fc7a1415ef3233afac",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-conseiller-immobilier-sans-diplome.html": {
+    "day": "2026-09-21",
+    "sources": [
+      {
+        "file": "es/article-conseiller-immobilier-sans-diplome.html",
+        "sha256": "b65f9d323a83fc0fffde96278f29be7f1e2043cf02449377c304d7cdd891a385",
+        "day": "2026-09-21"
+      }
+    ]
+  },
+  "es/article-delai-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/article-delai-revenus.html",
+        "sha256": "a4a8a441a615e14673ec58dc9c069ddf4fc851cbf3cdd8a3e310647f50224552",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "es",
+          "delay"
+        ],
+        "sha256": "4761d3d43835d20fc5fc976084d7f7754a0a154df59d1454ca20bbd2a0d471cf",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-double-activite-immobilier-organiser-semaine.html": {
+    "day": "2026-11-09",
+    "sources": [
+      {
+        "file": "es/article-double-activite-immobilier-organiser-semaine.html",
+        "sha256": "4e2920469c9e4ef25f9c2e1781b56664437ba9a3d363802628bb0544d1ff2431",
+        "day": "2026-11-09"
+      }
+    ]
+  },
+  "es/article-iad-mlm.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "es"
+        ],
+        "sha256": "042158face10625489d6164d9f0ebdfd48b25baed5e73756c87597d462cf41a4",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-iad-safti.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "es"
+        ],
+        "sha256": "80aa79f8fb2b7b71f709d3cc9579c933a277f4a5f51d8171052398365965ba4d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-idees-recues.html": {
+    "day": "2026-12-16",
+    "sources": [
+      {
+        "file": "es/article-idees-recues.html",
+        "sha256": "824341ee924c5555c0b3a2ce4e571e9fd970a9da6dd654b1229ebdb9b5707ef9",
+        "day": "2026-12-16"
+      }
+    ]
+  },
+  "es/article-indicateurs-suivi-activite-conseiller-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/article-indicateurs-suivi-activite-conseiller-immobilier.html",
+        "sha256": "8c1c440796b0efa178ec1ddc71d65e55fd0ffd235ffacccecdbab614c7aa08c8",
+        "day": "2026-11-08"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "es",
+          "delay",
+          7
+        ],
+        "sha256": "4d497c6e289ad79bf0794bb69397a12b7e9a7eca9b58345c2c8410f1e2b703c3",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-integration-nouveau-reseau-immobilier-30-jours.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/article-integration-nouveau-reseau-immobilier-30-jours.html",
+        "sha256": "ae36567949979a30421df4dd398068c2d9a4297e91986e6687ed23bc50b3df3c",
+        "day": "2026-11-16"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "es",
+          "delay",
+          8
+        ],
+        "sha256": "856cc428794612c9dc458e01c2faa345b7153c3b6b8dc16c71298215ae20d2e6",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-lire-bareme-honoraires-reseau-immobilier.html": {
+    "day": "2026-11-30",
+    "sources": [
+      {
+        "file": "es/article-lire-bareme-honoraires-reseau-immobilier.html",
+        "sha256": "fb74688fdb0ecc33fe4016f4d53837cbd5c2bd435a6ee1682bdabc8b691c644e",
+        "day": "2026-11-30"
+      }
+    ]
+  },
+  "es/article-organiser-formation-conseiller-immobilier-independant.html": {
+    "day": "2026-11-23",
+    "sources": [
+      {
+        "file": "es/article-organiser-formation-conseiller-immobilier-independant.html",
+        "sha256": "7e46acde56fdb19ea9d5e249c03daf0aaab109f7557fcc1264b7c4ea5e3f5d60",
+        "day": "2026-11-23"
+      }
+    ]
+  },
+  "es/article-parrainage.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "es/article-parrainage.html",
+        "sha256": "ff91584b0f2d4ad04e1458b4014f4ba94b2c81d05162afbf0c8a5eec76b138ec",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "es/article-quitter-salariat.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "es/article-quitter-salariat.html",
+        "sha256": "9deceeb77f23fc6ffd68151a0140c22b2b1d0efbf6bf8d2e4627a1c5e67235a3",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "es/article-reconversion-45-ans.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "es/article-reconversion-45-ans.html",
+        "sha256": "fe53b46bdc2fff33c7386bcf14872a45d6788f2a959ccc3250bc7e7b3f82dcd2",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "es/article-rejoindre-iad-etranger.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "es"
+        ],
+        "sha256": "f75ac98cf9d27f6944dc5ccf759c39824e473bb1e493a2eac1a34aa571f9c1ce",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/article-suivi-vendeur-sans-visite.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "es/article-suivi-vendeur-sans-visite.html",
+        "sha256": "3f709d05d6bdbf0f3c43f8b853428cb453cfb13791cb8edaf8ec453f320c42c3",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "es/article-teletravail-immo.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "es/article-teletravail-immo.html",
+        "sha256": "4312b47112ffc35da9ed9deb0302cf958c66ff643dda06e0221389ac66131503",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "es/changer-reseau-immobilier.html": {
+    "day": "2026-09-28",
+    "sources": [
+      {
+        "file": "es/changer-reseau-immobilier.html",
+        "sha256": "7942be9606da2939f7696584ab3f3a07012b7c9e936ed3fd59976e4c2b7492ee",
+        "day": "2026-09-28"
+      }
+    ]
+  },
+  "es/combien-gagne-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/combien-gagne-mandataire-iad.html",
+        "sha256": "b484cbb96b22d55aa42dd2409dff14da0ab5f1392731a90ebf2047e051c8f741",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/budgets.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "2cd431bdaa024e3301bbaf2f1462da80180cb81ff9927ba9b8f8062fa96b8f80",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "tool"
+        ],
+        "sha256": "3d55773e610b7c81d0efab006a494bcbb54f3778fbeb5299654c0207f6bc080a",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "cta"
+        ],
+        "sha256": "0734fa415ae993138fc0ac115af1caba07fcadadcf7e79304ab460bb9e820ceb",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/devenir-conseiller-immobilier-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/devenir-conseiller-immobilier-iad.html",
+        "sha256": "2e446a0ca316bb73176a37ab798afe6dbae539a6211ae1178dae3eb2148f0b86",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/dispositifs.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/dispositifs.html",
+        "sha256": "8a27db7f9a1f379a39c09498ff894e7ba3fb5dde9e754454c2986fa6bdc4c11e",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ es:'[^\\n]*",
+        "sha256": "585ed8b5212c574d82997e2a0ade27622930bc459cb4cd16f6969843401412e6",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/guide-1-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/guide-1-mandataire-iad.html",
+        "sha256": "900d679ac879e2fa74c01553462d3fdd265567b1c3bb6edfe59ed6b7e36f782c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/guillaume-roque.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/guillaume-roque.html",
+        "sha256": "fb0c305b6eed58e0a6203d5d33cb8ee59b6f2de1eed0237e062f9731aec2bb27",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "es",
+          "bio"
+        ],
+        "sha256": "eefef8905f5588861cc76974612c34cefa55d5bfea41779d4aa99c4016bf7fd7",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "area",
+          0
+        ],
+        "sha256": "2fe96a8bcb76b3ef0b7e11483d946f100533c8015cfd5d393ee1715e39ab00b1",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/iad-narbonne-aude.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "area"
+        ],
+        "sha256": "ce2b3855b8e65f84131ce2b10b0cdce805a6406859324c40575e477e086f9de6",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "map"
+        ],
+        "sha256": "391ca9e54833e69df7138baefbbd3e7a7619b49f6cf57de311f3c2dcb6fdbe8f",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/iad-vs-autres-reseaux-mandataires.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "networks"
+        ],
+        "sha256": "13d50ebf4a658c0e365ba963a3f1b19d4efe1335317d53806a0942bb918eff10",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "table"
+        ],
+        "sha256": "43d03221accf8bd66b62b793039108a8a4798625394fb0c84dc24b28258302c0",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "extra"
+        ],
+        "sha256": "deefbe513787557ee09c7fa950f4f30289c54909727713f5671bfc31badf82dd",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/index.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "es/index.html",
+        "sha256": "e8736c1c93dabeb9c371cd4efa503c7a859b1c2051a207cdf7f7d9d7e1524b68",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "es/mandataire-iad-ou-agent-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/mandataire-iad-ou-agent-immobilier.html",
+        "sha256": "f7ce64be1ac46a86cc51a8c64dcde89278663c3905c2ed063e7a7f934a9bb47c",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "82bde45c01ee06c05b473538fb47fbd03bf92d197295fb2b1a282131a2b5b63b",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "method"
+        ],
+        "sha256": "79f52ae2956c164df20e143eff90f035bc414adcd8a0323803af88fd68747ab5",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "desc"
+        ],
+        "sha256": "b7cb7c868389e3716c3b7ccc1e2413d6bb8abeaf6ef44a05ef2433397c5701af",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/mentions-legales.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/mentions-legales.html",
+        "sha256": "4d3e4cc198ea7a80ee153849dd092d5b8996f87aa44193cfabe7fe0a20014a77",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/parcours-reconversion.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/reconversion.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "04d19189f03861693a7271d206d6b246daf4b128149bffacf4f6824b58cc7282",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/presentation-opportunites-affaires.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "es/presentation-opportunites-affaires.html",
+        "sha256": "cfeb25b27ab864cf9bbf99334b28f007fac074d2ed14f2018ebe33cffe5d534e",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "es/rejoindre-iad-france-international.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "es/rejoindre-iad-france-international.html",
+        "sha256": "05fcd26111971eb3f5c69f6b3542ca6775aefb21b1bbe2e83332c244c20ba639",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "es/ressources.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/ressources.html",
+        "sha256": "a6ea36d91abf4927101817fa2409ec69c7da69750f6a1b3ddbe8be82a039beeb",
+        "day": "2026-11-30"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "es",
+          0
+        ],
+        "sha256": "c8cdfb9a3c5987de56a1a4140e00b461a8c3f7ac02701ef47066a3111fbe46b4",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "es",
+          0
+        ],
+        "sha256": "3373565f5597508f297b92d42ece5888f0bc590043ea36ffd8178c8bb6bf4285",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "es",
+          0
+        ],
+        "sha256": "e7dae9ed438ad22d2172a3c53f2b460d67c6dc36a9a392954f718f48ff7b35f8",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "es",
+          0
+        ],
+        "sha256": "3f72dd0712e0a9bc6e049bc20ccea9b7a8c8fe2a9426e35196d55c00787c9071",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "area",
+          0
+        ],
+        "sha256": "2fe96a8bcb76b3ef0b7e11483d946f100533c8015cfd5d393ee1715e39ab00b1",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "es",
+          "networks",
+          0
+        ],
+        "sha256": "a9e009d5dd73f6d5f9a078b41ce252d2cb9b2697d9408205811e1a5870fdb41e",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "es/statut-demarches-mandataire-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "es/statut-demarches-mandataire-immobilier.html",
+        "sha256": "f482cfccf7e50e83a86ad485da633358278f7861de322536fa7a6fc30407137e",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/titles.json",
+        "keys": [
+          "statut-demarches-mandataire-immobilier",
+          1
+        ],
+        "sha256": "329aae45fdffa0c498de7df2c6b84391d6446a5d90fb116cbc5726dcd178e759",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "guide-1-mandataire-iad.html": {
+    "day": "2026-08-15",
+    "sources": [
+      {
+        "file": "guide-1-mandataire-iad.html",
+        "sha256": "17c2fe82b2146112aee2be1bf8d9670ba7e5332bd7cc4f7f236d7f2324d71760",
+        "day": "2026-08-15"
+      }
+    ]
+  },
+  "guillaume-roque.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "guillaume-roque.html",
+        "sha256": "5cc36b215502d532861bb64776a0a7ed7f966c04ff693de120a15de16b9d9784",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "iad-narbonne-aude.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "iad-narbonne-aude.html",
+        "sha256": "d0cdabab84c396d44d562d762695ef024fefef579968d0c2e327b436cf20a1ba",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/on-page.mjs",
+        "match": "^ if\\(name==='iad-narbonne-aude.html' && lang==='fr'\\)\\{[\\s\\S]*?^ \\}",
+        "sha256": "ecd33a49acf5ebf3ce0e788bb42843c61aa1c0cf9da45261ae90f3fa40660fbb",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "iad-vs-autres-reseaux-mandataires.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "iad-vs-autres-reseaux-mandataires.html",
+        "sha256": "e195846072e774e710903eb3b2ca569d4687d2d7594df6e65e6db154a555771c",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "extra"
+        ],
+        "sha256": "d3cba715dc6e3076824ee2fc49372346647d47585c9052d5d669630c367f9380",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "method"
+        ],
+        "sha256": "79e7d60463a6aa38dba85afcefea2e568348e4d96b449039c20a007be4d971da",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "index.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "index.html",
+        "sha256": "0a5e4d6df4ba3cc688cfa2a66f8c6a9b1428ee8cf177446370acd999ab04bd18",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "it/article-changer-reseau-mandats-commissions.html": {
+    "day": "2026-09-28",
+    "sources": [
+      {
+        "file": "it/article-changer-reseau-mandats-commissions.html",
+        "sha256": "beefd84d43db1da43f50cd96d5556f11db52e14f556ad75571b04b0b9d456ba2",
+        "day": "2026-09-28"
+      }
+    ]
+  },
+  "it/article-changer-reseau-rc-pro.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "it"
+        ],
+        "sha256": "7525f583bfa364cf53bb257d0440a225332b2ee68b0aedca3cae080e711fc055",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-choisir-accompagnement-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/article-choisir-accompagnement-immobilier.html",
+        "sha256": "a0bc6320890931ffe01eb7029ae01be6e9bb6ace75ea0be171ec9040ce87abcf",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-conseiller-immobilier-sans-diplome.html": {
+    "day": "2026-09-21",
+    "sources": [
+      {
+        "file": "it/article-conseiller-immobilier-sans-diplome.html",
+        "sha256": "a59bad7e50eedd18a4a56df046806fc89be3d5d03a212f656b9190cfc80c77b0",
+        "day": "2026-09-21"
+      }
+    ]
+  },
+  "it/article-delai-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/article-delai-revenus.html",
+        "sha256": "183ff624b785531a5e01d0a96d32d9531d41185a16378429398b70d38e122d33",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "it",
+          "delay"
+        ],
+        "sha256": "0d265c7c126f3602f735967d8e39f500827753146ef191a48e75dfaa037a5c52",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-double-activite-immobilier-organiser-semaine.html": {
+    "day": "2026-11-09",
+    "sources": [
+      {
+        "file": "it/article-double-activite-immobilier-organiser-semaine.html",
+        "sha256": "79d95d17ccab6bea4f109d1ee79f27e660095112875e5b2f73e43497d4c1a092",
+        "day": "2026-11-09"
+      }
+    ]
+  },
+  "it/article-iad-mlm.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "it"
+        ],
+        "sha256": "ea1b19d187a5c23499d8e95751b397f3cff7c306f87055e870d74208bb643840",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-iad-safti.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "it"
+        ],
+        "sha256": "25e05f8bfaf8f406a2daad7a3c9ffe28fad51de4d6654c0da6e71658b82c76e8",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-idees-recues.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "it/article-idees-recues.html",
+        "sha256": "97e9e2eb7154eba19cddc10e001e3f90ea1014c47879871e225ffde5796845fb",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "it/article-indicateurs-suivi-activite-conseiller-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/article-indicateurs-suivi-activite-conseiller-immobilier.html",
+        "sha256": "cee6e891f2b4d1ef62cd2824fbd55842dc4c1057e4cea83dcdd8f953fc30710b",
+        "day": "2026-11-08"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "it",
+          "delay",
+          7
+        ],
+        "sha256": "187c3718b73c2be6a3f5ff99f31d77dbced83e0b0e30d6e38401f82dd7b23571",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-integration-nouveau-reseau-immobilier-30-jours.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/article-integration-nouveau-reseau-immobilier-30-jours.html",
+        "sha256": "bfaa792092b8ea8897b6c482cbb5c1d62402a84e726c5d19ac48a9efd9e6a3f1",
+        "day": "2026-11-16"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "it",
+          "delay",
+          8
+        ],
+        "sha256": "29a281ee22d70f01a1a8b425d380165188e1e2075b4a1946e61803bbef5859ba",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-lire-bareme-honoraires-reseau-immobilier.html": {
+    "day": "2026-11-30",
+    "sources": [
+      {
+        "file": "it/article-lire-bareme-honoraires-reseau-immobilier.html",
+        "sha256": "3768c332c90b724bc39522d33b8e07407e05c28e0d943395920b0830692cf145",
+        "day": "2026-11-30"
+      }
+    ]
+  },
+  "it/article-organiser-formation-conseiller-immobilier-independant.html": {
+    "day": "2026-11-23",
+    "sources": [
+      {
+        "file": "it/article-organiser-formation-conseiller-immobilier-independant.html",
+        "sha256": "576e8c505d5bad81087af4ac59a90b4c091c4779f597aad83f43216661bf9217",
+        "day": "2026-11-23"
+      }
+    ]
+  },
+  "it/article-parrainage.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "it/article-parrainage.html",
+        "sha256": "70e0ed5e9a310bcba5ebeafcfcbda4c3768ddc48b9faa1e248f702a59fab1349",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "it/article-quitter-salariat.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "it/article-quitter-salariat.html",
+        "sha256": "d38971f5f7b35979427630015fb636b0d8fe3997d7cac54c58b8afaba4532a71",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "it/article-reconversion-45-ans.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "it/article-reconversion-45-ans.html",
+        "sha256": "6fd69d3efdee752c07352b2ed86e8e0c155ed50dee58c8d16d9ac6a012eba78b",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "it/article-rejoindre-iad-etranger.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "it"
+        ],
+        "sha256": "1373d795d5339d429d2129a831d0e4530d9315da27a3587eb1646bc879f3e6f0",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/article-suivi-vendeur-sans-visite.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "it/article-suivi-vendeur-sans-visite.html",
+        "sha256": "68e67e2ecf979f4ef0c49a4787aee90c4d251d839ff9b71e1dc7149e507cb305",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "it/article-teletravail-immo.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "it/article-teletravail-immo.html",
+        "sha256": "9905ba464da0035f32de94ec785b83c5e2f717f46c0866a0c1d70c31725ee113",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "it/changer-reseau-immobilier.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "it/changer-reseau-immobilier.html",
+        "sha256": "9f9043075fe9721bc0147376c6fd850a9edd8dff54c3e12a4224162e33bca87f",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "it/combien-gagne-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/combien-gagne-mandataire-iad.html",
+        "sha256": "84cfc930282755b4301c64d56fddc8cb529bc95ffcdf12a416110834ad93df04",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/budgets.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "eaadd14abc0a7049d3d6bfc832234ab3dd8f6ece22c73b475d792e4d32cc62f7",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "tool"
+        ],
+        "sha256": "5e3e88373302fd581fcbd582d50a2c7798d0f02fefbb91a415dfd79588bc09c0",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "cta"
+        ],
+        "sha256": "e3c66d95f5a5d988fee93b6bd65e442d56417fa42a354667bf27448ab1210e8e",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/devenir-conseiller-immobilier-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/devenir-conseiller-immobilier-iad.html",
+        "sha256": "1617ddee54b3245738782c15277a741e9f7971f4a59c76a34e6bf07b8307b023",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/dispositifs.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/dispositifs.html",
+        "sha256": "c6c988ef7b56c625e045072fbc5a218eb21fbd6e1ad2526912a30b15003cc23a",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ it:'[^\\n]*",
+        "sha256": "1d2a3bd3991f23066c3bf033409312bf6c6812707f1bcf44f6d1c03ff229fdfa",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/guide-1-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/guide-1-mandataire-iad.html",
+        "sha256": "c6559cf3dca5ecb1136e3a588a489d8d40c3b66a4249982c5d1a70bcd9c833ea",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/guillaume-roque.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/guillaume-roque.html",
+        "sha256": "3704eaa726cd8c9c4eb3891c2662b73fe4bb830146b95906ea04b66653f12c83",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "it",
+          "bio"
+        ],
+        "sha256": "442fa7dcebef22bc680220202ff008fdc846681f494e0089f18ed470456593c3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "area",
+          0
+        ],
+        "sha256": "892ec49b14d22fb7e9b09d9058a765f0d71f7667a105809823364c7fc6b2d939",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/iad-narbonne-aude.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "area"
+        ],
+        "sha256": "b11cb52915c21210d567237f8b2db0de808e086b6ae83b49cc7d4888790714d6",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "map"
+        ],
+        "sha256": "5e2943e179d0b26a6aaacac61c375457b0da9d43abd2b27b3d28276aa30abdc8",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/iad-vs-autres-reseaux-mandataires.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "networks"
+        ],
+        "sha256": "fa8191ff39c754da141d182a453074ae7e02283987a1f0971c501101aa1d75ff",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "table"
+        ],
+        "sha256": "0442188954e9386e7ffa66d1ea0dfcd3a5ba193eab58e4252b13224f927d495e",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "extra"
+        ],
+        "sha256": "90ba2b01ec2c86c232baf6bfaca1989f9266f8a144c42e80237241688435dcb4",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/index.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "it/index.html",
+        "sha256": "63bd3f3671138eb1287244b042d3a9c9e5fe9564b9d9d9d66183a58033ec7718",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "it/mandataire-iad-ou-agent-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/mandataire-iad-ou-agent-immobilier.html",
+        "sha256": "8ed09f61a3c5e45aae62c630c80d7c0c095fb51bf31c2c614af7d5b82e1e3ffb",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "f15c6d290939d5909f4ade4d3e85e85ef8edaf9b079a09b589e07222014cbeda",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "method"
+        ],
+        "sha256": "565fabfe46d36dace3b61dc76b1b0a5a48a6dbdb0836920797ae4c1cf6bf692a",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "desc"
+        ],
+        "sha256": "ca9b346df0ed10bfa0fcc8dcac06c90163a4739b9f4a1bf4d5c8cac806fdfee8",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/mentions-legales.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/mentions-legales.html",
+        "sha256": "504577f638fd040dbab98de811f0c6e4f7c0ebe06ceba06fca099f2821f1a3e2",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/parcours-reconversion.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/reconversion.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "2b68bd94362860f0c24181719cbc8b16a0ce1c6690ee4e5513dc26eb947cf5dc",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/presentation-opportunites-affaires.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "it/presentation-opportunites-affaires.html",
+        "sha256": "dbebe1b015a0eb5cbb616d5dced1e9b398b3a24a6e8fe829204e5d8322156d3a",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "it/rejoindre-iad-france-international.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "it/rejoindre-iad-france-international.html",
+        "sha256": "e846ccfbd177527cafa34e01db21f584b2ecbf5ea637a8742033934770a5992d",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "it/ressources.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/ressources.html",
+        "sha256": "ddbd482e44b34c0bd5296b5f494017bb38a10857cac273d96de548296c2f818d",
+        "day": "2026-11-30"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "it",
+          0
+        ],
+        "sha256": "893e2353452af82071071436907becc669d97e46c9d3b3419d80afd2e704d2d8",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "it",
+          0
+        ],
+        "sha256": "221819eaa8c1c90e2da1878ba2e134309d46f08ea4a705aa4c1176969f13781f",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "it",
+          0
+        ],
+        "sha256": "beaf0ab99e34e19fcb4f4f2c56f3ba68a7b8260af3717bae9bd6686d87c4a231",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "it",
+          0
+        ],
+        "sha256": "41cfc248c42dc7859855af2909483c680f5d5ee057cccd3b3d5de2c8dfd9c88e",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "area",
+          0
+        ],
+        "sha256": "892ec49b14d22fb7e9b09d9058a765f0d71f7667a105809823364c7fc6b2d939",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "it",
+          "networks",
+          0
+        ],
+        "sha256": "697a39031a87af28ddcddd69338d8b798e45452f29a8cd20ba769cdcfdfbcda6",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "it/statut-demarches-mandataire-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "it/statut-demarches-mandataire-immobilier.html",
+        "sha256": "570e0de2cb5b7c485122ea92ee2e9fa62f3fb624b953f5ce5bb944b94a806d07",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/titles.json",
+        "keys": [
+          "statut-demarches-mandataire-immobilier",
+          2
+        ],
+        "sha256": "adcd0dce0e8d75742c519af7878453fdc7597d2a504309dc85ac4c1afe15d2f1",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "mandataire-iad-ou-agent-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "mandataire-iad-ou-agent-immobilier.html",
+        "sha256": "08190300f6726cd2eb4e644e7baf72df0a761fd2df89ced7f0425f5e9eb9fa15",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "method"
+        ],
+        "sha256": "79e7d60463a6aa38dba85afcefea2e568348e4d96b449039c20a007be4d971da",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "mentions-legales.html": {
+    "day": "2026-09-28",
+    "sources": [
+      {
+        "file": "mentions-legales.html",
+        "sha256": "8a5f5958d72d3483e36837dd0216c1ba8f188027a0f14425eebfb77478785266",
+        "day": "2026-09-28"
+      }
+    ]
+  },
+  "parcours-equipe.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "parcours-equipe.html",
+        "sha256": "655b3e2a9ae96862fc4756d18b941c7896d481a2d65567f6a5a3c1f8f90585c1",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "parcours-international.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "parcours-international.html",
+        "sha256": "71ac34edccf61fc33e8b0ca2e73e4b0a6ae82d2caeb25166c3581b98a0ea435b",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "parcours-mandataire.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "parcours-mandataire.html",
+        "sha256": "4617c28ab8d18d0ec7cb05bd572cf4a84c05a4094bc127aa6038f2e0ac8597a9",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "parcours-reconversion.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "parcours-reconversion.html",
+        "sha256": "b6a28b48e97cd02dc0f2e549b250cf3478e721c4bdc5474a7806a5b1c51c5af3",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "preparer-mon-projet.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "preparer-mon-projet.html",
+        "sha256": "9e902367f809e7ab0764dd47e039fc10aa7913062920d0e1931a069cb5b3b787",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "presentation-opportunites-affaires.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "presentation-opportunites-affaires.html",
+        "sha256": "c8cf75a4cfdb507e57c53ea08e6c698cdb960520dfc2dd01f0af6dd1d3c5f276",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "pt/article-changer-reseau-mandats-commissions.html": {
+    "day": "2026-09-28",
+    "sources": [
+      {
+        "file": "pt/article-changer-reseau-mandats-commissions.html",
+        "sha256": "71f9c97b49cbd4693716a38599903695b9a6996f2dbfcdd0657a34cadf6b6a38",
+        "day": "2026-09-28"
+      }
+    ]
+  },
+  "pt/article-changer-reseau-rc-pro.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "pt"
+        ],
+        "sha256": "9d031c0dc02b2af306840eb5bfbe2e21079590f0ef8eee5db512a5c9307cead7",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-choisir-accompagnement-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/article-choisir-accompagnement-immobilier.html",
+        "sha256": "ad2085bb364640f3e7061aeba136c0b40a760099848ec36412d863fd0a0c30f6",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-conseiller-immobilier-sans-diplome.html": {
+    "day": "2026-09-21",
+    "sources": [
+      {
+        "file": "pt/article-conseiller-immobilier-sans-diplome.html",
+        "sha256": "ddd3b15599ccd9bb73e00435b358c6875c9976ec5e74fa5f4c28e2ed1f100973",
+        "day": "2026-09-21"
+      }
+    ]
+  },
+  "pt/article-delai-revenus.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/article-delai-revenus.html",
+        "sha256": "a02c658f6cbc7bbed300ee45b9996df9620f1cf779dc39715926b6b9f0a70027",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "pt",
+          "delay"
+        ],
+        "sha256": "de0e7a9e564397f84ea305827b39fe3a5778e80175098a133061fd804b9fcd1d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-double-activite-immobilier-organiser-semaine.html": {
+    "day": "2026-11-09",
+    "sources": [
+      {
+        "file": "pt/article-double-activite-immobilier-organiser-semaine.html",
+        "sha256": "c93a1217c2ab07e87f3a7130fcd64a1b9c651b7081f65b846c4c3bcc68535ea2",
+        "day": "2026-11-09"
+      }
+    ]
+  },
+  "pt/article-iad-mlm.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "pt"
+        ],
+        "sha256": "4a321a7e60410d363f13749d2649a305d7766a5c2865301fec3b0c851bb39474",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-iad-safti.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "pt"
+        ],
+        "sha256": "0072360ebe891638c32764fb8fbfa7c778271e62891c8852030970f6353c1480",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-idees-recues.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "pt/article-idees-recues.html",
+        "sha256": "4052fcb1a6484d8359dbc46d7bc7b2b9d5861f04f8694165403e86cb3997561e",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "pt/article-indicateurs-suivi-activite-conseiller-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/article-indicateurs-suivi-activite-conseiller-immobilier.html",
+        "sha256": "8af29de33cf29531c35c257512ecfe18ed5e28fb6b39b57505ab062204d8f584",
+        "day": "2026-11-08"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "pt",
+          "delay",
+          7
+        ],
+        "sha256": "6985d85d0f60690a48fec1d40a8edfb1e5bb3852db203f08ae0a7cabb3651b40",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-integration-nouveau-reseau-immobilier-30-jours.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/article-integration-nouveau-reseau-immobilier-30-jours.html",
+        "sha256": "461137fbbdeeea1da2a39ac5ca64bf849f1c5ce73c55dcd1f1d055dad4060ed1",
+        "day": "2026-11-16"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "pt",
+          "delay",
+          8
+        ],
+        "sha256": "6df603a1516fe5e592330a814bc5ad83b59595890aed577fec1307b777b7d5ec",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-lire-bareme-honoraires-reseau-immobilier.html": {
+    "day": "2026-11-30",
+    "sources": [
+      {
+        "file": "pt/article-lire-bareme-honoraires-reseau-immobilier.html",
+        "sha256": "188c60b1e444eb9553838feab64d1b12d95a4d1f99821fb7ddd16888d53b8ba7",
+        "day": "2026-11-30"
+      }
+    ]
+  },
+  "pt/article-organiser-formation-conseiller-immobilier-independant.html": {
+    "day": "2026-11-23",
+    "sources": [
+      {
+        "file": "pt/article-organiser-formation-conseiller-immobilier-independant.html",
+        "sha256": "45379206c944c0f09f9b40411542eae842d53319d9805bc5cc896f8c15c373bc",
+        "day": "2026-11-23"
+      }
+    ]
+  },
+  "pt/article-parrainage.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "pt/article-parrainage.html",
+        "sha256": "b1561fd1f4f7b96cd83e877caf6b7ef23b6d9f456bae9e63e915aa2e0df3b44a",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "pt/article-quitter-salariat.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "pt/article-quitter-salariat.html",
+        "sha256": "e36b1ff297d8839686c5e4e18c4646dafdd7907402819dcb839a157c52212b7b",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "pt/article-reconversion-45-ans.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "pt/article-reconversion-45-ans.html",
+        "sha256": "223974ec8f0c9b2d5430fe6e946f29a939ea7f7644713d47b948a3e8ad94ffa0",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "pt/article-rejoindre-iad-etranger.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "pt"
+        ],
+        "sha256": "9616abc913dd886b7bc5cea74c0e23382f92031dce6550da3a7a89ea77852c8b",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/article-suivi-vendeur-sans-visite.html": {
+    "day": "2026-09-14",
+    "sources": [
+      {
+        "file": "pt/article-suivi-vendeur-sans-visite.html",
+        "sha256": "cbddfc1cb3da2bedca5bccefc86e2ff0741424af5de53158581b54dadb6c5ee6",
+        "day": "2026-09-14"
+      }
+    ]
+  },
+  "pt/article-teletravail-immo.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "pt/article-teletravail-immo.html",
+        "sha256": "daec2f72f235b0fde92220b886f86a091c8422011588888daa8591bd4bc681a7",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "pt/changer-reseau-immobilier.html": {
+    "day": "2026-10-29",
+    "sources": [
+      {
+        "file": "pt/changer-reseau-immobilier.html",
+        "sha256": "465bba2381ee5db7fcaa1948825be2bbd789b12eda53b7451d1da5ab18526d77",
+        "day": "2026-10-29"
+      }
+    ]
+  },
+  "pt/combien-gagne-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/combien-gagne-mandataire-iad.html",
+        "sha256": "fc8d6371d5c2b4b70a508451dc956c63046107ded93ec01ce76ca9893dfcd53d",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/budgets.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "ab794ee44254823c0ff8e86ad49c56221ffc95cc276054afc850049ba3071644",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "tool"
+        ],
+        "sha256": "f38302f7d69974c96d1bbac050d87afb8ea6f5e57fa338cded6b8e3b9e87825f",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "cta"
+        ],
+        "sha256": "b014a0950b9011848ee2ec1508ebfb15a761faa15ed2f73bf0c8b5f2db6d954d",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/devenir-conseiller-immobilier-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/devenir-conseiller-immobilier-iad.html",
+        "sha256": "bb479a40b06673b3ec9b25e6771289a195e356fcebce93fd90ab7bd90afcf618",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/dispositifs.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/dispositifs.html",
+        "sha256": "8aa13259babf849da0322d3d8faaceda9f98ca4a0a702cb8f5722b3ef88fcede",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ pt:'[^\\n]*",
+        "sha256": "e5522e96ef008a4a1607fbba30352d288836249708bb6de229e37907cec92849",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/guide-1-mandataire-iad.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/guide-1-mandataire-iad.html",
+        "sha256": "02d31025883ee4b722aff79abbc5c0105e46b511a16ab18cdac7cdd47ce978c7",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/guillaume-roque.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/guillaume-roque.html",
+        "sha256": "3abece671b88eb06ad06e19f2f426597eee801594d6f40134551cfbba0d51570",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/careers.json",
+        "keys": [
+          "pt",
+          "bio"
+        ],
+        "sha256": "6a3f5f84b344dc9f42cb36eb1c8883798b795b969d9824e4e5a4a4e7947c3946",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "area",
+          0
+        ],
+        "sha256": "b788c21688f2912cd22b53a5e5d16dd0b8242947b6ead6280b1a787e2bf8fb9c",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/iad-narbonne-aude.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "area"
+        ],
+        "sha256": "d12ac65b638893de87fe9dcb34bd4d23b3eae055fa1202c1f453c4cc08309188",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "map"
+        ],
+        "sha256": "59656c3d446ac944cb6aca94b531a109cc41c2986e369a58c66f38fcfc816f7b",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/iad-vs-autres-reseaux-mandataires.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "networks"
+        ],
+        "sha256": "58eed62a69d796199e80524e5d76668f3c8fcc2be58f8c9bd466e803c0989bcc",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "table"
+        ],
+        "sha256": "c0462be49672b7ba31351e3d737aabcc6471680ebe67909afb03e73ba7ab521d",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "extra"
+        ],
+        "sha256": "e4b5859fe79d3fe39efb1188c1c4c11297cd8341a6df2f3504c0133f55925a86",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/index.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "pt/index.html",
+        "sha256": "b08575d99bf1db427389b6202ff7035c869b34a34625609450b1b5fca3e8356d",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "pt/mandataire-iad-ou-agent-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/mandataire-iad-ou-agent-immobilier.html",
+        "sha256": "001816069c8e28709d0af7a145f54fede3d553f22d9dcb6af10b507124fece2b",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/comparisons.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "ba772d890c1cba36408a10c955ca6772b66e385490a7d2fe6584bcc18aeebeb5",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "method"
+        ],
+        "sha256": "af31107cbc5a97afe9cbb28df17766b0151ee788986373f8d731297538bd30dc",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "desc"
+        ],
+        "sha256": "bb231383870e1c38d38b9e43be5087e3b68315c8f7c4f2114de51ca03b72a185",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/mentions-legales.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/mentions-legales.html",
+        "sha256": "1e06a29654619990d7865558012e469b25d75a39e324903a36b98479af1a55dc",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/parcours-reconversion.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "i18n/reconversion.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "bf7e0e91e8b07ba3af3e83eec1228be2be9c0cd88563cb4dc5370635a2f2a702",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/presentation-opportunites-affaires.html": {
+    "day": "2026-12-14",
+    "sources": [
+      {
+        "file": "pt/presentation-opportunites-affaires.html",
+        "sha256": "966354ff1d327d5c72a8dc65dd97fcb1d552e4ef4d873f087d2d5217c30576a0",
+        "day": "2026-12-14"
+      }
+    ]
+  },
+  "pt/rejoindre-iad-france-international.html": {
+    "day": "2026-12-12",
+    "sources": [
+      {
+        "file": "pt/rejoindre-iad-france-international.html",
+        "sha256": "93e20476838abe753b9780b7252fdf722b34e18e241fff1f491f6c61cf964542",
+        "day": "2026-12-12"
+      }
+    ]
+  },
+  "pt/ressources.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/ressources.html",
+        "sha256": "ec5c5358b1e6c21c3eae02093f62204a0904a127ffadd3e6afce4a53312dd3c2",
+        "day": "2026-11-30"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "pt",
+          0
+        ],
+        "sha256": "014248ddb025681a153c303e4eefbbba38e3bfe443f51d29f3971c9e57f6cb6f",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "pt",
+          0
+        ],
+        "sha256": "ccb192e72ade94b78a5080471676eaeccfa1822ad47cffeaff3eb0047b7370e1",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "pt",
+          0
+        ],
+        "sha256": "0144ff06ccb36fd07e85598a7aaba85f4d78f3d32dd1c237b6623f8169bf9d8e",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "pt",
+          0
+        ],
+        "sha256": "83161d3b504623802514e83743b590a974c6a8f92e1fbbad77e39971fd40eb52",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "area",
+          0
+        ],
+        "sha256": "b788c21688f2912cd22b53a5e5d16dd0b8242947b6ead6280b1a787e2bf8fb9c",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/local-guides.json",
+        "keys": [
+          "pt",
+          "networks",
+          0
+        ],
+        "sha256": "29634c8f66a590a3ebb2c548fe204194576901128b3d20ce605e89071262ccb7",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "pt/statut-demarches-mandataire-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "pt/statut-demarches-mandataire-immobilier.html",
+        "sha256": "fe304eb6b46194d32b10cc5898beb4b7f6ecc87ebe1c4d6c888c5166fd67a727",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/titles.json",
+        "keys": [
+          "statut-demarches-mandataire-immobilier",
+          4
+        ],
+        "sha256": "bc445da767c89ace6b2f432d80b7aaad607a9471be807c864b1e4157254011cd",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "rejoindre-iad-france-international.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "rejoindre-iad-france-international.html",
+        "sha256": "abeafcb3fc20d1a1136a37e3a5cd975cf43ce68002caf1bfb184e67976cdd6ab",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "ressources.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "ressources.html",
+        "sha256": "7cc43a6d8b355d201f1b06d39b76890fb48d8e596d83c113a76b454384a697c3",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-safti",
+          "fr",
+          0
+        ],
+        "sha256": "1410fa00af9cb349e45d4743eeb7c028f2caac284d1a19d16d9d5669b6423bf2",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-changer-reseau-rc-pro",
+          "fr",
+          0
+        ],
+        "sha256": "8ae4dea56dd2d1911929517dccf180afd9e0ba9510d3b738e18fdc07210325bd",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-iad-mlm",
+          "fr",
+          0
+        ],
+        "sha256": "68b04c00c4512ab26836ee4d644f3b9b90fb6adcacdebf21fb430bfeff27cde0",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/guides-2026-12.json",
+        "keys": [
+          "article-rejoindre-iad-etranger",
+          "fr",
+          0
+        ],
+        "sha256": "d07670892aeaa72b379820c904bcf30f2524362dc0a9978cb2b7bda21a6ee144",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "simulateur.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "simulateur.html",
+        "sha256": "5b5b32b6673171d3f8b43941146dae26e8bc650840103a62e0f763c9255e5e69",
+        "day": "2026-12-13"
+      },
+      {
+        "file": "scripts/editorial.mjs",
+        "match": "^ if\\(slug==='simulateur'\\)[^\\n]*",
+        "sha256": "0e1ebe922dfd1051c79b59d19d7c24e7fbfafd858bff5e64246b67eca58a2365",
+        "day": "2026-12-13"
+      }
+    ]
+  },
+  "statut-demarches-mandataire-immobilier.html": {
+    "day": "2026-12-13",
+    "sources": [
+      {
+        "file": "statut-demarches-mandataire-immobilier.html",
+        "sha256": "6bd7228047599f5c4d992699fa8783bf6bf40054efe35ad1a194c55eafabe5b1",
+        "day": "2026-12-13"
+      }
+    ]
+  }
+}
