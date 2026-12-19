@@ -56,3 +56,21 @@ export function performance(html,root,name,lang){
  }
  return html;
 }
+
+// Called after the last page-specific styles, including confirmation-page fonts.
+export function designFixes(html,root){
+ if(!html.includes('</head>') || html.includes('/assets/apple-design-fixes.css'))return html;
+ const href='/assets/apple-design-fixes.css';
+ const link='<link rel="stylesheet" href="'+href+'">';
+ let styles=link;
+ if(html.includes('<style data-critical>')){
+  // Keep the first render stable without adding a blocking stylesheet.
+  const classes=new Set([...html.matchAll(/\bclass="([^"]+)"/g)].flatMap(m=>m[1].split(/\s+/)));
+  const css=readFileSync(join(root,href),'utf8').replace(/\/\*[\s\S]*?\*\//g,'');
+  const rules=critical(css,classes);
+  if(rules && !/<\/style/i.test(rules)){
+   styles='<style data-design-critical>'+rules+'</style><link rel="stylesheet" href="'+href+'" media="print" onload="this.media=\'all\';this.onload=null"><noscript>'+link+'</noscript>';
+  }
+ }
+ return html.replace('</head>',()=>styles+'<script src="/assets/apple-design-fixes.js" defer></script></head>');
+}

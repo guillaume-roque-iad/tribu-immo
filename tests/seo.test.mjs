@@ -138,7 +138,7 @@ test('homepage retains booking and project summary without the calculator script
   assert.match(html,/name="message"/);
   assert.match(html,/<style data-critical>/);
   assert.match(html,/<noscript><link rel="stylesheet"/);
-  assert.equal(html.replace(/<noscript>[\s\S]*?<\/noscript>/g,'').match(/<link rel="stylesheet"/g)?.length,1);
+  assert.equal(html.replace(/<noscript>[\s\S]*?<\/noscript>/g,'').match(/<link rel="stylesheet"/g)?.length,2);
   assert.match(read('site.js'),/recruitment-project/);
   assert.match(read('preparer-mon-projet.html'),/projet-recrutement\.[\da-f]+\.js/);
 });
@@ -259,4 +259,18 @@ test('the cookie notice opens the correct section in each language',()=>{
     const home=read(prefix+'index.html');
     assert.ok(home.includes('href="/'+target+'#cookies"'),lang);
   }
+});
+
+test('Design corrections are last and unique on every generated page',()=>{
+ for(const lang of ['','de/','en/','es/','it/','pt/']){
+  for(const name of readdirSync(lang||'.').filter(n=>n.endsWith('.html'))){
+   const html=read(lang+name);
+   if(!html.includes('</head>'))continue;
+   const head=html.split('</head>')[0].replace(/<noscript>[\s\S]*?<\/noscript>/g,'');
+   const css='/assets/apple-design-fixes.css';
+   assert.equal(head.split(css).length,2,lang+name);
+   assert.ok(head.lastIndexOf(css)>Math.max(head.lastIndexOf('</style>'),head.lastIndexOf('<link rel="stylesheet"')),lang+name);
+   assert.equal(head.split('<script src="/assets/apple-design-fixes.js" defer></script>').length,2,lang+name);
+  }
+ }
 });

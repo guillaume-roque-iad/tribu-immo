@@ -1,3 +1,4 @@
+import { designFixes } from './performance.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -36,10 +37,11 @@ function addManagerLink(html, name) {
 for (const language of ['', 'de', 'en', 'es', 'it', 'pt']) {
   const directory = path.join(root, language);
   for (const name of fs.readdirSync(directory)) {
-    if (!name.endsWith('.html') || (!language && excluded.has(name))) continue;
+    if (!name.endsWith('.html')) continue;
     const filename = path.join(directory, name);
     const html = fs.readFileSync(filename, 'utf8');
-    const updated = addManagerLink(html, language ? path.join(language, name) : name);
+    const page = !language && excluded.has(name) ? html : addManagerLink(html, language ? path.join(language, name) : name);
+    const updated = designFixes(page, root);
     if (updated !== html) fs.writeFileSync(filename, updated);
   }
 }
