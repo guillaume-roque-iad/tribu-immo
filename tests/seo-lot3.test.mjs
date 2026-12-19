@@ -35,7 +35,9 @@ test('Initial layout, deferred CSS with fallback, and consent bootstrap',()=>{
   assert.doesNotMatch(doc,/<script[^>]*analytics\./);
   assert.match(doc,/IAD_ICONS-09-v1.webp/);
   const links=doc.replace(/<noscript>[\s\S]*?<\/noscript>/g,'').match(/<link rel="stylesheet"[^>]+>/g);
-  assert.ok(links?.length);
+  assert.ok(links?.length > 1);
+  assert.equal(links.pop(), '<link rel="stylesheet" href="/assets/apple-design-fixes.css">');
+  assert.ok(doc.includes('<script src="/assets/apple-design-fixes.js" defer></script></head>'));
   for(const tag of links){
    assert.match(tag,/media="print" onload=/);
    assert.ok(doc.includes('<noscript><link rel="stylesheet" '+tag.match(/href="[^"]+"/)[0]+'></noscript>'));
