@@ -138,7 +138,7 @@ test('homepage retains booking and project summary without the calculator script
   assert.match(html,/name="message"/);
   assert.match(html,/<style data-critical>/);
   assert.match(html,/<noscript><link rel="stylesheet"/);
-  assert.equal(html.replace(/<noscript>[\s\S]*?<\/noscript>/g,'').match(/<link rel="stylesheet"/g)?.length,1);
+  assert.equal(html.replace(/<noscript>[\s\S]*?<\/noscript>/g,'').match(/<link rel="stylesheet"/g)?.length,2);
   assert.match(read('site.js'),/recruitment-project/);
   assert.match(read('preparer-mon-projet.html'),/projet-recrutement\.[\da-f]+\.js/);
 });

@@ -33,13 +33,19 @@ function addManagerLink(html, name) {
   return html.replace(footer, () => updatedFooter);
 }
 
+// Final shared head pass, after page-specific styles and confirmation fonts.
+function addDesignFixes(html) {
+  const assets = '<link rel="stylesheet" href="/assets/apple-design-fixes.css">\n<script src="/assets/apple-design-fixes.js" defer></script>';
+  return html.replace(assets, '').replace('</head>', assets + '</head>');
+}
+
 for (const language of ['', 'de', 'en', 'es', 'it', 'pt']) {
   const directory = path.join(root, language);
   for (const name of fs.readdirSync(directory)) {
     if (!name.endsWith('.html') || (!language && excluded.has(name))) continue;
     const filename = path.join(directory, name);
     const html = fs.readFileSync(filename, 'utf8');
-    const updated = addManagerLink(html, language ? path.join(language, name) : name);
+    const updated = addDesignFixes(addManagerLink(html, language ? path.join(language, name) : name));
     if (updated !== html) fs.writeFileSync(filename, updated);
   }
 }
