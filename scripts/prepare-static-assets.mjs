@@ -1,3 +1,4 @@
+import {destinations,migrate} from './navigation.mjs';
 import { pictures } from './pictures.mjs';
 import { discovery } from './discovery.mjs';
 import { performance } from './performance.mjs';
@@ -7,6 +8,7 @@ import { onPage } from './on-page.mjs';
 // deployed CSS, script and selected visual an immutable, content-addressed URL.
 import {generateGuides} from './guides.mjs';
 generateGuides();
+destinations();
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { basename, extname, join } from 'node:path';
@@ -192,6 +194,7 @@ for (const language of languages) {
         (_,file) => { styles.push(readFileSync(join(root,file+'.css'),'utf8')); return ''; });
       if (styles.length) html = html.replace('</head>', () => '<style data-home-forms>'+styles.join('\n')+'</style></head>');
     }
+    html=migrate(html,language||"fr",name);
     html=pictures(html).replace(/src="\/analytics\.js(?:\?[^"]*)?"/g,'src="/consent.js"');
     html=html.replace(/<img [^>]*src="\/assets\/optimized\/IAD_ICONS-09-v1\.png"[^>]*>/g,
       img=>'<picture><source type="image/webp" srcset="/assets/optimized/IAD_ICONS-09-v1.webp">'+img+'</picture>');

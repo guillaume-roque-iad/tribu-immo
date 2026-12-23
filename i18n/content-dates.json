@@ -223,7 +223,7 @@
     ]
   },
   "couts-et-revenus.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "couts-et-revenus.html",
@@ -235,6 +235,14 @@
         "match": "^ if\\(slug==='couts-et-revenus'\\)[^\\n]*",
         "sha256": "0909770fa5b3717f06da7a357e2a7557d94d4a7ece80802e860e358c510a38b7",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -465,7 +473,7 @@
     ]
   },
   "de/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "de/combien-gagne-mandataire-iad.html",
@@ -497,6 +505,14 @@
         ],
         "sha256": "57833aa4ebe361772bd1423335cdcf80f34f02c2650c0ddd76ff67a4e385ab38",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -621,12 +637,20 @@
     ]
   },
   "de/index.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "de/index.html",
         "sha256": "37e9c7e8200e25f67f6cd7a4efe340758e5185d22d70d853a5fc20148ac9abdf",
         "day": "2026-12-14"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -677,7 +701,7 @@
     ]
   },
   "de/parcours-reconversion.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "i18n/reconversion.json",
@@ -686,6 +710,14 @@
         ],
         "sha256": "0f3731fd062030eb8717f7d50b4b965fb7b23f4189abc0c56043110184be59dd",
         "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -719,7 +751,7 @@
     ]
   },
   "de/ressources.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "de/ressources.html",
@@ -765,6 +797,14 @@
         ],
         "sha256": "b3714bf232f18c2b3582ce04076217422661e270e3bed3947eba3ba670cad343",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1050,7 +1090,7 @@
     ]
   },
   "en/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "en/combien-gagne-mandataire-iad.html",
@@ -1082,6 +1122,14 @@
         ],
         "sha256": "71f5a4e929b8d8adcc146555dca0cbca2d2fb45190be23c7960b5f849c8d447a",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1206,12 +1254,20 @@
     ]
   },
   "en/index.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "en/index.html",
         "sha256": "e4cf509c431a3319ca3f25bcec4cc95413eb7f7bd21931d4824956d9fbb2d951",
         "day": "2026-12-14"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1262,7 +1318,7 @@
     ]
   },
   "en/parcours-reconversion.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "i18n/reconversion.json",
@@ -1271,6 +1327,14 @@
         ],
         "sha256": "61a40b5a76af8f41149aa777b0b592f6a3c7f9390537d421bbb07643f16fd51b",
         "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1304,7 +1368,7 @@
     ]
   },
   "en/ressources.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "en/ressources.html",
@@ -1350,6 +1414,14 @@
         ],
         "sha256": "5f9bfde2b91e19d984d370d8db2da378c076e640cd663a6818080c1703864b5c",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1599,7 +1671,7 @@
     ]
   },
   "es/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "es/combien-gagne-mandataire-iad.html",
@@ -1631,6 +1703,14 @@
         ],
         "sha256": "0734fa415ae993138fc0ac115af1caba07fcadadcf7e79304ab460bb9e820ceb",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1755,12 +1835,20 @@
     ]
   },
   "es/index.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "es/index.html",
         "sha256": "e8736c1c93dabeb9c371cd4efa503c7a859b1c2051a207cdf7f7d9d7e1524b68",
         "day": "2026-12-14"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1811,7 +1899,7 @@
     ]
   },
   "es/parcours-reconversion.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "i18n/reconversion.json",
@@ -1820,6 +1908,14 @@
         ],
         "sha256": "91a9a649ffcbdd0008569de1c52abbc3c5275efa10b83eb9a49dd756ec4c963f",
         "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1853,7 +1949,7 @@
     ]
   },
   "es/ressources.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "es/ressources.html",
@@ -1899,6 +1995,14 @@
         ],
         "sha256": "a9e009d5dd73f6d5f9a078b41ce252d2cb9b2697d9408205811e1a5870fdb41e",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -1984,12 +2088,20 @@
     ]
   },
   "index.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "index.html",
         "sha256": "0a5e4d6df4ba3cc688cfa2a66f8c6a9b1428ee8cf177446370acd999ab04bd18",
         "day": "2026-12-14"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -2220,7 +2332,7 @@
     ]
   },
   "it/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "it/combien-gagne-mandataire-iad.html",
@@ -2252,6 +2364,14 @@
         ],
         "sha256": "e3c66d95f5a5d988fee93b6bd65e442d56417fa42a354667bf27448ab1210e8e",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -2376,12 +2496,20 @@
     ]
   },
   "it/index.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "it/index.html",
         "sha256": "63bd3f3671138eb1287244b042d3a9c9e5fe9564b9d9d9d66183a58033ec7718",
         "day": "2026-12-14"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -2432,7 +2560,7 @@
     ]
   },
   "it/parcours-reconversion.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "i18n/reconversion.json",
@@ -2441,6 +2569,14 @@
         ],
         "sha256": "1f09cc2c7a98d8c507a28622b78924360719553bb21267b82f47202ed635192d",
         "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -2474,7 +2610,7 @@
     ]
   },
   "it/ressources.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "it/ressources.html",
@@ -2520,6 +2656,14 @@
         ],
         "sha256": "697a39031a87af28ddcddd69338d8b798e45452f29a8cd20ba769cdcfdfbcda6",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -2571,42 +2715,74 @@
     ]
   },
   "parcours-equipe.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "parcours-equipe.html",
         "sha256": "655b3e2a9ae96862fc4756d18b941c7896d481a2d65567f6a5a3c1f8f90585c1",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
   "parcours-international.html": {
-    "day": "2026-12-12",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "parcours-international.html",
         "sha256": "71ac34edccf61fc33e8b0ca2e73e4b0a6ae82d2caeb25166c3581b98a0ea435b",
         "day": "2026-12-12"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
   "parcours-mandataire.html": {
-    "day": "2026-12-12",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "parcours-mandataire.html",
         "sha256": "4617c28ab8d18d0ec7cb05bd572cf4a84c05a4094bc127aa6038f2e0ac8597a9",
         "day": "2026-12-12"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
   "parcours-reconversion.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "parcours-reconversion.html",
         "sha256": "b6a28b48e97cd02dc0f2e549b250cf3478e721c4bdc5474a7806a5b1c51c5af3",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -2857,7 +3033,7 @@
     ]
   },
   "pt/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "pt/combien-gagne-mandataire-iad.html",
@@ -2889,6 +3065,14 @@
         ],
         "sha256": "b014a0950b9011848ee2ec1508ebfb15a761faa15ed2f73bf0c8b5f2db6d954d",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -3013,12 +3197,20 @@
     ]
   },
   "pt/index.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "pt/index.html",
         "sha256": "b08575d99bf1db427389b6202ff7035c869b34a34625609450b1b5fca3e8356d",
         "day": "2026-12-14"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -3069,7 +3261,7 @@
     ]
   },
   "pt/parcours-reconversion.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "i18n/reconversion.json",
@@ -3078,6 +3270,14 @@
         ],
         "sha256": "6b9d09209bc2d76f93bc2c19e8205f2f510d40bc9df0fef455084fc2cea9d1c9",
         "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -3111,7 +3311,7 @@
     ]
   },
   "pt/ressources.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "pt/ressources.html",
@@ -3157,6 +3357,14 @@
         ],
         "sha256": "29634c8f66a590a3ebb2c548fe204194576901128b3d20ce605e89071262ccb7",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -3199,7 +3407,7 @@
     ]
   },
   "ressources.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-23",
     "sources": [
       {
         "file": "ressources.html",
@@ -3225,6 +3433,14 @@
         ],
         "sha256": "8ae4dea56dd2d1911929517dccf180afd9e0ba9510d3b738e18fdc07210325bd",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
       }
     ]
   },
@@ -3253,5 +3469,161 @@
         "day": "2026-12-13"
       }
     ]
+  },
+  "la-tribu.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "recommander.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "fr"
+        ],
+        "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "en/la-tribu.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "en/recommander.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "en"
+        ],
+        "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "es/la-tribu.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "es/recommander.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "es"
+        ],
+        "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "it/la-tribu.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "it/recommander.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "it"
+        ],
+        "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "de/la-tribu.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "de/recommander.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "de"
+        ],
+        "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "pt/la-tribu.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
+  },
+  "pt/recommander.html": {
+    "sources": [
+      {
+        "file": "i18n/navigation.json",
+        "keys": [
+          "pt"
+        ],
+        "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
+        "day": "2026-12-23"
+      }
+    ],
+    "day": "2026-12-23"
   }
 }

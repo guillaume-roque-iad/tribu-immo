@@ -9,7 +9,7 @@
 
 /* Sur certains navigateurs tactiles, :active attend la fin du geste. */
 (() => {
-  const buttons = '.btn, .fsub, .project-button, .insight-button, .article-cta-btn, .menu-toggle, .hero-new .actions-decision > a, .newsletter-fields button, .bc-btn button, .propertips-feature-cta';
+  const buttons = '.ti-btn, .ti-burger, .btn, .fsub, .project-button, .insight-button, .article-cta-btn, .menu-toggle, .hero-new .actions-decision > a, .newsletter-fields button, .bc-btn button, .propertips-feature-cta';
   let pressed;
   const clear = () => {
     pressed?.removeAttribute('data-touch-pressed');

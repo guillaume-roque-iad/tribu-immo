@@ -41,19 +41,21 @@ const html=(file)=>({file});
 // exact record(s) that contribute to that page, not all changes to a dictionary.
 export function sourcesFor(name,lang){
  const slug=name.slice(0,-5), prefix=lang==='fr'?'':lang+'/';
+ if(['la-tribu','recommander'].includes(slug))return [json('navigation',lang)];
  if(Object.hasOwn(generated,slug)){
    const records=[json('guides-2026-12',slug,lang)];
    if(lang==='fr')records.push(html('scripts/articles/'+slug+'.html'));
    return records;
  }
- if(lang!=='fr' && slug==='parcours-reconversion')return [json('reconversion',lang)];
+ if(lang!=='fr' && slug==='parcours-reconversion')return [json('reconversion',lang),json('navigation',lang)];
  if(lang!=='fr' && slug==='iad-narbonne-aude')return [json('local-guides',lang,'area'),json('local-guides',lang,'map')];
  if(lang!=='fr' && slug==='iad-vs-autres-reseaux-mandataires')return ['networks','table','extra'].map(k=>json('local-guides',lang,k));
  const result=[html(prefix+name)];
+ if(['index','ressources'].includes(slug)||lang==='fr'&&(slug.startsWith('parcours-')||slug==='couts-et-revenus'))result.push(json('navigation',lang));
  if(['article-parrainage','rejoindre-iad-france-international'].includes(slug))result.push(json('merged-guides',slug,lang));
  const section=(file,match)=>result.push({file,match});
  if(lang!=='fr'){
-   if(slug==='combien-gagne-mandataire-iad')result.push(json('budgets',lang),json('local-guides',lang,'tool'),json('local-guides',lang,'cta'));
+   if(slug==='combien-gagne-mandataire-iad')result.push(json('navigation',lang),json('budgets',lang),json('local-guides',lang,'tool'),json('local-guides',lang,'cta'));
    if(slug==='article-delai-revenus')result.push(json('careers',lang,'delay'));
    if(slug==='guillaume-roque')result.push(json('careers',lang,'bio'),json('local-guides',lang,'area',0));
    if(slug.startsWith('article-indicateurs-'))result.push(json('careers',lang,'delay',7));

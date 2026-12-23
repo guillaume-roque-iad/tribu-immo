@@ -30,7 +30,7 @@ test('Initial layout, deferred CSS with fallback, and consent bootstrap',()=>{
  for(const route of ['index','devenir-conseiller-immobilier-iad','simulateur']){
   const doc=read(route+'.html');
   assert.match(doc,/<style data-critical>[^<]*\.team-signature/);
-  assert.match(doc,/<span class="menu-hamburger"/);
+  assert.match(doc,/<button class="ti-burger"/);
   assert.match(doc,/consent\.[a-f0-9]+\.js/);
   assert.doesNotMatch(doc,/<script[^>]*analytics\./);
   assert.match(doc,/IAD_ICONS-09-v1.webp/);

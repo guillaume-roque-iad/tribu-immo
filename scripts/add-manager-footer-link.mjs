@@ -1,3 +1,4 @@
+import {navigation} from './navigation.mjs';
 import { designFixes } from './performance.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -41,7 +42,7 @@ for (const language of ['', 'de', 'en', 'es', 'it', 'pt']) {
     const filename = path.join(directory, name);
     const html = fs.readFileSync(filename, 'utf8');
     const page = !language && excluded.has(name) ? html : addManagerLink(html, language ? path.join(language, name) : name);
-    const updated = designFixes(page, root);
+    const updated = designFixes(navigation(page,language||"fr",name), root);
     if (updated !== html) fs.writeFileSync(filename, updated);
   }
 }

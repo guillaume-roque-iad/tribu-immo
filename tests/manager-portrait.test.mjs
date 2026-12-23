@@ -11,7 +11,7 @@ test('the manager portrait occupies one grid item on every localized homepage',(
    const section=html.match(/<section\b[^>]*id="guillaume"[^>]*>[\s\S]*?<\/section>/)?.[0];
    assert.ok(section,locale+' manager section');
    const rendered=pictures(section);
-   assert.match(rendered,/<div class="manager-layout">\s*<picture style="display:block"><source type="image\/avif"[^>]*><img\b[^>]*class="manager-photo"[^>]*><\/picture>\s*<div class="manager-copy">/,locale+' portrait and text must be the two grid items');
+   assert.match(rendered,/<div class="ti-wrap ti-me">\s*<picture style="display:block"><source type="image\/avif"[^>]*><img\b[^>]*class="manager-photo"[^>]*><\/picture>\s*<div class="manager-copy">/,locale+' portrait and text must be the two grid items');
  }
 });
 
