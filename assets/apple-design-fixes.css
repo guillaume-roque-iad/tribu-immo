@@ -176,3 +176,27 @@ p, li { text-wrap: pretty; }
     transition-duration: .2s, .2s, .25s, 0s;
   }
 }
+
+/* Vidéos de l'équipe : format d'origine (480 x 848) et affichage plus grand. */
+html body .ti-zone .ti-vids.ti-slide video {
+  width: 100%;
+  height: auto; /* annule height="848", cause du rognage */
+  aspect-ratio: 480 / 848;
+  object-fit: contain;
+}
+@media (min-width: 761px) {
+  html body .ti-zone .ti-vids.ti-slide {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px 24px;
+  }
+  html body .ti-zone .ti-vids.ti-slide > figure {
+    flex: 0 0 min(340px, calc((100% - 48px) / 3));
+  }
+}
+@media (max-width: 760px) {
+  html body .ti-zone .ti-vids.ti-slide > figure {
+    flex: 0 0 82%;
+  }
+}

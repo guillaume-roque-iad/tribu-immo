@@ -18,6 +18,7 @@ function critical(css,classes){
    if(inner)result+=selector+'{'+inner+'}';
   } else if(selector.split(',').some(branch=>{
    // Keep global rules and rules for the initial viewport, in cascade order.
+   if(branch.includes('.ti-vids.ti-slide') && !classes.has('ti-vids'))return false;
    const first=branch.match(/\.([a-zA-Z_-][\w-]*)/);
    return !first || classes.has(first[1]) || /^(menu|header|hero|team|brand|nav|language|bc-|cookie|simulator|project-|mobile|subnav)/.test(first[1]);
   })){
