@@ -1,6 +1,7 @@
 (()=>{
 const one=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const topbar=one('.ti-top'),nav=one('.ti-nav'),burger=one('.ti-burger');
+one('footer .ti-withdraw')?.addEventListener('click',()=>window.tribuRetirerConsentement());
 if(!nav||!burger)return;
 function toggle(b,on){
  b.setAttribute('aria-expanded',String(on));

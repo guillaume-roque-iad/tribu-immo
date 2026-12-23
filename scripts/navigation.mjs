@@ -11,6 +11,14 @@ const tag=(s,re)=>s.match(re)?.[0]||'';
 const plain=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 const section=(s,id)=>tag(s,new RegExp('<section[^>]* id="'+id+'"[^>]*>[\\s\\S]*?<\\/section>'));
 const exists=(l,s)=>fs.existsSync(new URL(home(l).slice(1)+s+'.html',root));
+const footerLabels={
+ fr:['Retirer mon consentement à la mesure d’audience','Consulter les avis clients','Vous souhaitez vendre un bien ?','Dispositifs iad'],
+ en:['Withdraw analytics consent','Read client reviews','Looking to sell a property?','iad programmes'],
+ es:['Retirar mi consentimiento para la medición de audiencia','Consultar las opiniones de clientes','¿Quieres vender un inmueble?','Programas iad'],
+ de:['Meine Einwilligung zur Reichweitenmessung widerrufen','Kundenbewertungen lesen','Möchten Sie eine Immobilie verkaufen?','iad-Programme'],
+ it:['Revocare il consenso alla misurazione dell’audience','Leggi le recensioni dei clienti','Vuoi vendere un immobile?','Programmi iad'],
+ pt:['Retirar o meu consentimento para a medição de audiência','Consultar as avaliações dos clientes','Quer vender um imóvel?','Programas iad']
+};
 const booking='presentation-opportunites-affaires';
 const paths=['parcours-reconversion','parcours-mandataire','parcours-equipe','parcours-international'];
 const label=(s,i)=>s.match(/<h[123][^>]*>([\s\S]*?)<\/h[123]>/)?.[1]||i;
@@ -151,8 +159,9 @@ export function navigation(html,l,name){
  const socials=(old.match(/<a [^>]*href="https:\/\/(?:www\.)?(?:linkedin|instagram)[^"]*"[^>]*>[^<]+<\/a>/g)||[]).join('');
  const [notice,privacy,honey]=copy[l].newsletter;
  const news=signup.replace('Ne pas remplir ce champ',honey).replace('vous@exemple.fr','name@example.com').replace('Votre adresse email',b[11]).replace('Votre adresse e-mail',b[11]).replace('Je m’inscris',b[12]).replace('name="locale" value="fr"','name="locale" value="'+l+'"');
+ const [withdraw,reviews,sell,programs]=footerLabels[l];
  const footer=`<footer class="ti-zone"><div class="foot"><div class="ti-wrap"><div class="ti-news" id="newsletter"><div><h3 id="newsletter-title">${b[10]}</h3><p>${notice} <a href="${base}mentions-legales">${privacy}</a></p></div>${news}</div>
- <div class="ti-grid4 ti-cols"><div><h3>${a[0]}</h3>${discover}${link('simulateur',a[11])}</div><div><h3>${a[4]}</h3>${plans}</div><div><h3>${a[9]}</h3>${team}${link('recommander',a[21])}${link('ressources',a[12])}</div><div><h3>${a[19]}</h3><a href="${base}#rejoindre">${a[20]}</a>${phone}${link('iad-narbonne-aude','Narbonne · Aude')}${socials}</div></div><div class="ti-legal">${c[6]}${legal}</div></div></div></footer><div class="ti-zone"><div class="ti-stick" hidden>${book}</div></div>`;
+ <div class="ti-grid4 ti-cols"><div><h3>${a[0]}</h3>${discover}${link('dispositifs',programs)}${link('simulateur',a[11])}</div><div><h3>${a[4]}</h3>${plans}</div><div><h3>${a[9]}</h3>${team}${link('recommander',a[21])}${link('ressources',a[12])}</div><div><h3>${a[19]}</h3><a href="${base}#rejoindre">${a[20]}</a>${phone}${link('iad-narbonne-aude','Narbonne · Aude')}<a href="https://maps.app.goo.gl/7YMDYy23162RHRKC7" target="_blank" rel="noopener">${reviews}</a><a href="https://immobiliernarbonne.com">${sell}</a>${socials}</div></div><div class="ti-legal">${c[6]}${legal}<button class="ti-withdraw" type="button">${withdraw}</button></div></div></div></footer><div class="ti-zone"><div class="ti-stick" hidden>${book}</div></div>`;
  html=html.replace(/(?:<div class="topbar">[\s\S]*?)?<header\b[\s\S]*?<\/header>/,()=>active)
   .replace(/<div class="mobile-cta">[\s\S]*?<\/div>/g,'').replace(old,()=>footer)
   .replace('</head>',()=>bundle+'</head>');
@@ -160,6 +169,7 @@ export function navigation(html,l,name){
   html=html.replace(/<body([^>]*)>/,(_,attrs)=>'<body'+(attrs.includes('class="')?attrs.replace('class="','class="ti-inner '):attrs+' class="ti-inner"')+'>');
   if(!/class="(?:seo-breadcrumb|journey-crumb|breadcrumb|fil-ariane|wrap simulator-heading)/.test(html))html=html.replace(/<main\b[^>]*>/,m=>m+'<nav class="ti-bread"><a href="'+base+'">'+a[23]+'</a> / <span aria-current="page">'+plain(label(tag(html,/<h1\b[\s\S]*?<\/h1>/),slug))+'</span></nav>');
  }
+ if(['la-tribu','recommander'].includes(slug))html=html.replace('class="article-hero"','class="article-hero ti-padded"');
  if(slug==='ressources')html=resources(html,l);
  const moves={'propertips':'recommander','vie-equipe':'la-tribu','seminaires-nationaux':'la-tribu','remuneration':'couts-et-revenus','international':'parcours-international','projet-equipe':'parcours-equipe','projet-durable':'parcours-equipe','demarrage':'parcours-reconversion'};
  html=html.replace(/href="\/(?:([a-z]{2})\/)?#([a-z-]+)"/g,(original,locale,id)=>{

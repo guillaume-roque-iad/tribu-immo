@@ -27,3 +27,24 @@ for(const dir of ['','de/','en/','es/','it/','pt/']){
   for(const i of [1,2,3,4])assert.ok(resources.includes('data-filter="'+i+'"')&&resources.includes('data-topic="'+i+'"'));
  });
 }
+
+import {readdirSync} from 'node:fs';
+test('Every shared footer offers analytics withdrawal and the three restored links',()=>{
+ const js=readFileSync('navigation.js','utf8');
+ assert.match(js,/footer \.ti-withdraw.*addEventListener\('click'.*window\.tribuRetirerConsentement\(\)/);
+ for(const dir of ['','de/','en/','es/','it/','pt/']){
+  let count=0;
+  for(const file of readdirSync(dir||'.').filter(n=>n.endsWith('.html'))){
+   const path=dir+file,html=readFileSync(path,'utf8');
+   const footer=html.match(/<footer class="ti-zone">[\s\S]*?<\/footer>/)?.[0];
+   if(!footer)continue;
+   count++;
+   assert.equal(footer.match(/<button class="ti-withdraw" type="button">[^<]+<\/button>/g)?.length,1,path);
+   assert.match(html,/<script [^>]*src="[^"]*\/consent\.[a-f0-9]+\.js"/,path);
+   for(const href of ['/'+dir+'dispositifs','https://immobiliernarbonne.com','https://maps.app.goo.gl/7YMDYy23162RHRKC7']){
+    assert.ok(footer.includes('href="'+href+'"'),path+' '+href);
+   }
+  }
+  assert.ok(count>0,dir);
+ }
+});

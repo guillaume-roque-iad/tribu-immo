@@ -196,6 +196,10 @@ for (const language of languages) {
     }
     html=migrate(html,language||"fr",name);
     html=pictures(html).replace(/src="\/analytics\.js(?:\?[^"]*)?"/g,'src="/consent.js"');
+    // Provide withdrawal on pages without analytics, without enabling measurement.
+    if(html.includes('</header>') && html.includes('</footer>') && !html.includes('src="/consent.js"') && !html.includes('window.tribuRetirerConsentement')){
+      html=html.replace('</head>','<script defer data-withdraw-only src="/consent.js"></script></head>');
+    }
     html=html.replace(/<img [^>]*src="\/assets\/optimized\/IAD_ICONS-09-v1\.png"[^>]*>/g,
       img=>'<picture><source type="image/webp" srcset="/assets/optimized/IAD_ICONS-09-v1.webp">'+img+'</picture>');
     html = html.replace(/<(?:script|link|source|img|video)\b[^>]*>/gi, tag => {

@@ -63,6 +63,7 @@
     location.reload();
   };
 
+  if (document.currentScript?.hasAttribute('data-withdraw-only')) return;
   var choix = lire();
   if (choix === 'accepte') { gtag('consent', 'update', { analytics_storage: 'granted' }); scheduleAnalytics(); masquer(); }
   else if (choix === 'refuse') { masquer(); }

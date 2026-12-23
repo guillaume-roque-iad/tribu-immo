@@ -286,3 +286,18 @@ figcaption{font-size:14px;color:var(--ink);margin-top:9px;font-weight:700}
 @media(max-width:700px){.ti-inner main>.wrap,.ti-inner main>.journey-hero>.wrap,.ti-inner main>.article-hero,.ti-inner main>.article-body,.ti-inner main>.section.wrap{width:calc(100% - 40px)!important}}
 .ti-inner.editorial main{max-width:none}
 .ti-zone .ti-nav>a[aria-current="page"]:not(.ti-btn),.ti-zone .ti-item:has(a[aria-current="page"])>button{color:#006390;text-decoration:underline;text-underline-offset:6px}
+
+.ti-zone .ti-legal .ti-withdraw{display:block;background:transparent;border:0;padding:10px 0;min-height:44px;font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ti-inner.editorial main>.article-hero.ti-padded{padding-inline:40px!important}
+.ti-inner main .resume:has([data-topic])>h2{margin-bottom:20px}
+[data-ti-home] #poa-title{font-size:clamp(30px,2.7vw,40px)}
+@media(max-width:760px){
+ [data-ti-home] #poa-title{font-size:27px}
+ .ti-inner.editorial main>.article-hero.ti-padded{padding-inline:24px!important}
+ .ti-inner main .grid3:has(>[data-topic]){row-gap:12px}
+ .ti-inner main .resource-card[data-topic]{padding:16px;gap:8px;min-height:0;justify-content:flex-start}
+ .ti-inner main .resource-card[data-topic]::before{width:26px;height:26px;margin:0}
+ .ti-inner main .resource-card[data-topic]>:is(.eyebrow,h2,h3,p,.textlink){margin:0}
+ .ti-inner main .resource-card[data-topic]>:is(h2,h3){font-size:18px!important;line-height:1.28}
+ .ti-inner main .resource-card[data-topic]>p{font-size:16px;line-height:1.45}
+}
