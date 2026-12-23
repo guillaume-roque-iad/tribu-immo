@@ -36,13 +36,49 @@ test('French guides include an opening answer, comparison, questions, sources an
  for(const [a,b] of [['rc-pro','mandats-commissions'],['mandats-commissions','rc-pro']])
   assert.ok(read('article-changer-reseau-'+a+'.html').includes('href="/article-changer-reseau-'+b+'"'));
 });
-test('Public HTML cache, HSTS, script policy and favicon',async()=>{
+test('Public HTML cache, HSTS, and favicon',async()=>{
  const headers=read('_headers');
  assert.match(headers,/Strict-Transport-Security: max-age=31536000; includeSubDomains\n/);
  assert.match(headers,/\/favicon\.ico\n  Cache-Control: public, max-age=31536000\n/);
- assert.equal(headers.match(/Content-Security-Policy: .*?(script-src [^;\n]+)/)[1],headers.match(/Content-Security-Policy-Report-Only: .*?(script-src [^;\n]+)/)[1]);
+
  for(const route of ['/','/en/','/simulateur?profil=equipe','/presentation-opportunites-affaires','/de/presentation-opportunites-affaires']){
   const response=await worker.fetch(new Request(base+route),{ASSETS:{fetch:()=>new Response('<main></main>',{headers:{'Content-Type':'text/html'}})}});
   assert.equal(response.headers.get('Cache-Control'),'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+ }
+});
+
+const sources=["'self'",'https://static.cloudflareinsights.com','https://www.googletagmanager.com'];
+function checkDirective(policy,key,expected){
+ const rows=policy.split(';').map(d=>d.trim().split(/\s+/)).filter(([k])=>k===key);
+ assert.equal(rows.length,1,key);
+ assert.deepEqual(rows[0].slice(1).sort(),[...expected].sort(),key);
+}
+test('Script policy in force and stricter report-only policy',()=>{
+ for(const mode of ['Content-Security-Policy','Content-Security-Policy-Report-Only']){
+  const rows=read('_headers').split(/\r?\n/).map(x=>x.trim()).filter(x=>x.startsWith(mode+':'));
+  assert.equal(rows.length,1,mode);
+  const policy=rows[0].slice(mode.length+1);
+  checkDirective(policy,'script-src',mode.endsWith('Only')?sources:[...sources,"'unsafe-inline'"]);
+  assert.doesNotMatch(policy,/(?:^|;)\s*script-src-(?:elem|attr)\b/i);
+  for(const key of ['base-uri','frame-ancestors'])checkDirective(policy,key,["'self'"]);
+  checkDirective(policy,'object-src',["'none'"]);
+ }
+});
+import {createHash} from 'node:crypto';
+test('All six homes retain the restrictive CSP and approved event handlers',()=>{
+ const allowed=["this.media='all';this.onload=null","envoyerFormulaire(event); return false;","tribuRetirerConsentement()"];
+ const digest=s=>"'sha256-"+createHash('sha256').update(s).digest('base64')+"'";
+ for(const lang of languages){
+  const html=read(lang+'index.html');
+  const policies=[...html.matchAll(/<meta data-home-csp http-equiv="Content-Security-Policy" content="([^"]+)">/g)];
+  assert.equal(policies.length,1,lang);
+  const policy=policies[0][1];
+  assert.ok(policies[0].index<html.indexOf('<script'));
+  checkDirective(policy,'script-src',sources);
+  assert.doesNotMatch(policy,/script-src-elem|unsafe-inline|unsafe-eval/i);
+  const hashes=policy.split(';').find(d=>d.trim().startsWith('script-src-attr ')).trim().split(/\s+/).slice(1);
+  assert.ok(hashes.includes("'unsafe-hashes'"));
+  for(const token of hashes)assert.ok(["'unsafe-hashes'",...allowed.map(digest)].includes(token),token);
+  for(const [,handler] of html.matchAll(/\son\w+="([^"]+)"/g))assert.ok(hashes.includes(digest(handler)),lang+handler);
  }
 });
