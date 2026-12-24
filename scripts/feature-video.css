@@ -1,11 +1,15 @@
-.ti-zone.ti-feature { margin-block: 24px 36px; }
+.ti-zone.ti-feature { max-width: 860px; margin: 24px auto 36px; }
 .ti-feature #ti-film {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: contain;
-  border-radius: 20px;
+  background: white;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  clip-path: inset(0 round 20px);
 }
 .ti-film-actions {
   display: flex;
