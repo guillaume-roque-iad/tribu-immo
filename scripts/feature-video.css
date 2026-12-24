@@ -1,5 +1,5 @@
-.ti-zone.ti-feature { max-width: 860px; margin: 24px auto 36px; }
-.ti-feature #ti-film {
+.ti-zone.ti-feature { width: 100%; max-width: 860px; margin: 24px auto 36px; }
+.ti-feature > :is(#ti-film, #ti-film-accueil) {
   display: block;
   width: 100%;
   height: auto;
@@ -33,3 +33,10 @@
 .ti-film-actions button:hover { background: #e6f8ff; }
 .ti-film-actions :focus-visible { outline: 3px solid #006b9a; outline-offset: 4px; }
 .ti-feature .ti-film-actions a.ti-coral { color: black; text-decoration: none; }
+
+/* Accueil français : conserver le titre, le film et les quatre repères dans cet ordre. */
+#accompagnement .ti-why:has(> .ti-feature) {
+  grid-template-columns: minmax(0, 860px);
+  justify-content: center;
+  gap: 0;
+}

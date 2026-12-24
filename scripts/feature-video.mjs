@@ -7,19 +7,29 @@ const placements = new Map([
   ['index.html', ['3-votre-situation', 'jpg', 'Choisir son parcours immobilier selon sa situation professionnelle', '<h2 id="parcours-title"']]
 ]);
 
-export function addFeatureVideo(html, name) {
-  if (!placements.has(name)) return html;
-  const [slug, extension, label, anchor] = placements.get(name);
-  if (html.split(anchor).length !== 2) throw new Error('Emplacement vidéo introuvable ou ambigu dans ' + name);
+function playerFor(page, id = 'ti-film') {
+  const [slug, extension, label] = placements.get(page);
   const path = '/assets/videos/tribu-immo-' + slug;
-  const player = `<div class="ti-zone ti-feature">
-    <video id="ti-film" aria-label="${label}" width="1920" height="1080" muted loop playsinline preload="none" poster="${path}.${extension}" data-src="${path}.mp4"></video>
+  return `<div class="ti-zone ti-feature">
+    <video id="${id}" aria-label="${label}" width="1920" height="1080" muted loop playsinline preload="none" poster="${path}.${extension}" data-src="${path}.mp4"></video>
     <div class="ti-film-actions">
-      <button type="button" aria-controls="ti-film" data-play hidden>Lecture</button>
-      <button type="button" aria-controls="ti-film" data-sound hidden>Activer le son</button>
+      <button type="button" aria-controls="${id}" data-play hidden>Lecture</button>
+      <button type="button" aria-controls="${id}" data-sound hidden>Activer le son</button>
       <a href="/presentation-opportunites-affaires" class="ti-btn ti-coral">Réserver ma présentation</a>
     </div>
   </div>`;
+}
+
+export function addFeatureVideo(html, name) {
+  if (!placements.has(name)) return html;
+  const anchor = placements.get(name)[3];
+  if (html.split(anchor).length !== 2) throw new Error('Emplacement vidéo introuvable ou ambigu dans ' + name);
+  if (name === 'index.html') {
+    const intro = /<div id="decouvrir-la-tribu">.*?<\/div>(?=<dl>)/g;
+    if (html.match(intro)?.length !== 1) throw new Error('Emplacement vidéo manquant dans la section accompagnement');
+    html = html.replace(intro, title => title + playerFor('la-tribu.html', 'ti-film-accueil'));
+  }
+  const player = playerFor(name);
   const block = name === 'la-tribu.html' ? `<div class="ti-zone"><div class="ti-wrap">${player}</div></div>` : player;
   return html.replace(anchor, block + anchor).replace('</head>',
     `<style data-feature-video>${styles}</style><script defer src="/feature-video.js"></script></head>`);
