@@ -36,6 +36,8 @@ function fingerprint(url) {
   const match = url.match(/^(\/[^?#]+)(?:\?[^#]*)?(#.*)?$/);
   if (!match) return url;
   const [, source, fragment = ''] = match;
+  // Servir le MP4 original sur les deux pages : sa copie dans optimized/site renvoie 404.
+  if (source === '/assets/videos/tribu-immo-au-dela-des-frontieres.mp4') return url;
   const isScriptOrStyle = /^\/[\w-]+\.(?:css|js)$/.test(source);
   const isOwnVisual = /^\/assets\/(?:iad-icons\/[\w-]+\.svg|tribu-immo-couts-revenus(?:-mobile)?\.svg|videos\/[\w/-]+\.mp4)$/.test(source);
   if (!isScriptOrStyle && !isOwnVisual && !['/propertips-logo.svg','/favicon.ico','/favicon-tribu-immo.png','/tribu-immo-logo.png','/photo-guillaume-avatar.webp','/photo-guillaume-800.webp'].includes(source)) return url;
