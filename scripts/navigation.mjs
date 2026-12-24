@@ -158,7 +158,9 @@ export function navigation(html,l,name){
  const legal=tag(old,/<div class="footer-bottom">[\s\S]*?<\/div>/)||old.replace(/<\/?footer[^>]*>/g,'');
  const socials=(old.match(/<a [^>]*href="https:\/\/(?:www\.)?(?:linkedin|instagram)[^"]*"[^>]*>[^<]+<\/a>/g)||[]).join('');
  const [notice,privacy,honey]=copy[l].newsletter;
- const news=signup.replace('Ne pas remplir ce champ',honey).replace('vous@exemple.fr','name@example.com').replace('Votre adresse email',b[11]).replace('Votre adresse e-mail',b[11]).replace('Je m’inscris',b[12]).replace('name="locale" value="fr"','name="locale" value="'+l+'"');
+ const news=signup.replace(/action="[^"]+"/,'action="/newsletter"')
+  .replace('</form>','<p class="ti-news-status" role="status" aria-live="polite" aria-atomic="true"></p></form>')
+  .replace('Ne pas remplir ce champ',honey).replace('vous@exemple.fr','name@example.com').replace('Votre adresse email',b[11]).replace('Votre adresse e-mail',b[11]).replace('Je m’inscris',b[12]).replace('name="locale" value="fr"','name="locale" value="'+l+'"');
  const [withdraw,reviews,sell,programs]=footerLabels[l];
  const footer=`<footer class="ti-zone"><div class="foot"><div class="ti-wrap"><div class="ti-news" id="newsletter"><div><h3 id="newsletter-title">${b[10]}</h3><p>${notice} <a href="${base}mentions-legales">${privacy}</a></p></div>${news}</div>
  <div class="ti-grid4 ti-cols"><div><h3>${a[0]}</h3>${discover}${link('dispositifs',programs)}${link('simulateur',a[11])}</div><div><h3>${a[4]}</h3>${plans}</div><div><h3>${a[9]}</h3>${team}${link('recommander',a[21])}${link('ressources',a[12])}</div><div><h3>${a[19]}</h3><a href="${base}#rejoindre">${a[20]}</a>${phone}${link('iad-narbonne-aude','Narbonne · Aude')}<a href="https://maps.app.goo.gl/7YMDYy23162RHRKC7" target="_blank" rel="noopener">${reviews}</a><a href="https://immobiliernarbonne.com">${sell}</a>${socials}</div></div><div class="ti-legal">${c[6]}${legal}<button class="ti-withdraw" type="button">${withdraw}</button></div></div></div></footer><div class="ti-zone"><div class="ti-stick" hidden>${book}</div></div>`;

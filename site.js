@@ -115,6 +115,8 @@ var TRIBU_EXEC = 'https://script.google.com/macros/s/AKfycbz6ZtOtnaGlVn0vLQr-kBl
 
         if (!donnees.get('action')) {
           donnees.set('action', 'lead_capture');
+          donnees.set('newsletter', 'non');
+          donnees.set('origine_formulaire', 'contact');
           donnees.set('source_site', 'Tribu Immo');
           donnees.set('page', location.href.split('#')[0]);
           donnees.set('referent', document.referrer);

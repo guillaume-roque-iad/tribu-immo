@@ -1,3 +1,4 @@
+import {newsletter} from './newsletter.mjs';
 const presentationPage = /^(?:\/(?:en|es|it|de|pt))?\/presentation-opportunites-affaires(?:\.html|\/)?$/;
 const simulatorPage = /^\/simulateur(?:-outil)?(?:\.html|\/)?$/;
 const jsonLd = /(<script\b[^>]*type=["']application\/ld\+json["'][^>]*>)([\s\S]*?)(<\/script>)/gi;
@@ -30,6 +31,7 @@ export function filterExpiredEvents(html, now) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if(url.pathname==='/newsletter')return newsletter(request);
     // Only canonicalize roots of supported languages and real HTML routes.
     if (request.method === 'GET' || request.method === 'HEAD') {
       if (/^\/(en|es|de|it|pt)$/.test(url.pathname)) {

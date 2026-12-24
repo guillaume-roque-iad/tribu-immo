@@ -24,3 +24,13 @@ Chaque nouvelle demande déclenche une alerte HTML à Guillaume Roque, avec les 
 Le formulaire transmet explicitement le choix newsletter (case facultative non précochée) dans la colonne X. La synchronisation Brevo déjà installée dans « Script Google Sheet » contrôle les nouvelles lignes toutes les cinq minutes et conserve les refus et désabonnements. Cette route ne crée pas d’inscription à une présentation ; les routes de choix de séance restent séparées.
 
 Version Apps Script 8 déployée le 11 octobre 2026 : alerte HTML vérifiée par réception d’un email de démonstration, sans créer de candidat.
+
+### Mise à jour des formulaires Tribu Immo
+
+Le déploiement Cloudflare ne publie aucun fichier Apps Script. Avant intervention, relever la version du déploiement actif dont l’URL correspond à TRIBU_EXEC dans site.js. Sauvegarder ses fichiers, les éventuelles modifications non déployées et le projet de synchronisation. Comparer les sources avec celles du dépôt avant de les remplacer.
+
+1. Dans « Script Google Sheet », vérifier que la synchronisation écarte les lignes sans accord avant toute requête Brevo, y compris les recherches et les reprises. Si ce contrôle manque, ajouter FiltreBrevo.gs puis, dans la boucle des nouvelles lignes, placer `if (!accordNewsletterBrevo_(ligne)) continue;` avant toute opération Brevo. Utiliser le nom réel du tableau de valeurs de la ligne commençant en colonne A. Dans une fonction de rappel traitant une ligne, utiliser `return` à la place de `continue`. Ne pas supprimer les autres exclusions, réinitialiser le curseur, relancer les anciennes lignes ou lancer une synchronisation manuelle. Ce filtre ne corrige pas un ancien « Oui ».
+2. Dans « Script formulaire », vérifier que doPost dirige lead_capture vers enregistrerLead_. Appliquer les changements de Leads.gs en conservant les éventuelles différences du projet actif. Ne pas remplacer Code.gs, EmailCandidat.gs ni les autres fichiers. Le formulaire de contact envoie « non ». Seule la case facultative du simulateur Tribu Immo permet un « oui ».
+3. Déployer > Gérer les déploiements > sélectionner le déploiement existant > Modifier > Nouvelle version > Déployer. Conserver les mêmes droits, l’identité d’exécution et l’URL /exec. Vérifier la version dans le gestionnaire. En cas de retour arrière, sélectionner la version antérieure sur ce même déploiement.
+
+Ne pas exécuter les fonctions d’envoi, de reprise ou de démonstration. Tests locaux hors ligne avec services simulés dans tests/formulaires.test.mjs.

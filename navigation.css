@@ -301,3 +301,7 @@ figcaption{font-size:14px;color:var(--ink);margin-top:9px;font-weight:700}
  .ti-inner main .resource-card[data-topic]>:is(h2,h3){font-size:18px!important;line-height:1.28}
  .ti-inner main .resource-card[data-topic]>p{font-size:16px;line-height:1.45}
 }
+
+.ti-zone .ti-contact #fs{padding-inline:clamp(20px,3vw,32px)!important}
+.ti-zone .ti-news .ti-news-status:empty{display:none}
+.ti-zone .ti-news .ti-news-status{overflow-wrap:anywhere;max-width:48ch}

@@ -11,7 +11,8 @@ for(const dir of ['','de/','en/','es/','it/','pt/']){
    assert.equal(doc.split('id="ti-menu"').length,2);
    assert.equal(doc.split('id="newsletter-email"').length,2);
    assert.match(doc,/<script defer src="\/navigation\.js\?v=[a-f0-9]+">/);
-   assert.match(doc,/class="newsletter-signup" method="post" action="https:\/\/[^"]+\.sibforms\.com\//);
+   assert.ok(doc.includes('class="newsletter-signup" method="post" action="/newsletter"'));
+   assert.ok(doc.includes('class="ti-news-status" role="status"'));
    assert.doesNotMatch(doc,/https:\/\/meet\.google\.com\//);
   }
   assert.match(home,/onsubmit="envoyerFormulaire\(event\); return false;"/);

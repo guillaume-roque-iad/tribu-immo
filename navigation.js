@@ -74,3 +74,26 @@ if(one('[data-ti-home]')){
  jump();addEventListener('hashchange',jump);
 }
 })();
+
+;(()=>{
+ const form=document.querySelector('footer .newsletter-signup');
+ if(!form)return;
+ const status=form.querySelector('.ti-news-status'),button=form.querySelector('button[type=submit]');
+ if(!status||!button)return;
+ const errors={fr:'Inscription non confirmée. Veuillez réessayer.',en:'Sign-up not confirmed. Please try again.',es:'Inscripción sin confirmar. Inténtalo de nuevo.',it:'Iscrizione non confermata. Riprova.',pt:'Inscrição não confirmada. Tente novamente.',de:'Anmeldung nicht bestätigt. Bitte versuchen Sie es erneut.'};
+ form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  if(button.disabled)return;
+  button.disabled=true;
+  status.textContent='';
+  const field=form.elements.EMAIL,email=field.value;
+  try{
+   const response=await fetch('/newsletter',{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams(new FormData(form)),signal:AbortSignal.timeout(18000)});
+   const result=await response.json();
+   if(typeof result.message!=='string'||!result.message.trim())throw Error();
+   status.textContent=result.message;
+   if(response.ok&&result.success===true&&field.value===email)field.value='';
+  }catch{status.textContent=errors[form.elements.locale.value]||errors.fr;}
+  finally{button.disabled=false;}
+ });
+})();

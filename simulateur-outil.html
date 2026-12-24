@@ -702,14 +702,14 @@ function signedComparisonAmount(value){
  const rounded=Math.round(value);
  return (rounded>0?'+ ':rounded<0?'− ':'')+money(Math.abs(rounded));
 }
-function comparisonImpactMarkup(delta){
+function comparisonImpactMarkup(delta,showPrompt=false){
  const rounded=Math.round(delta),tone=rounded>0?'positive':rounded<0?'negative':'neutral';
  const title=rounded>0?'Vous gagneriez plus avec iad':rounded<0?'Vous gagneriez moins avec iad':'Vous gagneriez autant avec iad';
  return `<div class="sim-impact sim-impact--${tone}" aria-label="Comparaison des revenus avec iad">
  <span class="sim-impact-kicker">RÉSULTAT DE VOTRE COMPARAISON</span>
  <h3 class="sim-impact-title">${title}</h3>
  <p class="sim-impact-period">Votre simulation sur ${horizon} mois indique une rémunération ${rounded>0?'plus élevée':rounded<0?'moins élevée':'équivalente'} avec iad.</p>
- <p class="sim-impact-period"><strong>Pour découvrir les montants exacts, renseignez le formulaire ci-dessous.</strong></p>
+ ${showPrompt?'<p class="sim-impact-period"><strong>Pour découvrir les montants exacts, renseignez le formulaire ci-dessous.</strong></p>':''}
  <p class="sim-impact-disclaimer">Écart estimé selon vos données, après frais saisis, avant cotisations sociales et impôts. Hors bonus TIP et Croissance+.</p>
  </div>`;
 }
@@ -719,7 +719,7 @@ function leadGateMarkup(){
  const rows=calculate().slice(0,horizon===12?1:2),delta=rows.reduce((s,r)=>s+r.net-(r.now||0),0);
  const teaser=a.profile==='neo'
   ?'<div class="lead-teaser"><h3>Votre estimation est prête</h3><p>Vous débutez : sans revenus actuels comparables, un écart « + » ou « − » ne serait pas pertinent. Découvrez votre projection détaillée.</p></div>'
-  :comparisonImpactMarkup(delta);
+  :comparisonImpactMarkup(delta,true);
  return `${teaser}
  <form id="sq-lead-form"><h3>Découvrez vos montants</h3><p>Renseignez vos coordonnées pour accéder au détail de votre simulation.</p>
  <div class="lead-fields">
@@ -756,7 +756,7 @@ function wireLeadGate(){
   const button=form.querySelector('[type="submit"]');button.disabled=true;button.textContent='Enregistrement en cours…';
   const status=form.querySelector('#sq-lead-error');status.hidden=true;
   const body=new FormData(),labels={neo:'Je débute dans l’immobilier',solo:'Mandataire sans équipe',team:'Mandataire avec équipe',agency:'Dirigeant d’agence'};
-  body.set('action','lead_capture');body.set('source_site',LEAD_SOURCE);body.set('submission_id',leadSubmissionId);
+  body.set('action','lead_capture');body.set('origine_formulaire','simulateur');body.set('source_site',LEAD_SOURCE);body.set('submission_id',leadSubmissionId);
   body.set('nom',(values.get('givenName')+' '+values.get('familyName')).trim());body.set('email',values.get('email'));body.set('telephone',values.get('phone'));body.set('ville',values.get('ville'));
   body.set('situation',labels[a.profile]);body.set('disponibilite',values.get('disponibilite'));body.set('consentement','Accord pour être recontacté par '+LEAD_CONTACT+' au sujet de la simulation');body.set('newsletter',values.has('newsletter')?'oui':'non');
   body.set('simulation',JSON.stringify({version:'2026-10-11-tableau',horizon,reponses:{...a},resultats:calculate(),tip:typeof tipProjection==='function'?tipProjection():null}));
