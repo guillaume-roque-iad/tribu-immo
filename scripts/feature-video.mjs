@@ -4,6 +4,7 @@ const styles = readFileSync(new URL('./feature-video.css', import.meta.url), 'ut
 const placements = new Map([
   ['la-tribu.html', ['1-accueil', 'jpg', 'Rejoindre Tribu Immo, l’équipe iad de Guillaume Roque', '<section class="section wrap tribu-testimonials"']],
   ['devenir-conseiller-immobilier-iad.html', ['2-quatre-etapes', 'webp', 'Les quatre étapes pour rejoindre Tribu Immo', '<section class="resume"><h2>Comment démarrer chez iad']],
+  ['parcours-international.html', ['au-dela-des-frontieres', 'webp', 'Tribu Immo au-delà des frontières, de la France à l’Europe et à l’Amérique', '<div class="intl-three-paths">']],
   ['index.html', ['3-votre-situation', 'jpg', 'Choisir son parcours immobilier selon sa situation professionnelle', '<h2 id="parcours-title"']]
 ]);
 
@@ -23,7 +24,12 @@ function playerFor(page, id = 'ti-film') {
 export function addFeatureVideo(html, name) {
   if (!placements.has(name)) return html;
   const anchor = placements.get(name)[3];
-  if (html.split(anchor).length !== 2) throw new Error('Emplacement vidéo introuvable ou ambigu dans ' + name);
+  // Les deux sections internationales utilisent la même grille.
+  const start = name === 'parcours-international.html' ? html.indexOf('<h2 id="intl-home-title"') : 0;
+  if (start < 0) throw new Error('Titre international introuvable');
+  const end = start ? html.indexOf('</section>', start) : html.length;
+  const section = html.slice(start, end);
+  if (section.split(anchor).length !== 2) throw new Error('Emplacement vidéo introuvable ou ambigu dans ' + name);
   if (name === 'index.html') {
     const intro = /<div id="decouvrir-la-tribu">.*?<\/div>(?=<dl>)/g;
     if (html.match(intro)?.length !== 1) throw new Error('Emplacement vidéo manquant dans la section accompagnement');
@@ -31,6 +37,7 @@ export function addFeatureVideo(html, name) {
   }
   const player = playerFor(name);
   const block = name === 'la-tribu.html' ? `<div class="ti-zone"><div class="ti-wrap">${player}</div></div>` : player;
-  return html.replace(anchor, block + anchor).replace('</head>',
+  const position = html.indexOf(anchor, start);
+  return (html.slice(0, position) + block + html.slice(position)).replace('</head>',
     `<style data-feature-video>${styles}</style><script defer src="/feature-video.js"></script></head>`);
 }
