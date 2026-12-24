@@ -894,8 +894,8 @@
     "sources": [
       {
         "file": "de/statut-demarches-mandataire-immobilier.html",
-        "sha256": "8a3ad4d6f838d19469bad16e88fce13641305a0aea8963387f0d339c05a74ab3",
-        "day": "2026-12-13"
+        "sha256": "8979fa1d9daacec067de637b3a1876501f6323bfa81a32f88eca849b5477501d",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/titles.json",
@@ -1583,8 +1583,8 @@
     "sources": [
       {
         "file": "en/statut-demarches-mandataire-immobilier.html",
-        "sha256": "1f4635ac443fe6508c414f2a69eba35226d14b652501e9db088fe081d8ecf00c",
-        "day": "2026-12-13"
+        "sha256": "85835c79f6129008ef0b9891c0f6c7bff7e59077d2234f042e94932530520c42",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/titles.json",
@@ -2209,8 +2209,8 @@
     "sources": [
       {
         "file": "es/statut-demarches-mandataire-immobilier.html",
-        "sha256": "f482cfccf7e50e83a86ad485da633358278f7861de322536fa7a6fc30407137e",
-        "day": "2026-12-13"
+        "sha256": "00f92a99185166d49b3dcf920567cb52c200237440eb85f3bf8a9f832eae79f1",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/titles.json",
@@ -2924,8 +2924,8 @@
     "sources": [
       {
         "file": "it/statut-demarches-mandataire-immobilier.html",
-        "sha256": "570e0de2cb5b7c485122ea92ee2e9fa62f3fb624b953f5ce5bb944b94a806d07",
-        "day": "2026-12-13"
+        "sha256": "ed091186cd9bd854902b2254f4ae0a43c31327a6aa442f2a94249c7caf6131e9",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/titles.json",
@@ -3670,8 +3670,8 @@
     "sources": [
       {
         "file": "pt/statut-demarches-mandataire-immobilier.html",
-        "sha256": "fe304eb6b46194d32b10cc5898beb4b7f6ecc87ebe1c4d6c888c5166fd67a727",
-        "day": "2026-12-13"
+        "sha256": "9ff1aac2ed66a1319eb73c24bf7903be9fde3a7b90bd3c2ff591949422163740",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/titles.json",
@@ -3771,8 +3771,8 @@
     "sources": [
       {
         "file": "statut-demarches-mandataire-immobilier.html",
-        "sha256": "6bd7228047599f5c4d992699fa8783bf6bf40054efe35ad1a194c55eafabe5b1",
-        "day": "2026-12-13"
+        "sha256": "884b583292a7e23de07e31d196e1f851963b020c18ac0d7454cc204d9ec04ab7",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/editorial-review.json",

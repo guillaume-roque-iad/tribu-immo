@@ -1,6 +1,7 @@
 import {readFileSync} from 'node:fs';
 const read = file => JSON.parse(readFileSync(new URL('../i18n/'+file+'.json',import.meta.url),'utf8'));
 export const reviews = read('editorial-review');
+const teamPresence=read('team-presence');
 const {consent,meta} = read('seo-labels');
 
 // Run after the navigation and guide templates, before deriving social tags,
@@ -21,6 +22,14 @@ export function review({name,lang,html}){
   }
   if(html.includes('id="bandeau-cookies"') && !html.includes('data-consent-bar')){
     html=html.replace('</head>','<style data-consent-bar>body:has(#bandeau-cookies:not([style*="display: none"])) .ti-zone .ti-stick{display:none!important}</style></head>');
+  }
+  if(slug==='rejoindre-iad-france-international'){
+    const sentence=teamPresence[lang];
+    if(!html.includes(sentence)){
+      const anchor='Tribu Immo.</li>';
+      if(html.split(anchor).length!==2)throw Error('Check team presence paragraph: '+lang);
+      html=html.replace(anchor,'Tribu Immo. '+sentence+'</li>');
+    }
   }
   const row=reviews[lang]?.[slug];
   if(!row)return html;
