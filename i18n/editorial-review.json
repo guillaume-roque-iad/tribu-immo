@@ -1,0 +1,190 @@
+{
+  "fr": {
+    "combien-gagne-mandataire-iad": {
+      "rate": "La grille 2027 est à confirmer auprès d'iad France.",
+      "links": {
+        "/article-delai-revenus": "délai avant les premiers revenus"
+      }
+    },
+    "dispositifs": {
+      "rate": "La grille 2027 est à confirmer auprès d'iad France.",
+      "interest": "Transparence. Guillaume Roque peut percevoir une commission sur les ventes des conseillers qu'il parraine. Aucun revenu n'est garanti."
+    },
+    "decouvrir-iad": {
+      "rate": "La grille 2027 est à confirmer auprès d'iad France.",
+      "heading": "Avis sur iad : <br><em>frais, formation et limites avant de choisir</em>"
+    },
+    "couts-et-revenus": {
+      "interest": "Transparence. Guillaume Roque peut percevoir une commission sur les ventes des conseillers qu'il parraine. Aucun revenu n'est garanti."
+    },
+    "statut-demarches-mandataire-immobilier": {
+      "interest": "Transparence. Guillaume Roque peut percevoir une commission sur les ventes des conseillers qu'il parraine. Aucun revenu n'est garanti."
+    },
+    "article-idees-recues": {
+      "interest": "Transparence. Guillaume Roque peut percevoir une commission sur les ventes des conseillers qu'il parraine. Aucun revenu n'est garanti.",
+      "replacements": [
+        [
+          "Dans un réseau de mandataires, le conseiller perçoit une part de commission nettement supérieure à celle d'un agent salarié, ce qui compense largement l'absence de salaire fixe au démarrage.",
+          "Il n'y a pas de salaire fixe : sans vente encaissée, le revenu est de 0 €. Prévoyez une trésorerie pour les premiers mois."
+        ]
+      ]
+    },
+    "article-quitter-salariat": {
+      "interest": "Transparence. Guillaume Roque peut percevoir une commission sur les ventes des conseillers qu'il parraine. Aucun revenu n'est garanti.",
+      "replacements": [
+        [
+          ", de revenus déplafonnés",
+          ""
+        ],
+        [
+          "chaque action construit le portefeuille qui générera demain des revenus récurrents. La rémunération dépend directement de l'activité, avec une part de commission nettement supérieure à celle d'un salarié, et la possibilité de développer des revenus complémentaires en parrainant à son tour.",
+          "ces démarches vous aident à constituer un portefeuille de biens. Le calendrier des ventes reste incertain. Sans vente encaissée, le revenu est de 0 €."
+        ]
+      ]
+    },
+    "changer-reseau-immobilier": {
+      "links": {
+        "/article-changer-reseau-rc-pro": "RC pro et clause de non-concurrence",
+        "/article-integration-nouveau-reseau-immobilier-30-jours": "réussir ses 30 premiers jours dans un nouveau réseau",
+        "/article-lire-bareme-honoraires-reseau-immobilier": "lire un barème d'honoraires"
+      }
+    },
+    "devenir-conseiller-immobilier-iad": {
+      "links": {
+        "/article-conseiller-immobilier-sans-diplome": "devenir conseiller immobilier sans diplôme",
+        "/article-reconversion-45-ans": "se reconvertir après 45 ans",
+        "/article-organiser-formation-conseiller-immobilier-independant": "organiser sa formation"
+      }
+    },
+    "iad-vs-autres-reseaux-mandataires": {
+      "links": {
+        "/article-iad-safti": "comparer iad et SAFTI"
+      }
+    }
+  },
+  "en": {
+    "combien-gagne-mandataire-iad": {
+      "rate": "The Production+ rates apply from 1 January to 31 December 2026. Please check the 2027 rates with iad France."
+    },
+    "dispositifs": {
+      "rate": "The Production+ rates apply from 1 January to 31 December 2026. Please check the 2027 rates with iad France.",
+      "interest": "Disclosure. Guillaume Roque may earn a commission on sales made by the iad agents he sponsors. No income is guaranteed."
+    },
+    "article-idees-recues": {
+      "interest": "Disclosure. Guillaume Roque may earn a commission on sales made by the iad agents he sponsors. No income is guaranteed.",
+      "paragraphs": {
+        "The remuneration of an agent": "An iad agent has no fixed salary. If no sale generates a commission payment, sales income is €0. Set aside enough cash for the first few months."
+      }
+    },
+    "article-quitter-salariat": {
+      "interest": "Disclosure. Guillaume Roque may earn a commission on sales made by the iad agents he sponsors. No income is guaranteed.",
+      "paragraphs": {
+        "You've been thinking about it": "You've been thinking about it for months. A salaried job has given you stability, but you would like more freedom and more contact with people. Moving into real estate in 2026 takes preparation. Here are the steps to consider before becoming an independent agent.",
+        "The first months reward": "Regular prospecting, initial valuations and your first listings help you build a portfolio. You cannot predict when a sale will close. Until you receive a commission on a sale, your sales income is €0."
+      }
+    },
+    "statut-demarches-mandataire-immobilier": {
+      "interest": "Disclosure. Guillaume Roque may earn a commission on sales made by the iad agents he sponsors. No income is guaranteed."
+    }
+  },
+  "es": {
+    "combien-gagne-mandataire-iad": {
+      "rate": "El baremo de Production+ es válido del 1 de enero al 31 de diciembre de 2026. Consulta con iad France el baremo de 2027."
+    },
+    "dispositifs": {
+      "rate": "El baremo de Production+ es válido del 1 de enero al 31 de diciembre de 2026. Consulta con iad France el baremo de 2027.",
+      "interest": "Transparencia. Guillaume Roque puede percibir una comisión por las ventas de los asesores iad que apadrina. No se garantizan ingresos."
+    },
+    "article-idees-recues": {
+      "interest": "Transparencia. Guillaume Roque puede percibir una comisión por las ventas de los asesores iad que apadrina. No se garantizan ingresos.",
+      "paragraphs": {
+        "La remuneración de un representante": "Un asesor iad independiente no tiene sueldo fijo. Si no cobra comisiones por ventas, sus ingresos por ventas son de 0 €. Reserva dinero para cubrir los gastos de los primeros meses."
+      }
+    },
+    "article-quitter-salariat": {
+      "interest": "Transparencia. Guillaume Roque puede percibir una comisión por las ventas de los asesores iad que apadrina. No se garantizan ingresos.",
+      "paragraphs": {
+        "Has estado pensando": "Llevas meses pensándolo. El trabajo por cuenta ajena te ha dado estabilidad, pero buscas más autonomía y un trato más cercano con las personas. Pasar al sector inmobiliario en 2026 requiere preparación. Estos son los pasos para empezar como asesor inmobiliario independiente.",
+        "Los primeros meses recompensan": "La prospección diaria, las primeras valoraciones y los primeros mandatos te ayudan a crear una cartera de inmuebles. No puedes prever cuándo se cerrará una venta. Hasta que cobres una comisión por una venta, tus ingresos por ventas serán de 0 €."
+      }
+    },
+    "statut-demarches-mandataire-immobilier": {
+      "interest": "Transparencia. Guillaume Roque puede percibir una comisión por las ventas de los asesores iad que apadrina. No se garantizan ingresos."
+    }
+  },
+  "de": {
+    "combien-gagne-mandataire-iad": {
+      "rate": "Die Provisionsstaffel für Production+ gilt vom 1. Januar bis zum 31. Dezember 2026. Bitte lassen Sie sich die Staffel für 2027 von iad France bestätigen."
+    },
+    "dispositifs": {
+      "rate": "Die Provisionsstaffel für Production+ gilt vom 1. Januar bis zum 31. Dezember 2026. Bitte lassen Sie sich die Staffel für 2027 von iad France bestätigen.",
+      "interest": "Transparenz. Guillaume Roque kann für Verkäufe der von ihm als Pate betreuten iad-Berater eine Provision erhalten. Ein Einkommen ist nicht garantiert."
+    },
+    "article-idees-recues": {
+      "interest": "Transparenz. Guillaume Roque kann für Verkäufe der von ihm als Pate betreuten iad-Berater eine Provision erhalten. Ein Einkommen ist nicht garantiert.",
+      "paragraphs": {
+        "Die Vergütung eines Vertreters": "Als selbstständiger iad-Berater erhalten Sie kein Festgehalt. Solange keine Verkaufsprovision eingeht, betragen Ihre Einnahmen aus Verkäufen 0 €. Legen Sie für die ersten Monate eine finanzielle Reserve an."
+      }
+    },
+    "article-quitter-salariat": {
+      "interest": "Transparenz. Guillaume Roque kann für Verkäufe der von ihm als Pate betreuten iad-Berater eine Provision erhalten. Ein Einkommen ist nicht garantiert.",
+      "paragraphs": {
+        "Sie denken schon seit Monaten": "Sie denken seit Monaten über einen Wechsel nach. Ihre Festanstellung bietet Sicherheit, doch Sie wünschen sich mehr Freiheit und persönlichen Kontakt. Der Einstieg in die Immobilienbranche im Jahr 2026 will vorbereitet sein. Diese Schritte helfen Ihnen auf dem Weg in die selbstständige Immobilienberatung.",
+        "Die ersten Monate belohnen": "Mit regelmäßiger Akquise, ersten Bewertungen und Vermittlungsaufträgen bauen Sie Ihr Immobilienportfolio auf. Wann ein Verkauf zustande kommt, ist ungewiss. Bis die erste Verkaufsprovision eingeht, betragen Ihre Einnahmen aus Verkäufen 0 €."
+      }
+    },
+    "statut-demarches-mandataire-immobilier": {
+      "interest": "Transparenz. Guillaume Roque kann für Verkäufe der von ihm als Pate betreuten iad-Berater eine Provision erhalten. Ein Einkommen ist nicht garantiert."
+    }
+  },
+  "it": {
+    "combien-gagne-mandataire-iad": {
+      "rate": "Le aliquote di Production+ sono valide dal 1° gennaio al 31 dicembre 2026. Per il 2027, chiedi conferma a iad France."
+    },
+    "dispositifs": {
+      "rate": "Le aliquote di Production+ sono valide dal 1° gennaio al 31 dicembre 2026. Per il 2027, chiedi conferma a iad France.",
+      "interest": "Trasparenza. Guillaume Roque può ricevere una provvigione sulle vendite dei consulenti iad di cui è mentore. Non è garantito alcun reddito."
+    },
+    "article-idees-recues": {
+      "interest": "Trasparenza. Guillaume Roque può ricevere una provvigione sulle vendite dei consulenti iad di cui è mentore. Non è garantito alcun reddito.",
+      "paragraphs": {
+        "La remunerazione di un agente": "Un consulente iad indipendente non ha uno stipendio fisso. Senza provvigioni incassate sulle vendite, il reddito da vendite è di 0 €. Metti da parte una riserva per i primi mesi."
+      }
+    },
+    "article-quitter-salariat": {
+      "interest": "Trasparenza. Guillaume Roque può ricevere una provvigione sulle vendite dei consulenti iad di cui è mentore. Non è garantito alcun reddito.",
+      "paragraphs": {
+        "Ci hai pensato da mesi": "Ci pensi da mesi. Il lavoro dipendente ti ha dato stabilità, ma desideri più autonomia e più contatto con le persone. Passare al settore immobiliare nel 2026 richiede preparazione. Ecco come organizzare il passaggio alla consulenza immobiliare indipendente.",
+        "I primi mesi premiano": "La ricerca quotidiana di clienti, le prime valutazioni e i primi incarichi ti aiutano a costruire un portafoglio di immobili. I tempi di vendita restano incerti. Finché non incassi una provvigione su una vendita, il reddito da vendite è di 0 €."
+      }
+    },
+    "statut-demarches-mandataire-immobilier": {
+      "interest": "Trasparenza. Guillaume Roque può ricevere una provvigione sulle vendite dei consulenti iad di cui è mentore. Non è garantito alcun reddito."
+    }
+  },
+  "pt": {
+    "combien-gagne-mandataire-iad": {
+      "rate": "A tabela do Production+ é válida de 1 de janeiro a 31 de dezembro de 2026. Confirme a tabela de 2027 junto da iad France."
+    },
+    "dispositifs": {
+      "rate": "A tabela do Production+ é válida de 1 de janeiro a 31 de dezembro de 2026. Confirme a tabela de 2027 junto da iad France.",
+      "interest": "Transparência. Guillaume Roque pode receber uma comissão pelas vendas dos consultores iad que apadrinha. Não há garantia de rendimentos."
+    },
+    "article-idees-recues": {
+      "interest": "Transparência. Guillaume Roque pode receber uma comissão pelas vendas dos consultores iad que apadrinha. Não há garantia de rendimentos.",
+      "paragraphs": {
+        "A remuneração de um agente": "Um consultor iad independente não tem salário fixo. Sem comissões recebidas pelas vendas, o rendimento das vendas é de 0 €. Reserve dinheiro para cobrir as despesas dos primeiros meses."
+      }
+    },
+    "article-quitter-salariat": {
+      "interest": "Transparência. Guillaume Roque pode receber uma comissão pelas vendas dos consultores iad que apadrinha. Não há garantia de rendimentos.",
+      "paragraphs": {
+        "Tens estado a pensar": "Há meses que pensa em mudar de vida. O trabalho por conta de outrem trouxe-lhe estabilidade, mas procura mais autonomia e contacto com as pessoas. Entrar no setor imobiliário em 2026 exige preparação. Veja como planear a transição para a consultoria imobiliária independente.",
+        "Os primeiros meses recompensam": "A prospeção diária, as primeiras avaliações e os primeiros contratos de mediação ajudam a criar uma carteira de imóveis. Os prazos de venda são incertos. Até receber uma comissão por uma venda, o rendimento das vendas é de 0 €."
+      }
+    },
+    "statut-demarches-mandataire-immobilier": {
+      "interest": "Transparência. Guillaume Roque pode receber uma comissão pelas vendas dos consultores iad que apadrinha. Não há garantia de rendimentos."
+    }
+  }
+}

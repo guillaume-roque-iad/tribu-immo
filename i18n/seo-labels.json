@@ -1,0 +1,25 @@
+{
+  "consent": {
+    "de": "Einwilligung zur Reichweitenmessung",
+    "it": "Consenso alla misurazione delle visite",
+    "pt": "Consentimento para medição de audiência",
+    "es": "Consentimiento para la medición de audiencia"
+  },
+  "meta": {
+    "article-changer-reseau-mandats-commissions": {
+      "title": "Changer de réseau : mandats et commissions | Tribu Immo",
+      "description": "Vous quittez un réseau immobilier ? Vérifiez vos mandats en cours, vos commissions à percevoir et les données clients avant d'envoyer votre préavis."
+    },
+    "preparer-mon-projet": {
+      "title": "Budget de démarrage conseiller immobilier | Tribu Immo",
+      "description": "Préparez votre projet de conseiller immobilier indépendant avec Guillaume Roque : frais, ressources et trésorerie à prévoir avant vos premières ventes."
+    },
+    "recommander": {
+      "title": "Recommander un proche avec propertips | Tribu Immo"
+    },
+    "la-tribu": {
+      "title": "Équipe iad de Guillaume Roque, témoignages | Tribu Immo",
+      "description": "Découvrez en vidéo les témoignages des conseillers de Tribu Immo, les rencontres de l'équipe iad et les séminaires nationaux avec Guillaume Roque."
+    }
+  }
+}

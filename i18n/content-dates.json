@@ -88,12 +88,21 @@
     ]
   },
   "article-idees-recues.html": {
-    "day": "2026-08-15",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "article-idees-recues.html",
         "sha256": "fc9f13c30c233ec24b5c9cef8915dab9b6fc1dccd37a041db23fe8ea3a62cf2d",
         "day": "2026-08-15"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "article-idees-recues"
+        ],
+        "sha256": "6641de6b348895794556d43386231804966a346668c0d20842c32dc5171ed70b",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -157,12 +166,21 @@
     ]
   },
   "article-quitter-salariat.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "article-quitter-salariat.html",
         "sha256": "b267000267f5ba67b2d9c20c52df56c19dde25c6892f104877d74aeba638acc8",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "article-quitter-salariat"
+        ],
+        "sha256": "300061017e43cd8dedc5869c458319b267f7ad92b8f97929739a3d562aae40c9",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -197,17 +215,26 @@
     ]
   },
   "changer-reseau-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "changer-reseau-immobilier.html",
         "sha256": "4777886890e72d91930316111cca4fe183aeed30a69fad262cd0033cfd146caf",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "changer-reseau-immobilier"
+        ],
+        "sha256": "055395505bd34b06a106b3067ac11046b3b2a25312c04713c86b5c0aaccc5646",
+        "day": "2026-12-24"
       }
     ]
   },
   "combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "combien-gagne-mandataire-iad.html",
@@ -219,11 +246,20 @@
         "match": "^ if\\(fr && slug==='combien-gagne-mandataire-iad'\\)[^\\n]*",
         "sha256": "719c1cee34aa5a5725d9f28adfa0f6a7b99a795782fda878679e5fa8f1aeef21",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "combien-gagne-mandataire-iad"
+        ],
+        "sha256": "1c23b5632971a04ac91e6eb2749af024c0498f9a40fe9728a3026effd1881974",
+        "day": "2026-12-24"
       }
     ]
   },
   "couts-et-revenus.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "couts-et-revenus.html",
@@ -243,6 +279,15 @@
         ],
         "sha256": "ccf94b5ccd90b4f225ed21c2fa7ab0fcbc8bfef1677e0de4e9aab93e8703d43d",
         "day": "2026-12-23"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "couts-et-revenus"
+        ],
+        "sha256": "a8b68211d59590ef1fee032832223eeee039b11f377d905f578e7efcf94799a7",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -334,12 +379,21 @@
     ]
   },
   "de/article-idees-recues.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "de/article-idees-recues.html",
         "sha256": "2fd459e4ccb4f2d886776a596d861da526a8f010adeed4c8b047311960d2ff8f",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "de",
+          "article-idees-recues"
+        ],
+        "sha256": "9524a4ccbca473423d2ef145b011d55d1271d8c8dfa79d661249dbedecf0431b",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -423,12 +477,21 @@
     ]
   },
   "de/article-quitter-salariat.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "de/article-quitter-salariat.html",
         "sha256": "677f5ad1cd47a4654d17895b704de8748f1e39515934bdf0163537c37f58c0ac",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "de",
+          "article-quitter-salariat"
+        ],
+        "sha256": "1c4e4e3a97174bb0e96ce535d06ee6eaf5639746736dd1ac39151b2d18807a0c",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -473,7 +536,7 @@
     ]
   },
   "de/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "de/combien-gagne-mandataire-iad.html",
@@ -513,6 +576,15 @@
         ],
         "sha256": "7d48ef115862e0b73a88d818cb6c4fb1e8720eeef32a568facd45fd02668dcbf",
         "day": "2026-12-23"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "de",
+          "combien-gagne-mandataire-iad"
+        ],
+        "sha256": "fe151d4045519f91596623956b4105bf1669e291623bf784526d257d733272d4",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -527,7 +599,7 @@
     ]
   },
   "de/dispositifs.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "de/dispositifs.html",
@@ -539,6 +611,15 @@
         "match": "^ de:'[^\\n]*",
         "sha256": "586774f9669a1818af582bb2ad80251daeeeb2194341a5fae891c2db02b9b7a2",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "de",
+          "dispositifs"
+        ],
+        "sha256": "40745cafe876420e2d582c5f99ba13659b637f6353d891d9cd85e26b7b647c8f",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -809,7 +890,7 @@
     ]
   },
   "de/statut-demarches-mandataire-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "de/statut-demarches-mandataire-immobilier.html",
@@ -824,31 +905,58 @@
         ],
         "sha256": "cbadde712d89ce062bba89b0d535c69deee5780e5d341513e406cfa430f98209",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "de",
+          "statut-demarches-mandataire-immobilier"
+        ],
+        "sha256": "38a8d5e3aeadd032eb6c5f8ccd228c849817fc165b472db5b4e0c33c75bdaee9",
+        "day": "2026-12-24"
       }
     ]
   },
   "decouvrir-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "decouvrir-iad.html",
         "sha256": "77b14b70919391cd85486cf5dfb2298de6565524d252caa9b467c5201b5925bd",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "decouvrir-iad"
+        ],
+        "sha256": "d5145e62041ad32e1b37770c5f463cc480da0c6c7e0d5d334219c6bba95d23e9",
+        "day": "2026-12-24"
       }
     ]
   },
   "devenir-conseiller-immobilier-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "devenir-conseiller-immobilier-iad.html",
         "sha256": "d9b59e35f3ccef120a014791f3af50abbe51c666acb4913c18ed90c736ce7df1",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "devenir-conseiller-immobilier-iad"
+        ],
+        "sha256": "e329530ee93f84a8d877658497dd60023873fd3ceda06277337702f1a2128955",
+        "day": "2026-12-24"
       }
     ]
   },
   "dispositifs.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "dispositifs.html",
@@ -860,6 +968,15 @@
         "match": "^ fr:'[^\\n]*",
         "sha256": "f686e567b148f76080a229fdbce02c7b3b6560d25baa9d1a232fe4d9335e5129",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "dispositifs"
+        ],
+        "sha256": "6087d8f07a33a1d4bf865e535474f91be2dc6fab3c546f486701b8330dfa7027",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -951,12 +1068,21 @@
     ]
   },
   "en/article-idees-recues.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "en/article-idees-recues.html",
         "sha256": "64ceaab9dd178f2ca4ffdceadaf5f7d5f3bf8f66a07f776279a5320537522f46",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "en",
+          "article-idees-recues"
+        ],
+        "sha256": "bf5e1130d22203cfdb6e376b4ecc3aa597ec4b6df0ae85a7b9a2659d21593382",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1040,12 +1166,21 @@
     ]
   },
   "en/article-quitter-salariat.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "en/article-quitter-salariat.html",
         "sha256": "92a386d82fc998929b746fd1cfbd7485e3e91e978a1abcdea16319be55d04c4c",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "en",
+          "article-quitter-salariat"
+        ],
+        "sha256": "52812d2163d2924c4da0b4325fb0de649d032087f2a59ac7bff9b38c44dd0c9c",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1090,7 +1225,7 @@
     ]
   },
   "en/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "en/combien-gagne-mandataire-iad.html",
@@ -1130,6 +1265,15 @@
         ],
         "sha256": "bcf2957533c6421946506caf47df8e7deb4206bb7a647e65979c3e5e5de6c083",
         "day": "2026-12-23"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "en",
+          "combien-gagne-mandataire-iad"
+        ],
+        "sha256": "629d4b2c1d969559d9bce1e857a839334a6f856dc25ba7091b42dbd4b62353d7",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1144,7 +1288,7 @@
     ]
   },
   "en/dispositifs.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "en/dispositifs.html",
@@ -1156,6 +1300,15 @@
         "match": "^ en:'[^\\n]*",
         "sha256": "b7dae04a2127017071b0631a62390d781e6e269bd1baa65de70555c4332692fa",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "en",
+          "dispositifs"
+        ],
+        "sha256": "9839ac4c5abb409eeee93cf605bd7fd6cbfa98b8a86886d94ec5e13d68f86868",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1426,7 +1579,7 @@
     ]
   },
   "en/statut-demarches-mandataire-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "en/statut-demarches-mandataire-immobilier.html",
@@ -1441,6 +1594,15 @@
         ],
         "sha256": "6aca93dd7d19056f0083a273ba71d3dce1ba5155dd1f5a51e1db4b8f25e90e4b",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "en",
+          "statut-demarches-mandataire-immobilier"
+        ],
+        "sha256": "c88587367c5bbc47dc098b55fc1d8a3f6c5a30b626c856f142ebf1119dc2da09",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1532,12 +1694,21 @@
     ]
   },
   "es/article-idees-recues.html": {
-    "day": "2026-12-16",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "es/article-idees-recues.html",
         "sha256": "824341ee924c5555c0b3a2ce4e571e9fd970a9da6dd654b1229ebdb9b5707ef9",
         "day": "2026-12-16"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "es",
+          "article-idees-recues"
+        ],
+        "sha256": "2ea772a9482447b3003b29073a5900d7ba5cefefb706514accb66e7527068381",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1621,12 +1792,21 @@
     ]
   },
   "es/article-quitter-salariat.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "es/article-quitter-salariat.html",
         "sha256": "9deceeb77f23fc6ffd68151a0140c22b2b1d0efbf6bf8d2e4627a1c5e67235a3",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "es",
+          "article-quitter-salariat"
+        ],
+        "sha256": "351c25ee957676fa5302a081f8525f9493202d697bea954f114af518a0307776",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1671,7 +1851,7 @@
     ]
   },
   "es/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "es/combien-gagne-mandataire-iad.html",
@@ -1711,6 +1891,15 @@
         ],
         "sha256": "1dcd8853645ccc4c6910e0cd22985aea54843aa6d5ae3e62e75b14daf11698d6",
         "day": "2026-12-23"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "es",
+          "combien-gagne-mandataire-iad"
+        ],
+        "sha256": "f9733e95db45069635dad87ab36ddc66ee76b0580f56a70aab29e5f735a972de",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1725,7 +1914,7 @@
     ]
   },
   "es/dispositifs.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "es/dispositifs.html",
@@ -1737,6 +1926,15 @@
         "match": "^ es:'[^\\n]*",
         "sha256": "585ed8b5212c574d82997e2a0ade27622930bc459cb4cd16f6969843401412e6",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "es",
+          "dispositifs"
+        ],
+        "sha256": "f3ae1acb4d1fe9d3cf011446e119c6ac3aebeb02681506eb5bc2b644e6f2a424",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2007,7 +2205,7 @@
     ]
   },
   "es/statut-demarches-mandataire-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "es/statut-demarches-mandataire-immobilier.html",
@@ -2022,6 +2220,15 @@
         ],
         "sha256": "329aae45fdffa0c498de7df2c6b84391d6446a5d90fb116cbc5726dcd178e759",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "es",
+          "statut-demarches-mandataire-immobilier"
+        ],
+        "sha256": "fd59ea948e9c4bbb9cb7b6ea21bec88949d146c7509c6f9580f6bc0e8f7cce6d",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2062,7 +2269,7 @@
     ]
   },
   "iad-vs-autres-reseaux-mandataires.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "iad-vs-autres-reseaux-mandataires.html",
@@ -2084,6 +2291,15 @@
         ],
         "sha256": "79e7d60463a6aa38dba85afcefea2e568348e4d96b449039c20a007be4d971da",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "iad-vs-autres-reseaux-mandataires"
+        ],
+        "sha256": "86b239c6e988df401fdeab6fb3e7d59f64f3a0bfc32eb5be8d647205f35b31fe",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2193,12 +2409,21 @@
     ]
   },
   "it/article-idees-recues.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "it/article-idees-recues.html",
         "sha256": "97e9e2eb7154eba19cddc10e001e3f90ea1014c47879871e225ffde5796845fb",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "it",
+          "article-idees-recues"
+        ],
+        "sha256": "ea7272ddd9153689cd5dcb73824451932723a72147740a88f06959d321913ea8",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2282,12 +2507,21 @@
     ]
   },
   "it/article-quitter-salariat.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "it/article-quitter-salariat.html",
         "sha256": "d38971f5f7b35979427630015fb636b0d8fe3997d7cac54c58b8afaba4532a71",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "it",
+          "article-quitter-salariat"
+        ],
+        "sha256": "65a378c8c6b1a3e64a2c693ad09814bbe1d9566be300e305d3fc1ac929cee877",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2332,7 +2566,7 @@
     ]
   },
   "it/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "it/combien-gagne-mandataire-iad.html",
@@ -2372,6 +2606,15 @@
         ],
         "sha256": "4a5095b2f3c832ce80322bd033f2b02ca693edd04ab10538814a79eb878619cf",
         "day": "2026-12-23"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "it",
+          "combien-gagne-mandataire-iad"
+        ],
+        "sha256": "70c5969e138d72f64c8be3ddd855663ef59e2d05486663836faf1db9c43f3d5c",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2386,7 +2629,7 @@
     ]
   },
   "it/dispositifs.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "it/dispositifs.html",
@@ -2398,6 +2641,15 @@
         "match": "^ it:'[^\\n]*",
         "sha256": "1d2a3bd3991f23066c3bf033409312bf6c6812707f1bcf44f6d1c03ff229fdfa",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "it",
+          "dispositifs"
+        ],
+        "sha256": "52951686532a413a19a235aec1f222a8d7dcd56bf1aad019fa7d16c8635f9f2f",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2668,7 +2920,7 @@
     ]
   },
   "it/statut-demarches-mandataire-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "it/statut-demarches-mandataire-immobilier.html",
@@ -2683,6 +2935,15 @@
         ],
         "sha256": "adcd0dce0e8d75742c519af7878453fdc7597d2a504309dc85ac4c1afe15d2f1",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "it",
+          "statut-demarches-mandataire-immobilier"
+        ],
+        "sha256": "1492df629d1f6b6ab8db0100db087ec519ee657206e4c33af42801e0fddd5f68",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2894,12 +3155,21 @@
     ]
   },
   "pt/article-idees-recues.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "pt/article-idees-recues.html",
         "sha256": "4052fcb1a6484d8359dbc46d7bc7b2b9d5861f04f8694165403e86cb3997561e",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "pt",
+          "article-idees-recues"
+        ],
+        "sha256": "4e87afe5f71e0d634f0ab4c5fe9838aa4718e93c74031e6ba73af4723da93b5c",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2983,12 +3253,21 @@
     ]
   },
   "pt/article-quitter-salariat.html": {
-    "day": "2026-10-29",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "pt/article-quitter-salariat.html",
         "sha256": "e36b1ff297d8839686c5e4e18c4646dafdd7907402819dcb839a157c52212b7b",
         "day": "2026-10-29"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "pt",
+          "article-quitter-salariat"
+        ],
+        "sha256": "870be461e02b40320b40743b3d58947585ab4864a5cf710368b54fa43a44d940",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3033,7 +3312,7 @@
     ]
   },
   "pt/combien-gagne-mandataire-iad.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "pt/combien-gagne-mandataire-iad.html",
@@ -3073,6 +3352,15 @@
         ],
         "sha256": "308c28a2c78a1b7a2ceb531326139fe0373683264f689f3ee21e217eef7e96e2",
         "day": "2026-12-23"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "pt",
+          "combien-gagne-mandataire-iad"
+        ],
+        "sha256": "d9f472bce23d7f526d2dabf251aa6b89778a98c6b4d0cc5e064bb1f13d4884cd",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3087,7 +3375,7 @@
     ]
   },
   "pt/dispositifs.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "pt/dispositifs.html",
@@ -3099,6 +3387,15 @@
         "match": "^ pt:'[^\\n]*",
         "sha256": "e5522e96ef008a4a1607fbba30352d288836249708bb6de229e37907cec92849",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "pt",
+          "dispositifs"
+        ],
+        "sha256": "df7c1b1c53a0395972a2aa4f5cfb183037e67f23cc95edca17fc8c46b1e9d527",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3369,7 +3666,7 @@
     ]
   },
   "pt/statut-demarches-mandataire-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "pt/statut-demarches-mandataire-immobilier.html",
@@ -3384,6 +3681,15 @@
         ],
         "sha256": "bc445da767c89ace6b2f432d80b7aaad607a9471be807c864b1e4157254011cd",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "pt",
+          "statut-demarches-mandataire-immobilier"
+        ],
+        "sha256": "b5d253f54adc285abbf705005bcb7f0aecef50746bc2580cc3c6b585d25f42d7",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3461,12 +3767,21 @@
     ]
   },
   "statut-demarches-mandataire-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "statut-demarches-mandataire-immobilier.html",
         "sha256": "6bd7228047599f5c4d992699fa8783bf6bf40054efe35ad1a194c55eafabe5b1",
         "day": "2026-12-13"
+      },
+      {
+        "file": "i18n/editorial-review.json",
+        "keys": [
+          "fr",
+          "statut-demarches-mandataire-immobilier"
+        ],
+        "sha256": "a8b68211d59590ef1fee032832223eeee039b11f377d905f578e7efcf94799a7",
+        "day": "2026-12-24"
       }
     ]
   },
