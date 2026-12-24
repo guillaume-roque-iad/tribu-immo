@@ -29,6 +29,7 @@ const bundle='<style data-navigation>'+css+'</style><script defer src="/navigati
 const signup=tag(raw.fr,/<form class="newsletter-signup"[\s\S]*?<\/form>/);
 const slides=section(raw.fr,'demarrage').match(/<article\b[\s\S]*?<\/article>/g);
 const allDates=(s)=>[...section(s,'poa').matchAll(/<article\b[^>]*data-poa-start="([^"]+)"[^>]*>[\s\S]*?<\/article>/g)].sort((x,y)=>x[1].localeCompare(y[1]));
+export const bookingButton = language => navData(language).book;
 function navData(l){
  const {menu:a,home:b,cards:c,labels:t}=copy[l],base=home(l);
  const link=(slug,text,cls='')=>'<a href="'+route(l,slug)+'"'+(cls?' class="'+cls+'"':'')+'>'+text+(base!=='/'&&!exists(l,slug)&&slug!=='couts-et-revenus'&&!cls?' <small>('+c[8]+')</small>':'')+'</a>';

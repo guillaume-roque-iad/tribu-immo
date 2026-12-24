@@ -5,6 +5,8 @@
   function init(film) {
     const play = film.parentElement.querySelector('[data-play]');
     const sound = film.parentElement.querySelector('[data-sound]');
+    const playLabel = play.textContent;
+    const soundLabel = sound.textContent;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     let visible = false;
     let manualPause = false;
@@ -16,8 +18,8 @@
     }
 
     function labels() {
-      play.textContent = film.paused ? 'Lecture' : 'Pause';
-      sound.textContent = film.muted ? 'Activer le son' : 'Couper le son';
+      play.textContent = film.paused ? playLabel : play.dataset.play;
+      sound.textContent = film.muted ? soundLabel : sound.dataset.sound;
     }
 
     function start() {

@@ -198,7 +198,7 @@ for (const language of languages) {
       if (styles.length) html = html.replace('</head>', () => '<style data-home-forms>'+styles.join('\n')+'</style></head>');
     }
     html=migrate(html,language||"fr",name);
-    if (!language) html = addFeatureVideo(html, name);
+    html = addFeatureVideo(html, name, language);
     html=pictures(html).replace(/src="\/analytics\.js(?:\?[^"]*)?"/g,'src="/consent.js"');
     // Provide withdrawal on pages without analytics, without enabling measurement.
     if(html.includes('</header>') && html.includes('</footer>') && !html.includes('src="/consent.js"') && !html.includes('window.tribuRetirerConsentement')){
