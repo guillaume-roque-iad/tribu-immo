@@ -98,7 +98,7 @@ Um consultor imobiliário iad trabalha como agente comercial independente, ao ab
 
 #### A inscrição
 
-Tem de estar inscrito no RSAC, o registo especial francês dos agentes comerciais. Desde 1 de janeiro de 2023, o pedido é feito online no portal francês das formalidades das empresas (Guichet des formalités des entreprises), e já não diretamente na secretaria do tribunal. A formalidade deve ser cumprida nos 15 dias seguintes ao início da atividade. O custo publicado é de 23,21 € para uma empresa individual ou uma microempresa.
+Tem de estar inscrito no RSAC, o registo especial francês dos agentes comerciais. Desde 1 de janeiro de 2023, o pedido é feito online no portal francês das formalidades das empresas (Guichet des formalités des entreprises), e já não diretamente na secretaria do tribunal. A formalidade deve ser cumprida antes de iniciar a atividade. O custo publicado é de 23,21 € para uma empresa individual ou uma microempresa.
 
 #### O certificado de habilitação
 
@@ -166,7 +166,7 @@ Não existe um prazo garantido. Uma transação tem várias etapas (contrato de 
 
 **Que formalidades administrativas são necessárias?**
 
-A inscrição no RSAC é feita online, no portal francês das formalidades das empresas, nos 15 dias seguintes ao início da atividade, com um custo publicado de 23,21 €. São também necessários o certificado de habilitação emitido através da empresa que representa e um seguro de responsabilidade civil profissional.
+A inscrição no RSAC é feita online, no portal francês das formalidades das empresas, antes de iniciar a atividade, com um custo publicado de 23,21 €. São também necessários o certificado de habilitação emitido através da empresa que representa e um seguro de responsabilidade civil profissional.
 
 **Um consultor iad pode ter a sua própria licença profissional?**
 

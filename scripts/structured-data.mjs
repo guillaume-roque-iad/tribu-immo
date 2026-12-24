@@ -59,14 +59,14 @@ export function linkGraph({html, lang, name, canonical: url, cover, modified}, p
   identity.knowsLanguage=profile.knowsLanguage;
   const graph = [
     { ...identity, ...person, jobTitle:roles[lang], worksFor:org },
-    { '@type':'Organization', ...org, name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo','Tribu Immo – équipe iad de Guillaume Roque'],
+    { '@type':'Organization', ...org, name:'Tribu Immo', alternateName:['iad Tribu Immo','Tribu Immo – équipe iad de Guillaume Roque'],
       url:origin+'/', memberOf:network, logo, image:logo, founder:person, description:entity+' '+notice,
       location:{'@type':'City',name:'Narbonne'},
       areaServed:[{'@type':'AdministrativeArea',name:'Aude'},{'@type':'AdministrativeArea',name:'Hérault'},{'@type':'Country',name:'France'}],
       contactPoint:{'@type':'ContactPoint',contactType,url:home+'presentation-opportunites-affaires',availableLanguage:Object.keys(locale)} },
     { '@type':'ImageObject', ...logo, url:origin+'/tribu-immo-logo.png', contentUrl:origin+'/tribu-immo-logo.png', width:1254, height:1254 },
     { '@type':'Organization', ...network, name:'iad France', url:'https://www.iadfrance.fr/' },
-    { '@type':'WebSite', ...site, url:origin+'/', name:'Tribu Immo', alternateName:['La Tribu Immo','iad Tribu Immo'], inLanguage:Object.values(locale), publisher:org },
+    { '@type':'WebSite', ...site, url:origin+'/', name:'Tribu Immo', alternateName:['iad Tribu Immo'], inLanguage:Object.values(locale), publisher:org },
     page
   ];
   if (type(page)==='ProfilePage') page.mainEntity=person;
@@ -106,6 +106,11 @@ export function linkGraph({html, lang, name, canonical: url, cover, modified}, p
       page.mainEntity = id(n['@id']);
     }
     if (type(n)==='FAQPage') {
+      if(lang==='fr' && name==='devenir-conseiller-immobilier-iad.html'){
+        const pairs=[...html.matchAll(/<div class="faq-q">([\s\S]*?)<\/div>\s*<p>([\s\S]*?)<\/p>/g)];
+        if(!pairs.length || pairs.length!==html.split('class="faq-q"').length-1) throw Error('FAQ incomplète');
+        n.mainEntity=pairs.map(([,q,a])=>({'@type':'Question',name:text(q),acceptedAnswer:{'@type':'Answer',text:text(a)}}));
+      }
       Object.assign(n, id(url+'#faq'), {inLanguage,isPartOf:id(page['@id'])});
       if (n.url) n.url=url;
     }

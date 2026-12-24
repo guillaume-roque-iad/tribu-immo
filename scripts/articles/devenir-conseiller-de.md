@@ -98,7 +98,7 @@ Ein iad-Immobilienberater arbeitet als selbstständiger Handelsvertreter unter d
 
 #### Die Eintragung
 
-Sie müssen im RSAC, dem französischen Sonderregister der Handelsvertreter, eingetragen sein. Seit dem 1. Januar 2023 erfolgt der Antrag online über das französische Portal für Unternehmensformalitäten (Guichet des formalités des entreprises) und nicht mehr direkt bei der Geschäftsstelle des Gerichts. Die Eintragung muss innerhalb von 15 Tagen nach Aufnahme der Tätigkeit erfolgen. Die veröffentlichten Kosten betragen 23,21 € für ein Einzelunternehmen oder Kleinstunternehmen.
+Sie müssen im RSAC, dem französischen Sonderregister der Handelsvertreter, eingetragen sein. Seit dem 1. Januar 2023 erfolgt der Antrag online über das französische Portal für Unternehmensformalitäten (Guichet des formalités des entreprises) und nicht mehr direkt bei der Geschäftsstelle des Gerichts. Die Eintragung muss vor Aufnahme der Tätigkeit erfolgen. Die veröffentlichten Kosten betragen 23,21 € für ein Einzelunternehmen oder Kleinstunternehmen.
 
 #### Die Befähigungsbescheinigung
 
@@ -166,7 +166,7 @@ Eine garantierte Frist gibt es nicht. Eine Transaktion umfasst mehrere Phasen (V
 
 **Welche Formalitäten sind zu erledigen?**
 
-Die Eintragung im RSAC erfolgt online über das französische Portal für Unternehmensformalitäten, innerhalb von 15 Tagen nach Aufnahme der Tätigkeit, zu veröffentlichten Kosten von 23,21 €. Hinzu kommen die Befähigungsbescheinigung über das Unternehmen, das Sie vertreten, und eine Berufshaftpflichtversicherung.
+Die Eintragung im RSAC erfolgt online über das französische Portal für Unternehmensformalitäten, vor Aufnahme der Tätigkeit, zu veröffentlichten Kosten von 23,21 €. Hinzu kommen die Befähigungsbescheinigung über das Unternehmen, das Sie vertreten, und eine Berufshaftpflichtversicherung.
 
 **Kann ein iad-Berater eine eigene Berufslizenz besitzen?**
 

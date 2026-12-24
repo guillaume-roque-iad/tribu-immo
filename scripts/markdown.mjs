@@ -19,7 +19,7 @@ export function exportGuides(root,pages){
    const tag='<link rel="alternate" type="text/markdown" href="'+p.canonical+'.md">';
    if(!p.html.includes(tag))fs.writeFileSync(p.file,p.html.replace('</head>',tag+'</head>'));
    entries.push({
-     identifier:'urn:air:tribu-immo.com:'+p.route.slice(1),
+     identifier:'urn:air:tribu-immo.com:'+p.route.slice(1).replaceAll('/',':'),
      displayName:p.html.match(/<title>(.*?)<\/title>/i)[1].replace(/&amp;/g,'&'),
      type:'text/markdown',url:p.canonical+'.md',
      metadata:{canonical:p.canonical,inLanguage:p.lang}

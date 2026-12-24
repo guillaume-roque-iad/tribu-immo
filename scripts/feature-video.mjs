@@ -3,10 +3,10 @@ import { readFileSync } from 'node:fs';
 
 const styles = readFileSync(new URL('./feature-video.css', import.meta.url), 'utf8');
 const placements = new Map([
-  ['la-tribu.html', ['1-accueil', 'jpg', 'Rejoindre Tribu Immo, l’équipe iad de Guillaume Roque', '<section class="section wrap tribu-testimonials"']],
+  ['la-tribu.html', ['1-accueil', 'webp', 'Rejoindre Tribu Immo, l’équipe iad de Guillaume Roque', '<section class="section wrap tribu-testimonials"']],
   ['devenir-conseiller-immobilier-iad.html', ['2-quatre-etapes', 'webp', 'Les quatre étapes pour rejoindre Tribu Immo', '<section class="resume"><h2>Comment démarrer chez iad']],
   ['parcours-international.html', ['au-dela-des-frontieres', 'webp', 'Tribu Immo au-delà des frontières, de la France à l’Europe et à l’Amérique', '<div class="intl-three-paths">']],
-  ['index.html', ['3-votre-situation', 'jpg', 'Choisir son parcours immobilier selon sa situation professionnelle', '<h2 id="parcours-title"']]
+  ['index.html', ['3-votre-situation', 'webp', 'Choisir son parcours immobilier selon sa situation professionnelle', '<h2 id="parcours-title"']]
 ]);
 
 const translations = {
@@ -48,9 +48,10 @@ function playerFor(page, language, id = 'ti-film') {
   const key = page === 'index.html' ? 'situation' : page === 'la-tribu.html' ? 'team' : 'steps';
   const label = local ? local[key] : frenchLabel;
   const [pause, play, soundOn, soundOff] = local?.controls ?? ['Pause', 'Lecture', 'Activer le son', 'Couper le son'];
+  const variant = !language && page === 'index.html' ? '-1152' : '';
   const path = '/assets/videos/tribu-immo-' + slug + (language ? '-' + language : '');
   return `<div class="ti-zone ti-feature">
-    <video id="${id}" aria-label="${label}" width="1920" height="1080" muted loop playsinline preload="none" poster="${path}.${local ? 'jpg' : extension}" data-src="${path}.mp4"></video>
+    <video id="${id}" aria-label="${label}" width="1920" height="1080" muted loop playsinline preload="none" poster="${path}.${local ? 'jpg' : extension}" data-src="${path}${variant}.mp4"></video>
     <div class="ti-film-actions">
       <button type="button" aria-controls="${id}" data-play="${pause}" hidden>${play}</button>
       <button type="button" aria-controls="${id}" data-sound="${soundOff}" hidden>${soundOn}</button>

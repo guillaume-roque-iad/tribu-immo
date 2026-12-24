@@ -98,7 +98,7 @@ Un asesor inmobiliario iad trabaja como agente comercial autónomo, al amparo de
 
 #### La inscripción
 
-Debes inscribirte en el RSAC, el registro especial francés de agentes comerciales. Desde el 1 de enero de 2023, la solicitud se hace en línea en la ventanilla única francesa de trámites para empresas (Guichet des formalités des entreprises), y ya no directamente en la secretaría del tribunal. El trámite debe realizarse en los 15 días siguientes al inicio de la actividad. Su coste publicado es de 23,21 € para una empresa individual o una microempresa.
+Debes inscribirte en el RSAC, el registro especial francés de agentes comerciales. Desde el 1 de enero de 2023, la solicitud se hace en línea en la ventanilla única francesa de trámites para empresas (Guichet des formalités des entreprises), y ya no directamente en la secretaría del tribunal. El trámite debe realizarse antes de iniciar la actividad. Su coste publicado es de 23,21 € para una empresa individual o una microempresa.
 
 #### El certificado de habilitación
 
@@ -166,7 +166,7 @@ No hay un plazo garantizado. Una operación tiene varias etapas (encargo, oferta
 
 **¿Qué trámites administrativos hay que hacer?**
 
-La inscripción en el RSAC se hace en línea, en la ventanilla única francesa de trámites para empresas, en los 15 días siguientes al inicio de la actividad, con un coste publicado de 23,21 €. También se necesitan el certificado de habilitación emitido a través de la empresa a la que representas y un seguro de responsabilidad civil profesional.
+La inscripción en el RSAC se hace en línea, en la ventanilla única francesa de trámites para empresas, antes de iniciar la actividad, con un coste publicado de 23,21 €. También se necesitan el certificado de habilitación emitido a través de la empresa a la que representas y un seguro de responsabilidad civil profesional.
 
 **¿Puede un asesor iad tener su propia licencia profesional?**
 

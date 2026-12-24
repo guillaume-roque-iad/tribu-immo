@@ -72,6 +72,10 @@ export default {
     if (!isDynamicHtml && !markNoindex) return response;
 
     const headers = new Headers(response.headers);
+    // Keep the home policy restrictive. Only the three event handlers pinned in seo-lot2 are allowed.
+    if (isDynamicHtml && hasEventMarkup && !isPresentation) {
+      headers.set('Content-Security-Policy', "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com; script-src-attr 'unsafe-hashes' 'sha256-p5PnWJvMOnsZyLjxblLBMDwBfOASHA7CQcLYb5mwepY=' 'sha256-vAYQG5ZCmEs4y1YCvRn4+aJJIWpwHkIkCxh6T7UClMM=' 'sha256-7HlDDE431LZ8wq3En3eATYvGNad/GXnbkqX5U9toEVw='");
+    }
     // Profile selection happens in the browser. The public HTML contains no user input.
     headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
     if (isDynamicHtml) {

@@ -218,21 +218,6 @@ for (const language of languages) {
     });
     html=discovery(html,language||'fr',name);
     html=performance(html,root,name,language||'fr');
-    // Add a stricter, cumulative policy to static home pages before serving them.
-    // Hash only build-time scripts and the exact handlers used by the templates.
-    if (name === 'index.html') {
-      html = html.replace(/<meta data-home-csp [^>]+>/gi, '');
-      const digest = code => "'sha256-" + createHash('sha256').update(code.replace(/\r\n?/g, '\n')).digest('base64') + "'";
-      const scripts = [...html.matchAll(/<script\s*>([\s\S]*?)<\/script>/gi)].map(m => digest(m[1]));
-      const handlers = ["this.media='all';this.onload=null", "envoyerFormulaire(event); return false;", "tribuRetirerConsentement()"];
-      const attrs = handlers.filter(code => html.includes('="' + code + '"')).map(digest);
-      const policy = [
-        "script-src 'self' https://static.cloudflareinsights.com https://www.googletagmanager.com " + scripts.join(' '),
-        "script-src-attr " + (attrs.length ? "'unsafe-hashes' " + attrs.join(' ') : "'none'")
-      ].join('; ');
-      html = html.replace(/<meta charset=["']utf-8["']\s*\/?>/i, tag =>
-        tag + '<meta data-home-csp http-equiv="Content-Security-Policy" content="' + policy + '">');
-    }
     if (html !== source) writeFileSync(file, html);
   }
 }

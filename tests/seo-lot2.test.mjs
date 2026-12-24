@@ -65,15 +65,17 @@ test('Script policy in force and stricter report-only policy',()=>{
  }
 });
 import {createHash} from 'node:crypto';
-test('All six homes retain the restrictive CSP and approved event handlers',()=>{
+test('All six homes retain the restrictive CSP and approved event handlers',async()=>{
  const allowed=["this.media='all';this.onload=null","envoyerFormulaire(event); return false;","tribuRetirerConsentement()"];
  const digest=s=>"'sha256-"+createHash('sha256').update(s).digest('base64')+"'";
  for(const lang of languages){
   const html=read(lang+'index.html');
-  const policies=[...html.matchAll(/<meta data-home-csp http-equiv="Content-Security-Policy" content="([^"]+)">/g)];
-  assert.equal(policies.length,1,lang);
-  const policy=policies[0][1];
-  assert.ok(policies[0].index<html.indexOf('<script'));
+  assert.doesNotMatch(html,/<meta[^>]+http-equiv=["']Content-Security-Policy["']/i);
+  const response=await worker.fetch(new Request(base+'/'+lang),{ASSETS:{fetch:async()=>new Response(html,{headers:{'Content-Type':'text/html','Content-Security-Policy':"script-src 'unsafe-inline'"}})}});
+  const policy=response.headers.get('Content-Security-Policy');
+  assert.match(policy,/frame-ancestors 'self'; base-uri 'self'; object-src 'none';/);
+  assert.doesNotMatch(policy,/,/);
+  assert.doesNotMatch(html,/<script\s*>/i);
   checkDirective(policy,'script-src',sources);
   assert.doesNotMatch(policy,/script-src-elem|unsafe-inline|unsafe-eval/i);
   const hashes=policy.split(';').find(d=>d.trim().startsWith('script-src-attr ')).trim().split(/\s+/).slice(1);

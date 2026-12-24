@@ -98,7 +98,7 @@ An iad property adviser works as a self-employed commercial agent under the prof
 
 #### Registration
 
-You must be registered with the RSAC, the French special register of commercial agents. Since 1 January 2023, you apply online through the French business formalities portal (Guichet des formalités des entreprises), no longer directly with the court registry. You must complete this within 15 days of starting your activity. The published cost is €23.21 for a sole trader or micro-enterprise.
+You must be registered with the RSAC, the French special register of commercial agents. Since 1 January 2023, you apply online through the French business formalities portal (Guichet des formalités des entreprises), no longer directly with the court registry. You must complete this before starting your activity. The published cost is €23.21 for a sole trader or micro-enterprise.
 
 #### The certificate of authorisation
 
@@ -166,7 +166,7 @@ There is no guaranteed timeframe. A transaction has several stages (mandate, off
 
 **What administrative steps are required?**
 
-You register with the RSAC online, through the French business formalities portal, within 15 days of starting your activity, for a published cost of €23.21. You also need the certificate of authorisation issued through the company you represent, and professional liability insurance.
+You register with the RSAC online, through the French business formalities portal, before starting your activity, for a published cost of €23.21. You also need the certificate of authorisation issued through the company you represent, and professional liability insurance.
 
 **Can an iad adviser hold their own professional licence?**
 

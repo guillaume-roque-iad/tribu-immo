@@ -1,3 +1,4 @@
+import {revise} from "./seo-december.mjs";
 import {review} from './editorial-review.mjs';
 import { exportGuides } from './markdown.mjs';
 // French public pages are indexable; translations require explicit approval.
@@ -106,6 +107,7 @@ const organization = parseNodes(pages.find(p => p.route==='/').html).find(n=>n['
 for (const p of pages) {
   if (!technical.has(p.name) && p.canonical === base + p.route) {
     p.html=review(p);
+    p.html=revise(p);
     const label = p.html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
     if (label) p.cover = renderCover(label.replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"'),parseNodes(p.html).some(n=>n['@type']==='Article')||p.name==='article-choisir-accompagnement-immobilier.html');
     p.modified=contentDate(p.name,p.lang);

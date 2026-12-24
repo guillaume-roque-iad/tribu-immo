@@ -2,7 +2,7 @@ import { entities } from './entities.mjs';
 export function discovery(html,lang,name){
  const [sentence,disclaimer]=entities[lang];
  const formLabels={
-  fr:'Préparer une demande de participation à une présentation iad. Vérifier la date et les coordonnées avant de confirmer l’envoi.',
+  fr:'Préparer une inscription à une présentation iad. Vérifier la date et les coordonnées avant de confirmer l’envoi.',
   en:'Prepare a request to attend an iad presentation. Review the date and contact details before confirming.',
   es:'Preparar la inscripción a una presentación de iad. Revisar la fecha y los datos antes de confirmar.',
   it:'Preparare la richiesta di iscrizione a una presentazione iad. Controllare data e recapiti prima della conferma.',

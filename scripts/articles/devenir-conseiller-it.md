@@ -98,7 +98,7 @@ Un consulente immobiliare iad lavora come agente commerciale autonomo, con la co
 
 #### L’iscrizione
 
-Devi essere iscritto all’RSAC, il registro speciale francese degli agenti commerciali. Dal 1° gennaio 2023 la domanda si presenta online sul portale francese delle pratiche per le imprese (Guichet des formalités des entreprises), e non più direttamente alla cancelleria del tribunale. La pratica va completata entro 15 giorni dall’inizio dell’attività. Il costo pubblicato è di 23,21 € per una ditta individuale o una microimpresa.
+Devi essere iscritto all’RSAC, il registro speciale francese degli agenti commerciali. Dal 1° gennaio 2023 la domanda si presenta online sul portale francese delle pratiche per le imprese (Guichet des formalités des entreprises), e non più direttamente alla cancelleria del tribunale. La pratica va completata prima di iniziare l’attività. Il costo pubblicato è di 23,21 € per una ditta individuale o una microimpresa.
 
 #### Il certificato di abilitazione
 
@@ -166,7 +166,7 @@ Non esiste un tempo garantito. Una compravendita prevede diverse fasi (incarico,
 
 **Quali pratiche amministrative bisogna svolgere?**
 
-L’iscrizione all’RSAC si effettua online, sul portale francese delle pratiche per le imprese, entro 15 giorni dall’inizio dell’attività, con un costo pubblicato di 23,21 €. Servono inoltre il certificato di abilitazione rilasciato tramite la società che rappresenti e un’assicurazione di responsabilità civile professionale.
+L’iscrizione all’RSAC si effettua online, sul portale francese delle pratiche per le imprese, prima di iniziare l’attività, con un costo pubblicato di 23,21 €. Servono inoltre il certificato di abilitazione rilasciato tramite la società che rappresenti e un’assicurazione di responsabilità civile professionale.
 
 **Un consulente iad può avere una propria licenza professionale?**
 

@@ -25,7 +25,7 @@ test('11 remaining translations remain accessible but excluded from indexing, al
 });
 test('explicit titles, H1 and English local headings survive the production build',()=>{
  const p='combien-gagne-mandataire-iad',h=read(p+'.html');
- assert.equal(title(p),'Honoraires et barème iad 2026 : combien gagne un mandataire ?');
+ assert.equal(title(p),'Combien gagne un mandataire iad ? Barème 2026 | Tribu Immo');
  assert.ok(h.includes('property="og:title" content="'+title(p)+'"'));
  assert.match(h,/<h1>Combien gagne un mandataire immobilier iad \?<\/h1>/);
  assert.match(h,/<meta name="description" content="De 69 % à 85 % des honoraires HT selon le barème iad France\. Comparez les commissions pour 5, 10 ou 15 ventes et le coût du pack\. Aucun revenu garanti\.">/);
