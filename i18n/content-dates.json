@@ -589,12 +589,12 @@
     ]
   },
   "de/devenir-conseiller-immobilier-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
-        "file": "de/devenir-conseiller-immobilier-iad.html",
-        "sha256": "c1741d1ab1f06318e78c66bb91e6818fc97dc6b257fa33e286f618bc712f6e42",
-        "day": "2026-12-13"
+        "file": "scripts/articles/devenir-conseiller-de.md",
+        "sha256": "e5f18d964fd052e4a5444fe7968c4e725a3eb81a517d975649f9442cd6a23de1",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1278,12 +1278,12 @@
     ]
   },
   "en/devenir-conseiller-immobilier-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
-        "file": "en/devenir-conseiller-immobilier-iad.html",
-        "sha256": "0601bc26392606481148ab17bc27854eabf10e986801e3f0b413f75fcb52d499",
-        "day": "2026-12-13"
+        "file": "scripts/articles/devenir-conseiller-en.md",
+        "sha256": "c1dc2b70156aace6a4157796264d412d2c0041018699bcb43eb61e021b854df0",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -1904,12 +1904,12 @@
     ]
   },
   "es/devenir-conseiller-immobilier-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
-        "file": "es/devenir-conseiller-immobilier-iad.html",
-        "sha256": "2e446a0ca316bb73176a37ab798afe6dbae539a6211ae1178dae3eb2148f0b86",
-        "day": "2026-12-13"
+        "file": "scripts/articles/devenir-conseiller-es.md",
+        "sha256": "5aafbee3b61248ab0b6d7fb67295f1d59bccf28f16f3c43b4d6d33d1e1ce34ef",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -2619,12 +2619,12 @@
     ]
   },
   "it/devenir-conseiller-immobilier-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
-        "file": "it/devenir-conseiller-immobilier-iad.html",
-        "sha256": "1617ddee54b3245738782c15277a741e9f7971f4a59c76a34e6bf07b8307b023",
-        "day": "2026-12-13"
+        "file": "scripts/articles/devenir-conseiller-it.md",
+        "sha256": "192f12536344845e355f410845cdeff77b818479dc5625c180d6efafec8c4b2b",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3365,12 +3365,12 @@
     ]
   },
   "pt/devenir-conseiller-immobilier-iad.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
-        "file": "pt/devenir-conseiller-immobilier-iad.html",
-        "sha256": "bb479a40b06673b3ec9b25e6771289a195e356fcebce93fd90ab7bd90afcf618",
-        "day": "2026-12-13"
+        "file": "scripts/articles/devenir-conseiller-pt.md",
+        "sha256": "e395a3a967efc413d28c2aa2eec7e24886f97594cea34817ec68ccaf4ec044e1",
+        "day": "2026-12-24"
       }
     ]
   },

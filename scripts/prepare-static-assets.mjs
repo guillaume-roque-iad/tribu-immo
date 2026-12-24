@@ -1,3 +1,4 @@
+import { adviserGuide } from "./adviser-guide.mjs";
 import { addFeatureVideo } from "./feature-video.mjs";
 import {destinations,migrate} from './navigation.mjs';
 import { pictures } from './pictures.mjs';
@@ -198,6 +199,7 @@ for (const language of languages) {
       if (styles.length) html = html.replace('</head>', () => '<style data-home-forms>'+styles.join('\n')+'</style></head>');
     }
     html=migrate(html,language||"fr",name);
+    if (language && name === "devenir-conseiller-immobilier-iad.html") html = adviserGuide(html, language);
     html = addFeatureVideo(html, name, language);
     html=pictures(html).replace(/src="\/analytics\.js(?:\?[^"]*)?"/g,'src="/consent.js"');
     // Provide withdrawal on pages without analytics, without enabling measurement.

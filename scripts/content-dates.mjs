@@ -42,6 +42,7 @@ const html=(file)=>({file});
 // exact record(s) that contribute to that page, not all changes to a dictionary.
 export function sourcesFor(name,lang){
  const slug=name.slice(0,-5), prefix=lang==='fr'?'':lang+'/';
+ if(lang!=='fr' && slug==='devenir-conseiller-immobilier-iad')return [html('scripts/articles/devenir-conseiller-'+lang+'.md')];
  if(['la-tribu','recommander'].includes(slug))return [json('navigation',lang)];
  if(Object.hasOwn(generated,slug)){
    const records=[json('guides-2026-12',slug,lang)];
