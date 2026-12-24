@@ -1,5 +1,5 @@
 .ti-zone.ti-feature { width: 100%; max-width: 860px; margin: 24px auto 36px; }
-.ti-feature > :is(#ti-film, #ti-film-accueil) {
+.ti-feature > :is(#ti-film, #ti-film-accueil, #ti-film-international) {
   display: block;
   width: 100%;
   height: auto;
@@ -40,3 +40,7 @@
   justify-content: center;
   gap: 0;
 }
+
+#film-international .ti-wrap { text-align: center; }
+#film-international .ti-feature { margin-bottom: 12px; }
+#film-international .ti-link { display: inline-block; padding-block: 12px; }

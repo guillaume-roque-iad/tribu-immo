@@ -34,6 +34,16 @@ export function addFeatureVideo(html, name) {
     const intro = /<div id="decouvrir-la-tribu">.*?<\/div>(?=<dl>)/g;
     if (html.match(intro)?.length !== 1) throw new Error('Emplacement vidéo manquant dans la section accompagnement');
     html = html.replace(intro, title => title + playerFor('la-tribu.html', 'ti-film-accueil'));
+    const manager = '<section class="ti-tint" id="guillaume">';
+    if (html.split(manager).length !== 2) throw new Error('Section Guillaume introuvable ou ambiguë');
+    const international = `<section id="film-international" aria-labelledby="ti-international-title">
+      <div class="ti-wrap">
+        <h2 id="ti-international-title">Une équipe qui ne s’arrête pas à la frontière.</h2>
+        ${playerFor('parcours-international.html', 'ti-film-international')}
+        <a class="ti-link" href="/parcours-international">Explorer l’international →</a>
+      </div>
+    </section>`;
+    html = html.replace(manager, international + manager);
   }
   const player = playerFor(name);
   const block = name === 'la-tribu.html' ? `<div class="ti-zone"><div class="ti-wrap">${player}</div></div>` : player;
