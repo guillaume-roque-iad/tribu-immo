@@ -718,12 +718,21 @@
     ]
   },
   "de/index.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "de/index.html",
-        "sha256": "37e9c7e8200e25f67f6cd7a4efe340758e5185d22d70d853a5fc20148ac9abdf",
-        "day": "2026-12-14"
+        "sha256": "0b6db35901ecb63197636a9b623f991ddb942576e24d3890b37cc2d0d512ff34",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "de",
+          "home"
+        ],
+        "sha256": "2cb73c981421c1048aa262ac9cc0803779790c1a8a4cbffb9af53a24f980a3df",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/navigation.json",
@@ -941,8 +950,8 @@
     "sources": [
       {
         "file": "devenir-conseiller-immobilier-iad.html",
-        "sha256": "d9b59e35f3ccef120a014791f3af50abbe51c666acb4913c18ed90c736ce7df1",
-        "day": "2026-12-13"
+        "sha256": "48357668cc73cd67f7afcef3bc83fb9922d7ef3262f4b71eb9931976a1b0c94e",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/editorial-review.json",
@@ -1407,12 +1416,21 @@
     ]
   },
   "en/index.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "en/index.html",
-        "sha256": "e4cf509c431a3319ca3f25bcec4cc95413eb7f7bd21931d4824956d9fbb2d951",
-        "day": "2026-12-14"
+        "sha256": "668c2564affb072ddc7d8eedcbc52001e74154e04c76f799974872f334978950",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "en",
+          "home"
+        ],
+        "sha256": "78885ef63bfc1b0aa344c29bad526ddfdcc01fdb90f3054652543a51058fcbf8",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/navigation.json",
@@ -2033,12 +2051,21 @@
     ]
   },
   "es/index.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "es/index.html",
-        "sha256": "e8736c1c93dabeb9c371cd4efa503c7a859b1c2051a207cdf7f7d9d7e1524b68",
-        "day": "2026-12-14"
+        "sha256": "d1c0f3dc62404a21a33ec9a627024437febe65faa55b02a1a5fe9bd5bea47236",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "es",
+          "home"
+        ],
+        "sha256": "01cd71023df5e83ee8ccc648707bcaf80673d2a47ec262e55765f48d7eed9ba5",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/navigation.json",
@@ -2304,12 +2331,21 @@
     ]
   },
   "index.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "index.html",
-        "sha256": "0a5e4d6df4ba3cc688cfa2a66f8c6a9b1428ee8cf177446370acd999ab04bd18",
-        "day": "2026-12-14"
+        "sha256": "c0de29b87e02b457c6fae5036df730ac9d723472eddf3f106892b7d434c9e27a",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "fr",
+          "home"
+        ],
+        "sha256": "0ee5f9a2eeb4cadfd9da27eed89259fc2b166dde2ac7258b6ceee246b4400174",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/navigation.json",
@@ -2748,12 +2784,21 @@
     ]
   },
   "it/index.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "it/index.html",
-        "sha256": "63bd3f3671138eb1287244b042d3a9c9e5fe9564b9d9d9d66183a58033ec7718",
-        "day": "2026-12-14"
+        "sha256": "26b8c9752046d26fad193f4eabfb45a158ff221751c770c5108f083fb8ad60c3",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "it",
+          "home"
+        ],
+        "sha256": "cb8082d3833e10fdb04b6085235b56bdfddfeaac18488c80b9d5aed4fe475be0",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/navigation.json",
@@ -3074,12 +3119,12 @@
     ]
   },
   "presentation-opportunites-affaires.html": {
-    "day": "2026-12-14",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "presentation-opportunites-affaires.html",
-        "sha256": "c8cf75a4cfdb507e57c53ea08e6c698cdb960520dfc2dd01f0af6dd1d3c5f276",
-        "day": "2026-12-14"
+        "sha256": "2088f72d2a4a52fa27a3f9dfd5a8511ab14d70826bdef36574b915ed309313a4",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3510,12 +3555,21 @@
     ]
   },
   "pt/index.html": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "pt/index.html",
-        "sha256": "b08575d99bf1db427389b6202ff7035c869b34a34625609450b1b5fca3e8356d",
-        "day": "2026-12-14"
+        "sha256": "fb164c4e1cc8bf23fe9338ca1405989e2e69323b420490559b7d50f97db2a0b8",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "pt",
+          "home"
+        ],
+        "sha256": "47a305ce9691a0c7d5ecfac713f6ceca5a7a757265efd317b45530610f199e71",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/navigation.json",

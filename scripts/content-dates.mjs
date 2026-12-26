@@ -53,6 +53,7 @@ export function sourcesFor(name,lang){
  if(lang!=='fr' && slug==='iad-narbonne-aude')return [json('local-guides',lang,'area'),json('local-guides',lang,'map')];
  if(lang!=='fr' && slug==='iad-vs-autres-reseaux-mandataires')return ['networks','table','extra'].map(k=>json('local-guides',lang,k));
  const result=[html(prefix+name)];
+ if(slug==='index')result.push(json('seo-december',lang,'home'));
  if(reviews[lang]?.[slug])result.push(json('editorial-review',lang,slug));
  if(['index','ressources'].includes(slug)||lang==='fr'&&(slug.startsWith('parcours-')||slug==='couts-et-revenus'))result.push(json('navigation',lang));
  if(['article-parrainage','rejoindre-iad-france-international'].includes(slug))result.push(json('merged-guides',slug,lang));
