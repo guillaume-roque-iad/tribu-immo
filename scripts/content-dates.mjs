@@ -66,7 +66,11 @@ export function sourcesFor(name,lang){
    if(slug==='mandataire-iad-ou-agent-immobilier')result.push(json('comparisons',lang),json('local-guides',lang,'method'),json('local-guides',lang,'desc'));
    if(slug==='statut-demarches-mandataire-immobilier')result.push(json('titles',slug,['en','es','it','de','pt'].indexOf(lang)));
  }
- if(lang==='fr' && slug==='mandataire-iad-ou-agent-immobilier')result.push(json('comparisons','method'));
+ if(lang==='fr' && slug==='mandataire-iad-ou-agent-immobilier'){
+   // The French comparison now has its own editorial section and example.
+   section('scripts/editorial.mjs', "^ if\\(fr && slug==='mandataire-iad-ou-agent-immobilier'\\)[^\x60]*\x60[^\x60]+\x60");
+   result.push(json('seo-december','fr','exampleTitle'),json('seo-december','fr','case'));
+ }
  if(lang==='fr' && slug==='iad-vs-autres-reseaux-mandataires')result.push(json('comparisons','extra'),json('comparisons','method'));
  if(slug==='ressources'){
    for(const guide of Object.keys(generated))result.push(json('guides-2026-12',guide,lang,0));

@@ -92,8 +92,8 @@
     "sources": [
       {
         "file": "article-idees-recues.html",
-        "sha256": "fc9f13c30c233ec24b5c9cef8915dab9b6fc1dccd37a041db23fe8ea3a62cf2d",
-        "day": "2026-08-15"
+        "sha256": "bc50b20ffd1e1048207e433469928952a35153a79e2170c215ffc3223293e8f1",
+        "day": "2026-12-24"
       },
       {
         "file": "i18n/editorial-review.json",
@@ -2948,20 +2948,36 @@
     ]
   },
   "mandataire-iad-ou-agent-immobilier.html": {
-    "day": "2026-12-13",
+    "day": "2026-12-24",
     "sources": [
       {
         "file": "mandataire-iad-ou-agent-immobilier.html",
-        "sha256": "08190300f6726cd2eb4e644e7baf72df0a761fd2df89ced7f0425f5e9eb9fa15",
-        "day": "2026-12-13"
+        "sha256": "3090b56fcfbcc1403a0383ff466bc996073075bccadae58ceacca705ea7fff3f",
+        "day": "2026-12-24"
       },
       {
-        "file": "i18n/comparisons.json",
+        "file": "scripts/editorial.mjs",
+        "match": "^ if\\(fr && slug==='mandataire-iad-ou-agent-immobilier'\\)[^`]*`[^`]+`",
+        "sha256": "a9bb054daad7361fcca04c956e8629ef7d8f23702424de935b49f5490848e274",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
         "keys": [
-          "method"
+          "fr",
+          "exampleTitle"
         ],
-        "sha256": "79e7d60463a6aa38dba85afcefea2e568348e4d96b449039c20a007be4d971da",
-        "day": "2026-12-13"
+        "sha256": "a677274c246f002b6bebffbb1881f78ab3a0fce236fbbac04d74d3edfd49ca14",
+        "day": "2026-12-24"
+      },
+      {
+        "file": "i18n/seo-december.json",
+        "keys": [
+          "fr",
+          "case"
+        ],
+        "sha256": "f2b06dc6c852867bb3a3b56fadc6b134745d908316e7ca6242e8edb6a514cb3b",
+        "day": "2026-12-24"
       }
     ]
   },
@@ -3771,7 +3787,7 @@
     "sources": [
       {
         "file": "statut-demarches-mandataire-immobilier.html",
-        "sha256": "884b583292a7e23de07e31d196e1f851963b020c18ac0d7454cc204d9ec04ab7",
+        "sha256": "98f7c1eaf026f366083ba32fc9533af2aa4e95a9b8129db1dfb6a14145371016",
         "day": "2026-12-24"
       },
       {
